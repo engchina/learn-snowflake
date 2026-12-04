@@ -22,8 +22,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: snowflakedb/snowflake-cli-action@v1.5
       - name: Fetch the latest commit into Snowflake
-        run: snow git fetch SAKURA_COFFEE.DEVOPS.COURSE_REPO
+        run: snow git fetch SAKURA_COFFEE.DEVOPS.DEPLOY_REPO
       - name: Deploy to PROD
         run: >
-          snow git execute "@SAKURA_COFFEE.DEVOPS.COURSE_REPO/branches/main/deploy/mart_weekly_sales.sql"
+          snow git execute "@SAKURA_COFFEE.DEVOPS.DEPLOY_REPO/branches/main/deploy/mart_weekly_sales.sql"
           -D "env='PROD'"

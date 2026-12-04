@@ -1,0 +1,171 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_01.png",
+  "out": "course/images/ch30/01_karte.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     368,
+     340,
+     250,
+     16
+    ],
+    "n": 1,
+    "label": "売上と口コミを「月」で結合",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1030,
+     553,
+     245,
+     200
+    ],
+    "n": 2,
+    "label": "星は 1点台まで下がる月も",
+    "side": "top",
+    "dy": -4
+   },
+   {
+    "rect": [
+     285,
+     705,
+     1245,
+     50
+    ],
+    "n": 3,
+    "label": "10〜11月：売上は年初の約7割まで低下",
+    "side": "top",
+    "dy": -60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_02.png",
+  "out": "course/images/ch30/02_objects.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     328,
+     488,
+     404,
+     200
+    ],
+    "n": 1,
+    "label": "章ごとに作ったスキーマ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1158,
+     488,
+     372,
+     200
+    ],
+    "n": 2,
+    "label": "合計 31 個",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_03.png",
+  "out": "course/images/ch30/03_credits.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     285,
+     488,
+     1245,
+     48
+    ],
+    "n": 1,
+    "label": "ウェアハウスとノートブック（コンテナ）が大半",
+    "side": "bottom",
+    "dy": 110,
+    "dx": -300
+   },
+   {
+    "rect": [
+     285,
+     541,
+     1245,
+     46
+    ],
+    "n": 2,
+    "label": "AI（Cortex Analyst など）とデータ品質（DMF）",
+    "side": "bottom",
+    "dy": 60,
+    "dx": 300
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_04.png",
+  "out": "course/images/ch30/04_tasks.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     368,
+     307,
+     330,
+     32
+    ],
+    "n": 1,
+    "label": "->> で必要な列だけ選ぶ",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     285,
+     513,
+     1245,
+     24
+    ],
+    "n": 2,
+    "label": "ルートタスクは suspended（子タスクも動かない）",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_05.png",
+  "out": "course/images/ch30/05_warehouse.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     368,
+     356,
+     260,
+     32
+    ],
+    "n": 1,
+    "label": "止めてから SHOW（メタデータだけ）",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     456,
+     488,
+     128,
+     24
+    ],
+    "n": 2,
+    "label": "SUSPENDED",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ }
+]

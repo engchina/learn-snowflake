@@ -1,0 +1,243 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_01.png",
+  "out": "course/images/ch29/01_clone_failed.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     258,
+     320,
+     82
+    ],
+    "n": 1,
+    "label": "講座本体のリポジトリ（約46MB）を指定すると…",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     526,
+     586,
+     764,
+     38
+    ],
+    "n": 2,
+    "label": "clone に失敗（Premature EOF）",
+    "side": "top",
+    "dy": -50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_02.png",
+  "out": "course/images/ch29/02_git_repository.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     92,
+     500,
+     48
+    ],
+    "n": 1,
+    "label": "小さな専用リポジトリを指定",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     285,
+     488,
+     1245,
+     24
+    ],
+    "n": 2,
+    "label": "main ブランチと最新のコミット",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_03.png",
+  "out": "course/images/ch29/03_repo_browser.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     79,
+     335,
+     1113,
+     105
+    ],
+    "n": 1,
+    "label": "リポジトリの中身を画面で見られる",
+    "side": "bottom",
+    "dy": 20
+   },
+   {
+    "rect": [
+     197,
+     235,
+     70,
+     28
+    ],
+    "n": 2,
+    "label": "取得＝FETCH",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1236,
+     333,
+     280,
+     112
+    ],
+    "n": 3,
+    "label": "接続先・API 統合・サイズ",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_04.png",
+  "out": "course/images/ch29/04_ls.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     190,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "ステージと同じように LS",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     285,
+     488,
+     1245,
+     24
+    ],
+    "n": 2,
+    "label": "deploy フォルダの SQL ファイル",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_05.png",
+  "out": "course/images/ch29/05_execute_immediate.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     275,
+     515,
+     36
+    ],
+    "n": 1,
+    "label": "Git の SQL を実行（env=DEV を渡す）",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1356,
+     58,
+     82,
+     20
+    ],
+    "n": 2,
+    "label": "現在のスキーマが DEV_MART に",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     285,
+     488,
+     1245,
+     200
+    ],
+    "n": 3,
+    "label": "DEV_MART に作られたビューで週別売上",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_06.png",
+  "out": "course/images/ch29/06_fetch.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     355,
+     400,
+     34
+    ],
+    "n": 1,
+    "label": "GitHub の最新コミットを取り込む",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1228,
+     488,
+     300,
+     24
+    ],
+    "n": 2,
+    "label": "コミットが新しくなった",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch29_07.png",
+  "out": "course/images/ch29/07_v2_result.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     365,
+     242,
+     650,
+     36
+    ],
+    "n": 1,
+    "label": "同じコマンドで再デプロイ",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1218,
+     460,
+     312,
+     230
+    ],
+    "n": 2,
+    "label": "v2 で追加した客単価の列",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ }
+]

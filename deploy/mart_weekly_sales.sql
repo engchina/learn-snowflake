@@ -13,7 +13,8 @@ SELECT DATE_TRUNC('week', o.ORDER_TS)::DATE AS WEEK_START,
        s.STORE_ID,
        s.STORE_NAME,
        COUNT(*)                           AS ORDERS,
-       SUM(o.TOTAL_AMOUNT)                AS SALES
+       SUM(o.TOTAL_AMOUNT)                AS SALES,
+       ROUND(SUM(o.TOTAL_AMOUNT) / COUNT(*)) AS AVG_TICKET   -- 客単価（v2 で追加）
 FROM SAKURA_COFFEE.RAW.ORDERS o
 JOIN SAKURA_COFFEE.RAW.STORES s ON o.STORE_ID = s.STORE_ID
 GROUP BY ALL;
