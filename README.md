@@ -36,9 +36,8 @@
 ## 目次
 
 ### 第0部 Snowflake ASCENT – Essentials ハンズオン（Lab 1〜9）
-Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」の9つのラボを実環境で解いた記録（穴埋め・チャレンジ・知識テストの答えと解説）は、
-トレーニング資料の内容を含むため **非公開リポジトリ** [engchina/learn-snowflake-ascent](https://github.com/engchina/learn-snowflake-ascent) で管理しています。
-閲覧を希望される方は、[作者（@engchina）](https://github.com/engchina) までご連絡ください。
+Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」の9つのラボを解いた記録は、トレーニング資料の内容を含むため非公開としています。
+→ [engchina/learn-snowflake-ascent](https://github.com/engchina/learn-snowflake-ascent)（非公開リポジトリ）
 
 ### 第1部 初級「さくらコーヒーへようこそ」
 | 章 | タイトル | 主な機能 |
