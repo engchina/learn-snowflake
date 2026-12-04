@@ -36,20 +36,9 @@
 ## 目次
 
 ### 第0部 Snowflake ASCENT – Essentials ハンズオン（Lab 1〜9）
-Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」の9つのラボを、実環境で解いた記録です。
-穴埋め（`###`）とチャレンジ問題の答え、知識テストの答えをまとめています。→ [第0部の目次](course/00-ascent-essentials/README.md)
-
-| ラボ | タイトル | 主な機能 |
-|---|---|---|
-| 1 | [Snowflake の操作](course/00-ascent-essentials/lab01.md) | Snowsight、ノートブック、Jinja 変数 |
-| 2 | [ID とアクセス](course/00-ascent-essentials/lab02.md) | CREATE DATABASE、ロール、GRANT USAGE |
-| 3 | [データベースオブジェクトの階層構造](course/00-ascent-essentials/lab03.md) | DB・スキーマ・テーブル、SHOW、サンプルデータ |
-| 4 | [テーブル・データ型・データのロード](course/00-ascent-essentials/lab04.md) | CREATE TABLE、INSERT、SELECT * EXCLUDE ほか |
-| 5 | [ウェアハウスとコンテキスト](course/00-ascent-essentials/lab05.md) | サイズ変更、コスト管理 |
-| 6 | [ロードウィザードと Marketplace](course/00-ascent-essentials/lab06.md) | データロード画面、DELETE、クローン、共有 |
-| 7 | [コードを確認する](course/00-ascent-essentials/lab07.md) | 採点、クエリ履歴、Time Travel |
-| 8 | [ステージと半構造化データ](course/00-ascent-essentials/lab08.md) | 外部ステージ、COPY INTO、VARIANT、ビュー |
-| 9 | [非構造化データと Cortex AI 関数](course/00-ascent-essentials/lab09.md) | AI_PARSE_DOCUMENT、AI_CLASSIFY、AI_COMPLETE |
+Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」の9つのラボを実環境で解いた記録（穴埋め・チャレンジ・知識テストの答えと解説）は、
+トレーニング資料の内容を含むため **非公開リポジトリ** [engchina/learn-snowflake-ascent](https://github.com/engchina/learn-snowflake-ascent) で管理しています。
+閲覧を希望される方は、[作者（@engchina）](https://github.com/engchina) までご連絡ください。
 
 ### 第1部 初級「さくらコーヒーへようこそ」
 | 章 | タイトル | 主な機能 |
