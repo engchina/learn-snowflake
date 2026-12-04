@@ -1,0 +1,48 @@
+-- =========================================================
+-- 第3章 仮想ウェアハウスを理解する
+-- =========================================================
+USE ROLE SYSADMIN;
+USE WAREHOUSE SAKURA_WH;
+
+-- ① 作成したウェアハウスを確認
+SHOW WAREHOUSES LIKE 'SAKURA%';
+
+-- ② 公平に比べるため、結果キャッシュをこのセッションだけ無効化（第19章で詳しく）
+ALTER SESSION SET USE_CACHED_RESULT = FALSE;
+
+-- ③ X-Small で「6億行」を集計してみる
+ALTER WAREHOUSE SAKURA_WH SET WAREHOUSE_SIZE = 'XSMALL';
+SELECT L_RETURNFLAG, L_LINESTATUS,
+       COUNT(*)                AS CNT,
+       SUM(L_EXTENDEDPRICE)    AS SALES
+FROM SNOWFLAKE_SAMPLE_DATA.TPCH_SF100.LINEITEM
+GROUP BY 1, 2
+ORDER BY 1, 2;
+
+-- ④ Medium（4倍の計算力）に上げて、同じ SQL を実行
+ALTER WAREHOUSE SAKURA_WH SET WAREHOUSE_SIZE = 'MEDIUM';
+SELECT L_RETURNFLAG, L_LINESTATUS,
+       COUNT(*)                AS CNT,
+       SUM(L_EXTENDEDPRICE)    AS SALES
+FROM SNOWFLAKE_SAMPLE_DATA.TPCH_SF100.LINEITEM
+GROUP BY 1, 2
+ORDER BY 1, 2;
+
+-- ⑤ 実行時間を比べる（直近の自分のクエリ）
+SELECT QUERY_TEXT, WAREHOUSE_SIZE, TOTAL_ELAPSED_TIME / 1000 AS "秒"
+FROM TABLE(SNOWFLAKE_SAMPLE_DATA.INFORMATION_SCHEMA.QUERY_HISTORY_BY_SESSION())  -- INFORMATION_SCHEMA はDB名を付けて呼ぶ
+WHERE QUERY_TEXT ILIKE 'SELECT L_RETURNFLAG%'
+ORDER BY START_TIME;
+
+-- ⑥ 後片付け：サイズを戻して、すぐ止める（止めている間はクレジットがかからない）
+ALTER WAREHOUSE SAKURA_WH SET WAREHOUSE_SIZE = 'XSMALL';
+ALTER WAREHOUSE SAKURA_WH SUSPEND;
+ALTER SESSION UNSET USE_CACHED_RESULT;
+
+-- 参考：画面ではなく SQL でウェアハウスを作る場合
+-- CREATE WAREHOUSE IF NOT EXISTS SAKURA_WH
+--   WAREHOUSE_SIZE      = 'XSMALL'
+--   AUTO_SUSPEND        = 60        -- 60秒アイドルで自動停止
+--   AUTO_RESUME         = TRUE      -- クエリが来たら自動再開
+--   INITIALLY_SUSPENDED = TRUE      -- 作成直後は停止状態
+--   COMMENT             = 'さくらコーヒー データ推進室の分析用';

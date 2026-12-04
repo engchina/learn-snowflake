@@ -1,0 +1,171 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_01.png",
+  "out": "course/images/ch27/01_load_telemetry.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     297,
+     647,
+     52
+    ],
+    "n": 1,
+    "label": "ステージの telemetry フォルダからロード",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     791,
+     463,
+     140,
+     25
+    ],
+    "n": 2,
+    "label": "約14万行（64台×1時間ごと×3か月）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_02.png",
+  "out": "course/images/ch27/02_forecast_chart.png",
+  "marks": [
+   {
+    "rect": [
+     427,
+     54,
+     229,
+     36
+    ],
+    "n": 1,
+    "label": "「系列」でグループ化",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     1019,
+     157,
+     183,
+     201
+    ],
+    "n": 2,
+    "label": "12月の予測と、上限・下限",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_03.png",
+  "out": "course/images/ch27/03_forecast_metrics.png",
+  "marks": [
+   {
+    "rect": [
+     535,
+     489,
+     346,
+     28
+    ],
+    "n": 1,
+    "label": "平均誤差率（MAPE）は約7%",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     535,
+     601,
+     346,
+     28
+    ],
+    "n": 2,
+    "label": "95% 予測区間に実績の 96% が入った",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_04.png",
+  "out": "course/images/ch27/04_anomaly_summary.png",
+  "marks": [
+   {
+    "rect": [
+     363,
+     529,
+     907,
+     55
+    ],
+    "n": 1,
+    "label": "異常が飛びぬけて多い2台",
+    "side": "top",
+    "dy": -46
+   },
+   {
+    "rect": [
+     992,
+     586,
+     278,
+     83
+    ],
+    "n": 2,
+    "label": "ほかのマシンは単発の外れ値だけ",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_05.png",
+  "out": "course/images/ch27/05_e41.png",
+  "marks": [
+   {
+    "rect": [
+     363,
+     463,
+     907,
+     54
+    ],
+    "n": 1,
+    "label": "エラー E41 が出たのは、異常検知の約2日後",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch27_06.png",
+  "out": "course/images/ch27/06_m007a_chart.png",
+  "marks": [
+   {
+    "rect": [
+     861,
+     188,
+     267,
+     144
+    ],
+    "n": 1,
+    "label": "実測が「正常範囲の下限」を割り込み始める",
+    "side": "bottom",
+    "dy": 30
+   },
+   {
+    "rect": [
+     1119,
+     140,
+     44,
+     192
+    ],
+    "n": 2,
+    "label": "修理後に回復",
+    "side": "left",
+    "dx": -10,
+    "dy": -60
+   }
+  ]
+ }
+]

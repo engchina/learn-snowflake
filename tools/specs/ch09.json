@@ -1,0 +1,15 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch09_01.png", "out": "course/images/ch09/01_json_preview.png", "marks": [
+  {"rect": [409,307,250,18], "n": 1, "label": "ステージの JSON を直接 SELECT", "side": "right"},
+  {"rect": [364,442,585,155], "n": 2, "label": "1行＝イベント1件の JSON", "side": "top", "dy": -20},
+  {"rect": [952,412,318,226], "n": 3, "label": "ダブルクリックで整形表示", "side": "left", "dy": -170}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch09_02.png", "out": "course/images/ch09/02_path_notation.png", "marks": [
+  {"rect": [409,178,388,118], "n": 1, "label": "RAW:キー.子キー::型", "side": "right"},
+  {"rect": [364,505,780,135], "n": 2, "label": "JSON が普通の列になった", "side": "top", "dy": -70},
+  {"rect": [1168,444,102,182], "n": 3, "label": "VARIANT のまま", "side": "left", "dy": -130}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch09_03.png", "out": "course/images/ch09/03_flatten.png", "marks": [
+  {"rect": [409,279,400,18], "n": 1, "label": "配列 items を行に展開", "side": "right"},
+  {"rect": [409,211,353,52], "n": 2, "label": "INDEX＝何番目、VALUE＝要素", "side": "right"},
+  {"rect": [364,508,906,85], "n": 3, "label": "1つの購入イベント → 商品の数だけ行", "side": "top", "dy": -110}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch09_04.png", "out": "course/images/ch09/04_funnel.png", "marks": [
+  {"rect": [409,193,522,53], "n": 1, "label": "COUNT_IF で条件別に数える", "side": "right"},
+  {"rect": [315,442,955,115], "n": 2, "label": "どのバージョンも購入率は約50%", "side": "bottom"}]}]

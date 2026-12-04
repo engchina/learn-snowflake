@@ -1,0 +1,232 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_01.png",
+  "out": "course/images/ch19/01_result_cache.png",
+  "marks": [
+   {
+    "rect": [
+     318,
+     522,
+     935,
+     26
+    ],
+    "n": 1,
+    "label": "2回目：75ms（結果キャッシュ）",
+    "side": "top",
+    "dx": 150,
+    "dy": -6
+   },
+   {
+    "rect": [
+     318,
+     552,
+     935,
+     26
+    ],
+    "n": 2,
+    "label": "1回目：1.3秒",
+    "side": "bottom",
+    "dx": 150,
+    "dy": 30
+   },
+   {
+    "rect": [
+     983,
+     520,
+     255,
+     60
+    ],
+    "n": 3
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_02.png",
+  "out": "course/images/ch19/02_query_profile.png",
+  "marks": [
+   {
+    "rect": [
+     200,
+     96,
+     135,
+     30
+    ],
+    "n": 1,
+    "label": "クエリプロファイル",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     516,
+     296,
+     248,
+     78
+    ],
+    "n": 2,
+    "label": "いちばん時間のかかった処理（54%）",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     888,
+     190,
+     350,
+     190
+    ],
+    "n": 3,
+    "label": "処理・I/O・同期の内訳",
+    "side": "left",
+    "dy": 80
+   },
+   {
+    "rect": [
+     888,
+     505,
+     350,
+     130
+    ],
+    "n": 4,
+    "label": "スキャン量とパーティション",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_03.png",
+  "out": "course/images/ch19/03_metering.png",
+  "marks": [
+   {
+    "rect": [
+     409,
+     150,
+     470,
+     40
+    ],
+    "n": 1,
+    "label": "ACCOUNT_USAGE（全アカウントの履歴）",
+    "side": "right"
+   },
+   {
+    "rect": [
+     315,
+     345,
+     955,
+     90
+    ],
+    "n": 2,
+    "label": "ウェアハウス別のクレジット（直近7日）",
+    "side": "bottom",
+    "dx": 200
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_04.png",
+  "out": "course/images/ch19/04_resource_monitor_sql.png",
+  "marks": [
+   {
+    "rect": [
+     409,
+     103,
+     425,
+     18
+    ],
+    "n": 1,
+    "label": "ウェアハウスに割り当て",
+    "side": "right"
+   },
+   {
+    "rect": [
+     315,
+     345,
+     955,
+     40
+    ],
+    "n": 2,
+    "label": "月20クレジットの上限",
+    "side": "bottom",
+    "dx": 200
+   },
+   {
+    "rect": [
+     409,
+     217,
+     500,
+     18
+    ],
+    "n": 3,
+    "label": "暴走クエリは1時間で打ち切り",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_05.png",
+  "out": "course/images/ch19/05_cost_management.png",
+  "marks": [
+   {
+    "rect": [
+     96,
+     70,
+     500,
+     32
+    ],
+    "n": 1,
+    "label": "消費・異常・予算・リソースモニター",
+    "side": "bottom",
+    "dx": 100
+   },
+   {
+    "rect": [
+     382,
+     163,
+     272,
+     212
+    ],
+    "n": 2,
+    "label": "予算（Budget）",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     958,
+     163,
+     272,
+     212
+    ],
+    "n": 3,
+    "label": "最適化のヒント",
+    "side": "bottom"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch19_06.png",
+  "out": "course/images/ch19/06_resource_monitor_ui.png",
+  "marks": [
+   {
+    "rect": [
+     96,
+     195,
+     1140,
+     35
+    ],
+    "n": 1,
+    "label": "SAKURA_RM：使用率・対象・頻度",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     781,
+     24,
+     293,
+     32
+    ],
+    "n": 2,
+    "label": "モニター未設定のウェアハウスを探す",
+    "side": "bottom",
+    "dx": -50
+   }
+  ]
+ }
+]

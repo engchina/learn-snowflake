@@ -1,0 +1,33 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_01.png", "out": "course/images/ch03/01_warehouses.png", "marks": [
+  {"rect": [14,393,220,27], "n": 1, "label": "管理 → コンピュート", "side": "right"},
+  {"rect": [1128,24,119,32], "n": 2, "label": "新規作成", "side": "bottom"},
+  {"rect": [779,161,70,120], "n": 3, "label": "サイズ", "side": "bottom"},
+  {"rect": [880,161,85,120], "n": 4, "label": "状態（Started=稼働中 / Suspended=停止中）", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_02.png", "out": "course/images/ch03/02_types.png", "marks": [
+  {"rect": [380,24,470,46], "n": 1, "label": "Adaptive：負荷に合わせて自動調整（推奨）", "side": "right", "dy": 30},
+  {"rect": [380,76,470,62], "n": 2},
+  {"rect": [380,143,470,42], "n": 3, "label": "このコースで使う従来型", "side": "right"},
+  {"rect": [380,193,470,60], "n": 4},
+  {"rect": [380,259,470,60], "n": 5}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_03.png", "out": "course/images/ch03/03_new_warehouse.png", "marks": [
+  {"rect": [585,98,140,21], "n": 1, "label": "所有者＝今のロール", "side": "right"},
+  {"rect": [373,145,525,32], "n": 2, "label": "名前", "side": "left"},
+  {"rect": [373,257,194,32], "n": 3, "label": "種類", "side": "left"},
+  {"rect": [575,257,132,32], "n": 4, "label": "サイズ", "side": "right"},
+  {"rect": [373,378,525,60], "n": 5, "label": "自動再開", "side": "left"},
+  {"rect": [373,458,525,118], "n": 6, "label": "自動停止（1分）", "side": "left"},
+  {"rect": [373,598,72,16], "n": 7, "label": "1時間あたりの消費", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_04.png", "out": "course/images/ch03/04_sizes.png", "crop": [330,230,760,443], "dim": false, "marks": [
+  {"rect": [585,300,160,46], "n": 1},
+  {"rect": [585,350,160,46], "n": 2},
+  {"rect": [585,400,160,46], "n": 3, "label": "1サイズ上がるごとに 計算力もクレジットも2倍", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_05.png", "out": "course/images/ch03/05_created.png", "marks": [
+  {"rect": [280,205,990,32], "n": 1, "label": "SAKURA_WH ができた", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_06.png", "out": "course/images/ch03/06_details.png", "marks": [
+  {"rect": [264,145,563,320], "n": 1, "label": "稼働状況（実行中・待ち）", "side": "bottom"},
+  {"rect": [878,258,330,20], "n": 2, "label": "所有ロール", "side": "left"},
+  {"rect": [878,406,330,20], "n": 3, "label": "サイズ", "side": "left"},
+  {"rect": [878,522,330,20], "n": 4, "label": "自動停止までの時間", "side": "left"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch03_07.png", "out": "course/images/ch03/07_compare.png", "marks": [
+  {"rect": [395,165,600,70], "n": 1, "label": "実行時間を比べる SQL", "side": "right"},
+  {"rect": [810,345,460,60], "n": 2, "label": "X-Small 6.4秒 → Medium 1.8秒", "side": "bottom"}]}]

@@ -1,0 +1,122 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_01.png",
+  "out": "course/images/ch21/01_classify.png",
+  "marks": [
+   {
+    "rect": [
+     408,
+     233,
+     520,
+     19
+    ],
+    "n": 1,
+    "label": "SYSTEM$CLASSIFY で自動分類＆タグ付け",
+    "side": "right"
+   },
+   {
+    "rect": [
+     363,
+     470,
+     905,
+     190
+    ],
+    "n": 2,
+    "label": "メール・電話・生年月日を検出（日本語の氏名は未検出）",
+    "side": "top",
+    "dy": -12
+   }
+  ],
+  "vw": 1280
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_02.png",
+  "out": "course/images/ch21/02_masked_store_manager.png",
+  "marks": [
+   {
+    "rect": [
+     720,
+     64,
+     155,
+     21
+    ],
+    "n": 1,
+    "label": "店長ロール",
+    "side": "bottom",
+    "dx": -50
+   },
+   {
+    "rect": [
+     485,
+     444,
+     780,
+     200
+    ],
+    "n": 2,
+    "label": "氏名・電話はマスク、メールはドメインのみ、生年月日は年のみ",
+    "side": "top",
+    "dy": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_03.png",
+  "out": "course/images/ch21/03_unmasked_analyst.png",
+  "marks": [
+   {
+    "rect": [
+     790,
+     64,
+     150,
+     21
+    ],
+    "n": 1,
+    "label": "アナリストロール",
+    "side": "bottom",
+    "dx": -60
+   },
+   {
+    "rect": [
+     485,
+     444,
+     780,
+     200
+    ],
+    "n": 2,
+    "label": "同じSQL・同じテーブルでも生データが見える",
+    "side": "top",
+    "dy": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_04.png",
+  "out": "course/images/ch21/04_policy_references.png",
+  "marks": [
+   {
+    "rect": [
+     315,
+     444,
+     955,
+     62
+    ],
+    "n": 1,
+    "label": "列に直接付けたポリシー",
+    "side": "right",
+    "dx": -300,
+    "dy": -90
+   },
+   {
+    "rect": [
+     315,
+     508,
+     955,
+     85
+    ],
+    "n": 2,
+    "label": "タグ経由で自動適用（タグベースマスキング）",
+    "side": "bottom"
+   }
+  ]
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_01.png",
+  "out": "course/images/ch23/01_rating_trend.png",
+  "marks": [
+   {
+    "rect": [
+     410,
+     245,
+     560,
+     87
+    ],
+    "n": 1,
+    "label": "店舗グループ別に星の平均を四半期で集計",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     362,
+     585,
+     910,
+     55
+    ],
+    "n": 2,
+    "label": "2026年4月から大宮駅店だけ急落",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_02.png",
+  "out": "course/images/ch23/02_trial_error.png",
+  "marks": [
+   {
+    "rect": [
+     457,
+     245,
+     465,
+     18
+    ],
+    "n": 1,
+    "label": "AI 関数を呼ぶと…",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     612,
+     506,
+     368,
+     32
+    ],
+    "n": 2,
+    "label": "トライアルアカウントでは使えない",
+    "side": "top",
+    "dy": -30
+   }
+  ]
+ }
+]

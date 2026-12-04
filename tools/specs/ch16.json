@@ -1,0 +1,13 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch16_01.png", "out": "course/images/ch16/01_lazy_dataframe.png", "marks": [
+  {"rect": [415,271,677,17], "n": 1, "label": "テーブルを指すだけ（まだ読まない）", "side": "top", "dy": -8, "dx": 120},
+  {"rect": [356,385,93,34], "n": 2, "label": "count() で初めて実行", "side": "right"},
+  {"rect": [348,470,780,175], "n": 3, "label": "必要な分だけ pandas に", "side": "top", "dx": 250, "dy": -20}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch16_02.png", "out": "course/images/ch16/02_transform_to_sql.png", "marks": [
+  {"rect": [415,254,614,174], "n": 1, "label": "pandas 風のメソッドチェーン", "side": "right", "dx": -260, "dy": -110},
+  {"rect": [356,508,322,110], "n": 2, "label": "自動で SQL に変換される", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch16_03.png", "out": "course/images/ch16/03_store_kpi.png", "marks": [
+  {"rect": [348,165,780,295], "n": 1, "label": "計算は Snowflake、結果の10行だけ受け取る", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch16_04.png", "out": "course/images/ch16/04_save_pivot.png", "marks": [
+  {"rect": [415,252,516,30], "n": 1, "label": "結果をテーブルとして保存", "side": "right"},
+  {"rect": [415,324,500,18], "n": 2, "label": "PIVOT（縦→横）", "side": "right"},
+  {"rect": [348,435,780,175], "n": 3, "label": "セグメント × カテゴリの売上", "side": "top", "dx": 250, "dy": -10}]}]

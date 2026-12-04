@@ -1,0 +1,19 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch04_01.png", "out": "course/images/ch04/01_insert_select.png", "marks": [
+  {"rect": [1000,62,170,26], "n": 1, "label": "USE SCHEMA でコンテキストが切り替わった", "side": "bottom", "dx": -120},
+  {"rect": [395,200,640,40], "n": 2, "label": "2つのテーブルを JOIN", "side": "bottom", "dx": 200, "dy": -6},
+  {"rect": [315,345,955,62], "n": 3, "label": "試しに入れた注文と明細", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch04_02.png", "out": "course/images/ch04/02_describe.png", "marks": [
+  {"rect": [480,345,125,90], "n": 1, "label": "データ型", "side": "top", "dy": -40},
+  {"rect": [710,345,75,90], "n": 2, "label": "NULL 許可", "side": "top", "dy": -40},
+  {"rect": [930,345,110,90], "n": 3, "label": "主キー", "side": "top", "dy": -40}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch04_03.png", "out": "course/images/ch04/03_db_explorer.png", "marks": [
+  {"rect": [78,167,134,20], "n": 1, "label": "データベース", "side": "right"},
+  {"rect": [85,191,178,93], "n": 2, "label": "スキーマ", "side": "right"},
+  {"rect": [93,286,200,70], "n": 3},
+  {"rect": [275,309,299,272], "n": 4, "label": "③テーブルにマウスを乗せると概要", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch04_04.png", "out": "course/images/ch04/04_catalog.png", "marks": [
+  {"rect": [120,418,248,29], "n": 1, "label": "カタログで ORDERS を選択", "side": "bottom"},
+  {"rect": [398,159,154,17], "n": 2, "label": "テーブルのコメント", "side": "right"},
+  {"rect": [398,196,470,34], "n": 3},
+  {"rect": [400,317,462,326], "n": 4, "label": "列・型・説明（COMMENT）", "side": "top", "dy": -10, "dx": 0},
+  {"rect": [897,254,347,364], "n": 5, "label": "行数・サイズ・所有者など", "side": "bottom"}]}]

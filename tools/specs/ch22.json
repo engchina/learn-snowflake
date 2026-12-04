@@ -1,0 +1,322 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_00.png",
+  "out": "course/images/ch22/00_mv_error.png",
+  "marks": [
+   {
+    "rect": [
+     405,
+     186,
+     670,
+     22
+    ],
+    "n": 1,
+    "label": "FCT_SALES に行アクセスポリシーを付けようとすると…",
+    "side": "top",
+    "dy": -6
+   },
+   {
+    "rect": [
+     460,
+     508,
+     665,
+     32
+    ],
+    "n": 2,
+    "label": "MV があるテーブルには付けられないエラー",
+    "side": "top",
+    "dy": -30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_01.png",
+  "out": "course/images/ch22/01_store_manager.png",
+  "marks": [
+   {
+    "rect": [
+     405,
+     150,
+     520,
+     20
+    ],
+    "n": 1,
+    "label": "抜け道になる MV を削除",
+    "side": "right",
+    "dx": 80,
+    "dy": -22
+   },
+   {
+    "rect": [
+     760,
+     62,
+     135,
+     24
+    ],
+    "n": 2,
+    "label": "大宮駅店の店長ロール",
+    "side": "left"
+   },
+   {
+    "rect": [
+     362,
+     443,
+     910,
+     28
+    ],
+    "n": 3,
+    "label": "同じテーブル全体を集計しても大宮駅店だけ",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_02.png",
+  "out": "course/images/ch22/02_analyst.png",
+  "marks": [
+   {
+    "rect": [
+     793,
+     62,
+     100,
+     24
+    ],
+    "n": 1,
+    "label": "アナリストロール",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     362,
+     443,
+     910,
+     28
+    ],
+    "n": 2,
+    "label": "32店舗すべてが見える",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_03.png",
+  "out": "course/images/ch22/03_dmf_direct.png",
+  "marks": [
+   {
+    "rect": [
+     405,
+     262,
+     775,
+     70
+    ],
+    "n": 1,
+    "label": "DMF は関数として直接呼べる",
+    "side": "top",
+    "dy": -40
+   },
+   {
+    "rect": [
+     362,
+     443,
+     910,
+     28
+    ],
+    "n": 2,
+    "label": "NULL・重複・マイナス金額はどれも 0 件",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_04.png",
+  "out": "course/images/ch22/04_dmf_references.png",
+  "marks": [
+   {
+    "rect": [
+     314,
+     443,
+     955,
+     112
+    ],
+    "n": 1,
+    "label": "4つの DMF が「変更時に測定」で動作中",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_05.png",
+  "out": "course/images/ch22/05_lineage.png",
+  "marks": [
+   {
+    "rect": [
+     334,
+     200,
+     30,
+     24
+    ],
+    "n": 1,
+    "label": "系列タブ",
+    "side": "right"
+   },
+   {
+    "rect": [
+     178,
+     322,
+     259,
+     262
+    ],
+    "n": 2,
+    "label": "上流：RAW のテーブル",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     533,
+     313,
+     260,
+     278
+    ],
+    "n": 3,
+    "label": "FCT_SALES（売上明細）",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     889,
+     282,
+     261,
+     340
+    ],
+    "n": 4,
+    "label": "下流：集計表とビュー",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_06.png",
+  "out": "course/images/ch22/06_dq_results.png",
+  "marks": [
+   {
+    "rect": [
+     410,
+     160,
+     610,
+     44
+    ],
+    "n": 1,
+    "label": "マイナス金額の注文を1件わざと入れる",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     362,
+     499,
+     910,
+     28
+    ],
+    "n": 2,
+    "label": "自作 DMF が 1 件を検知",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_07.png",
+  "out": "course/images/ch22/07_dq_tab.png",
+  "fills": [
+   [
+    518,
+    0,
+    248,
+    60
+   ]
+  ],
+  "crop": [
+   22,
+   22,
+   1236,
+   666
+  ],
+  "marks": [
+   {
+    "rect": [
+     236,
+     201,
+     70,
+     28
+    ],
+    "n": 1,
+    "label": "データ品質タブ",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     89,
+     465,
+     1147,
+     130
+    ],
+    "n": 2,
+    "label": "4つのうち1つが不合格",
+    "side": "top",
+    "dy": -8
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_08.png",
+  "out": "course/images/ch22/08_dq_custom.png",
+  "fills": [
+   [
+    518,
+    0,
+    248,
+    60
+   ]
+  ],
+  "crop": [
+   22,
+   22,
+   1236,
+   666
+  ],
+  "marks": [
+   {
+    "rect": [
+     89,
+     332,
+     1147,
+     168
+    ],
+    "n": 1,
+    "label": "自作 DMF は「カスタム」に表示",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     566,
+     451,
+     128,
+     26
+    ],
+    "n": 2,
+    "label": "期待値（VALUE = 0）に違反",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ }
+]

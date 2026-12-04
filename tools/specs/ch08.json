@@ -1,0 +1,21 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch08_01.png", "out": "course/images/ch08/01_chart_types.png", "marks": [
+  {"rect": [183,85,180,200], "n": 1, "label": "棒・折れ線・面・円・ヒートマップ・スコアカード・地図", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch08_02.png", "out": "course/images/ch08/02_line_by_region.png", "marks": [
+  {"rect": [182,58,180,24], "n": 1, "label": "折れ線グラフ", "side": "bottom", "dx": 60},
+  {"rect": [83,114,279,55], "n": 2, "label": "X軸＝月（時間分解能：月）", "side": "right"},
+  {"rect": [83,333,279,21], "n": 3, "label": "グループ化＝地域", "side": "right"},
+  {"rect": [427,52,356,39], "n": 4, "label": "地域ごとに線が分かれる", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch08_03.png", "out": "course/images/ch08/03_store_yoy.png", "marks": [
+  {"rect": [315,508,955,27], "n": 1, "label": "大宮駅店だけが前年割れ（-15.4%）", "side": "top", "dy": -60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch08_04.png", "out": "course/images/ch08/04_tile_editor.png", "marks": [
+  {"rect": [330,53,68,24], "n": 1, "label": "実行", "side": "right"},
+  {"rect": [330,130,552,218], "n": 2, "label": "タイルのプレビュー", "side": "bottom", "dx": -150, "dy": -130},
+  {"rect": [895,132,340,215], "n": 3, "label": "チャート型（スコアカード）", "side": "bottom"},
+  {"rect": [330,410,500,70], "n": 4, "label": "タイルのSQL", "side": "right"},
+  {"rect": [1177,53,48,24], "n": 5, "label": "保存", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch08_05.png", "out": "course/images/ch08/05_dashboard.png", "marks": [
+  {"rect": [324,142,458,170], "n": 1},
+  {"rect": [792,142,458,170], "n": 2},
+  {"rect": [324,322,935,320], "n": 3, "label": "①スコアカード ②棒グラフ ③折れ線グラフ", "side": "top", "dx": 0, "dy": 130},
+  {"rect": [324,101,79,24], "n": 4},
+  {"rect": [776,76,225,20], "n": 5}]}]

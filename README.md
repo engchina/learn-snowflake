@@ -1,1 +1,109 @@
-# learn-snowflake
+# ☕ さくらコーヒーで学ぶ Snowflake 実戦自習コース（全30章）
+
+架空のコーヒーチェーン **「さくらコーヒー株式会社」** のデータ推進室に配属された新人アナリスト ——
+それが、このコースでの **あなた** です。
+
+全国32店舗・会員1.5万人・約35万件の注文データ（すべて合成データ）を使い、
+**現場から届く「困りごと」を1つずつ解決しながら** Snowflake の機能を1つずつ身につけます。
+メニューを暗記するのではなく、「なぜその機能が必要なのか」をストーリーで理解するのがこのコースの狙いです。
+
+- 📸 すべての操作に **実画面のスクリーンショット＋ハイライト（番号付き赤枠）** 付き
+- 🧪 すべての SQL / Python は `course/sql/` にあり、そのまま実行可能
+- 🗂️ 合成データは `data/generate.py`（標準ライブラリのみ・seed 固定）で何度でも同じものを再生成可能
+- 🎓 初級 → 中級 → 上級、各10章。最後まで進めば「小白（初心者）」から「高手（エキスパート）」へ
+
+> 画面は 2026年12月時点の Snowsight（日本語 UI）です。Snowflake は頻繁に UI が更新されるため、
+> ボタンの位置や名称が多少異なる場合があります。その場合は **赤枠の「役割」** を手がかりに探してください。
+
+---
+
+## 登場人物とストーリー
+
+| 人物 | 役割 |
+|---|---|
+| **あなた** | データ推進室に配属された新人アナリスト。SQL はほぼ未経験。 |
+| **高橋 室長** | データ推進室長。毎章、現場の課題をあなたに渡してくれる。 |
+| **各店の店長たち** | 「売上が知りたい」「自分の店のデータだけ見たい」など、リアルな要望を出してくる。 |
+
+### 物語のあらすじ
+1. **第1部（初級）**：基幹システムから出てきた CSV を Snowflake に載せ、初めての売上レポートを店長会議に出す。
+2. **第2部（中級）**：チームが増え、権限・自動化・アプリ化が必要に。店長向けアプリを Streamlit で作る。
+3. **第3部（上級）**：個人情報を守りながら AI を活用。口コミから **大宮駅店の不調** を見抜き、マシン故障を予兆検知し、
+   最後は「データに何でも聞けるエージェント」を全社に展開する。
+
+---
+
+## 目次
+
+### 第1部 初級「さくらコーヒーへようこそ」
+| 章 | タイトル | 主な機能 |
+|---|---|---|
+| 01 | [Snowflake と Snowsight をはじめよう](course/01-beginner/ch01.md) | Snowsight UI、ナビゲーション、ロール切替、検索 |
+| 02 | [ワークスペースで初めての SQL](course/01-beginner/ch02.md) | Workspaces、SQL ファイル、コンテキスト、結果パネル |
+| 03 | [仮想ウェアハウスを理解する](course/01-beginner/ch03.md) | ウェアハウスの作成・サイズ・自動停止、クレジット |
+| 04 | [データベース・スキーマ・テーブルを作る](course/01-beginner/ch04.md) | DDL、データ型、カタログ（データベースエクスプローラー） |
+| 05 | [ローカルファイルをアップロードしてテーブルにする](course/01-beginner/ch05.md) | ファイルアップロード UI、スキーマ推論 |
+| 06 | [ステージと COPY INTO で売上データを一括ロード](course/01-beginner/ch06.md) | 内部ステージ、ファイル形式、COPY、エラー処理 |
+| 07 | [SQL で売上を分析する](course/01-beginner/ch07.md) | JOIN、集計、日付関数、ウィンドウ関数、QUALIFY |
+| 08 | [チャートとダッシュボードで可視化する](course/01-beginner/ch08.md) | 結果チャート、ダッシュボード |
+| 09 | [半構造化データ（JSON）を扱う](course/01-beginner/ch09.md) | VARIANT、パス記法、FLATTEN |
+| 10 | [タイムトラベル・UNDROP・ゼロコピークローン](course/01-beginner/ch10.md) | Time Travel、UNDROP、CLONE |
+
+### 第2部 中級「チームでデータを活かす」
+| 章 | タイトル | 主な機能 |
+|---|---|---|
+| 11 | [ロールベースアクセス制御（RBAC）](course/02-intermediate/ch11.md) | ロール、ユーザー、GRANT、ロール階層 |
+| 12 | [ビューで分析レイヤーを設計する](course/02-intermediate/ch12.md) | ビュー、セキュアビュー、マテリアライズドビュー |
+| 13 | [ストリームとタスクで差分処理を自動化](course/02-intermediate/ch13.md) | Stream、Task、タスクグラフ |
+| 14 | [ダイナミックテーブルで宣言的パイプライン](course/02-intermediate/ch14.md) | Dynamic Table、TARGET_LAG、リフレッシュ履歴 |
+| 15 | [Snowflake Notebooks で探索的分析](course/02-intermediate/ch15.md) | Notebooks、SQL/Python セル、RFM 分析 |
+| 16 | [Snowpark Python で DataFrame 処理](course/02-intermediate/ch16.md) | Snowpark DataFrame API |
+| 17 | [UDF とストアドプロシージャ](course/02-intermediate/ch17.md) | SQL/Python UDF、プロシージャ |
+| 18 | [Streamlit in Snowflake で店長向けアプリ](course/02-intermediate/ch18.md) | Streamlit in Snowflake |
+| 19 | [パフォーマンスとコストを管理する](course/02-intermediate/ch19.md) | クエリ履歴、クエリプロファイル、キャッシュ、リソースモニター、予算 |
+| 20 | [データ共有とマーケットプレイス](course/02-intermediate/ch20.md) | Marketplace、セキュアデータ共有、リスティング |
+
+### 第3部 上級「AI とガバナンスで高みへ」
+| 章 | タイトル | 主な機能 |
+|---|---|---|
+| 21 | [ガバナンス①：タグ・自動分類・マスキング](course/03-advanced/ch21.md) | Horizon、機密データ分類、マスキングポリシー |
+| 22 | [ガバナンス②：行アクセス・データ品質・リネージ](course/03-advanced/ch22.md) | 行アクセスポリシー、DMF、リネージ |
+| 23 | [Cortex AI 関数で口コミを分析する](course/03-advanced/ch23.md) | AI_SENTIMENT、AI_CLASSIFY、AI_TRANSLATE、AI_AGG 💳 |
+| 24 | [Cortex Search で社内マニュアル検索](course/03-advanced/ch24.md) | Cortex Search、RAG 💳 |
+| 25 | [セマンティックビューと Cortex Analyst](course/03-advanced/ch25.md) | Semantic View、自然言語→SQL |
+| 26 | [Cortex Agents で店長アシスタント](course/03-advanced/ch26.md) | Cortex Agents、Snowflake Intelligence 💳 |
+| 27 | [ML 関数で売上予測と異常検知](course/03-advanced/ch27.md) | FORECAST、ANOMALY_DETECTION |
+| 28 | [Snowflake ML：学習とモデルレジストリ](course/03-advanced/ch28.md) | Snowpark ML、Model Registry |
+| 29 | [Git 連携と CI/CD](course/03-advanced/ch29.md) | Git リポジトリ連携、EXECUTE IMMEDIATE FROM |
+| 30 | [総仕上げ：エンドツーエンドと次の一歩](course/03-advanced/ch30.md) | 全機能の振り返り、片付け、資格 |
+
+> 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
+> 該当する章では、トライアルで動く部分は実際の画面で、それ以外は SQL と期待される結果で解説しています。
+
+---
+
+## はじめる前に
+
+1. **Snowflake アカウント**：[30日間無料トライアル](https://signup.snowflake.com/) で十分です（Enterprise エディション推奨、リージョンは AWS 東京を推奨）。
+2. **合成データ**：このリポジトリの `data/output/` に生成済みです。自分で作り直す場合は：
+   ```powershell
+   python data/generate.py
+   ```
+3. **進め方**：各章は「📖 ストーリー → 🎯 ゴール → 🧪 ハンズオン → ✅ 確認 → 💡 まとめ → 📝 理解度チェック」の順で進みます。
+   章をまたいでデータを使い続けるので、**順番に進めてください**。
+
+## 合成データの全体像
+
+| ファイル | 件数 | 内容 | 主に使う章 |
+|---|---|---|---|
+| `master/stores.csv` | 32 | 店舗マスタ（都道府県・業態・座席数・緯度経度） | 5〜 |
+| `master/products.csv` | 30 | 商品マスタ（カテゴリ・価格・原価・季節限定） | 5〜 |
+| `master/customers.csv` | 15,000 | 会員マスタ（氏名・メール・電話などの**架空の個人情報**） | 5, 21 |
+| `sales/orders/*.csv.gz` | 約35万 | 注文ヘッダー（2025/1〜2026/11、月別23ファイル） | 6〜 |
+| `sales/order_items/*.csv.gz` | 約62万 | 注文明細 | 6〜 |
+| `app_events/app_events.json.gz` | 60,000 | モバイルアプリのイベントログ（JSON） | 9 |
+| `reviews/reviews.csv` | 4,000 | 店舗の口コミ（日本語＋一部英語） | 23 |
+| `telemetry/machine_telemetry.csv.gz` | 約14万 | エスプレッソマシンのセンサー値（毎時） | 27 |
+| `manuals/*.md` | 6 | 社内マニュアル | 24, 26 |
+
+> ⚠️ 氏名・メール・電話番号はすべてランダム生成された **架空のデータ** です（メールは `@example.com`、電話は `090-0000-xxxx`）。

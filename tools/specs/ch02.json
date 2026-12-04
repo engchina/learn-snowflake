@@ -1,0 +1,27 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_01.png", "out": "course/images/ch02/01_new_menu.png", "marks": [
+  {"rect": [68,67,198,23], "n": 1, "label": "新規追加", "side": "right"},
+  {"rect": [74,100,298,20], "n": 2, "label": "SQLファイル を選ぶ", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_02.png", "out": "course/images/ch02/02_editor.png", "marks": [
+  {"rect": [68,97,226,23], "n": 1, "label": "作成したファイル", "side": "bottom"},
+  {"rect": [324,63,65,23], "n": 2, "label": "実行ボタン", "side": "right"},
+  {"rect": [748,64,114,21], "n": 3},
+  {"rect": [867,64,141,21], "n": 4, "label": "③ロール ④ウェアハウス", "side": "bottom", "dx": -60},
+  {"rect": [1037,64,129,21], "n": 5, "label": "既定のDB/スキーマ", "side": "bottom", "dx": 30},
+  {"rect": [394,111,871,46], "n": 6, "label": "CoCo：日本語でSQLを生成", "side": "bottom", "dx": 200}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_03.png", "out": "course/images/ch02/03_run_statement.png", "marks": [
+  {"rect": [391,245,354,55], "n": 1, "label": "カーソルのある文だけ実行（Ctrl+Enter）", "side": "right"},
+  {"rect": [989,378,171,22], "n": 2, "label": "行数・実行時間", "side": "bottom"},
+  {"rect": [315,408,955,63], "n": 3, "label": "結果", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_04.png", "out": "course/images/ch02/04_result_grid.png", "marks": [
+  {"rect": [327,377,203,24], "n": 1, "label": "表示切替（表・チャート・ピボット）", "side": "top", "dx": 80},
+  {"rect": [924,378,50,22], "n": 2, "label": "検索・絞り込み", "side": "top", "dx": -60},
+  {"rect": [1175,378,80,22], "n": 3, "label": "拡大・ダウンロード・履歴", "side": "top", "dx": -40},
+  {"rect": [327,413,24,24], "n": 4},
+  {"rect": [364,444,906,62], "n": 5, "label": "④で切替：列ごとの統計（分布）", "side": "bottom", "dy": 80}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_05.png", "out": "course/images/ch02/05_run_all.png", "crop": [0,0,900,300], "marks": [
+  {"rect": [324,63,40,23], "n": 1, "label": "", "side": "right"},
+  {"rect": [366,91,130,49], "n": 2, "label": "すべて実行（Ctrl+Shift+Enter）", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch02_06.png", "out": "course/images/ch02/06_query_history.png", "marks": [
+  {"rect": [318,491,217,22], "n": 1, "label": "このファイル／すべてのファイル", "side": "right"},
+  {"rect": [318,521,660,107], "n": 2, "label": "実行したクエリと所要時間", "side": "top", "dy": -30},
+  {"rect": [982,521,274,107], "n": 3, "label": "クエリID", "side": "top"}]}]

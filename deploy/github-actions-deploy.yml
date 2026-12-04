@@ -1,0 +1,29 @@
+# 第29章 CI/CD の例：main ブランチに push されたら、Snowflake の Git リポジトリを更新してデプロイする
+# 使うときは .github/workflows/ にコピーし、GitHub の Secrets に接続情報を登録する。
+#   SNOWFLAKE_ACCOUNT / SNOWFLAKE_USER / SNOWFLAKE_PRIVATE_KEY（キーペア認証）
+name: deploy-to-snowflake
+
+on:
+  push:
+    branches: [main]
+    paths: ["deploy/**"]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SNOWFLAKE_CONNECTIONS_DEFAULT_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_CONNECTIONS_DEFAULT_USER: ${{ secrets.SNOWFLAKE_USER }}
+      SNOWFLAKE_CONNECTIONS_DEFAULT_PRIVATE_KEY_RAW: ${{ secrets.SNOWFLAKE_PRIVATE_KEY }}
+      SNOWFLAKE_CONNECTIONS_DEFAULT_AUTHENTICATOR: SNOWFLAKE_JWT
+      SNOWFLAKE_CONNECTIONS_DEFAULT_ROLE: SYSADMIN
+      SNOWFLAKE_CONNECTIONS_DEFAULT_WAREHOUSE: SAKURA_WH
+    steps:
+      - uses: actions/checkout@v4
+      - uses: snowflakedb/snowflake-cli-action@v1.5
+      - name: Fetch the latest commit into Snowflake
+        run: snow git fetch SAKURA_COFFEE.DEVOPS.COURSE_REPO
+      - name: Deploy to PROD
+        run: >
+          snow git execute "@SAKURA_COFFEE.DEVOPS.COURSE_REPO/branches/main/deploy/mart_weekly_sales.sql"
+          -D "env='PROD'"

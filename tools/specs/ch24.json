@@ -1,0 +1,133 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_01.png",
+  "out": "course/images/ch24/01_upload_manuals.png",
+  "marks": [
+   {
+    "rect": [
+     315,
+     168,
+     651,
+     274
+    ],
+    "n": 1,
+    "label": "マニュアル（.md）6ファイルを選択",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     315,
+     509,
+     461,
+     33
+    ],
+    "n": 2,
+    "label": "アップロード先：AI.DOC_STAGE",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_02.png",
+  "out": "course/images/ch24/02_doc_stage.png",
+  "marks": [
+   {
+    "rect": [
+     87,
+     328,
+     809,
+     245
+    ],
+    "n": 1,
+    "label": "6つの文書がステージに入った",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     944,
+     398,
+     201,
+     32
+    ],
+    "n": 2,
+    "label": "サーバー側暗号化（SNOWFLAKE_SSE）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_03.png",
+  "out": "course/images/ch24/03_chunks.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     153,
+     472,
+     162
+    ],
+    "n": 1,
+    "label": "箇条書きの行ごとに分割",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     988,
+     396,
+     60,
+     24
+    ],
+    "n": 2,
+    "label": "26 チャンク",
+    "side": "left",
+    "dx": -6
+   },
+   {
+    "rect": [
+     363,
+     526,
+     905,
+     150
+    ],
+    "n": 3,
+    "label": "先頭に文書タイトルを付けたチャンク",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_04.png",
+  "out": "course/images/ch24/04_trial_error.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     170,
+     582,
+     147
+    ],
+    "n": 1,
+    "label": "Cortex Search サービスを作成すると…",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     606,
+     536,
+     377,
+     30
+    ],
+    "n": 2,
+    "label": "埋め込み（EMBED_TEXT）がトライアルでは使えない",
+    "side": "top",
+    "dy": -60
+   }
+  ]
+ }
+]

@@ -1,0 +1,25 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_01.png", "out": "course/images/ch20/01_marketplace_search.png", "marks": [
+  {"rect": [96,73,725,32], "n": 1, "label": "キーワードで検索", "side": "bottom", "dx": 200},
+  {"rect": [378,128,232,24], "n": 2, "label": "東京リージョンで使えるものに絞り込み", "side": "right"},
+  {"rect": [378,215,850,210], "n": 3, "label": "無料の天気データ", "side": "left", "dx": 0, "dy": 0}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_02.png", "out": "course/images/ch20/02_listing.png", "marks": [
+  {"rect": [180,212,475,30], "n": 1, "label": "提供元・無料・無制限アクセス", "side": "bottom"},
+  {"rect": [96,295,700,35], "n": 2, "label": "概要・データ辞書・クエリ例", "side": "bottom", "dx": 100},
+  {"rect": [973,148,256,40], "n": 3, "label": "取得", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_03.png", "out": "course/images/ch20/03_get_dialog.png", "marks": [
+  {"rect": [380,155,510,36], "n": 1, "label": "自分のアカウントでのDB名", "side": "right", "dx": -10},
+  {"rect": [380,280,510,36], "n": 2, "label": "使えるロールを追加", "side": "right"},
+  {"rect": [347,505,610,140], "n": 3, "label": "利用規約（連絡先が提供者に共有される）", "side": "top", "dy": -5}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_04.png", "out": "course/images/ch20/04_ready.png", "marks": [
+  {"rect": [560,310,165,22], "n": 1, "label": "WEATHER_FROSTBYTE ができた", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_05.png", "out": "course/images/ch20/05_query_weather.png", "marks": [
+  {"rect": [409,163,385,19], "n": 1, "label": "共有DBを普通にSELECT", "side": "right"},
+  {"rect": [409,110,500,18], "n": 2, "label": "°F → ℃ に換算", "side": "right", "dx": -120, "dy": -40},
+  {"rect": [315,410,955,30], "n": 3, "label": "東京 12/2 の平均気温（昨日までのデータ）", "side": "bottom", "dy": 40}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_06.png", "out": "course/images/ch20/06_weather_x_sales.png", "marks": [
+  {"rect": [409,163,550,19], "n": 1, "label": "天気（共有データ）と売上（自社データ）を JOIN", "side": "right", "dx": -300, "dy": 30},
+  {"rect": [940,410,330,215], "n": 2, "label": "25℃以上ではアイスが 66%", "side": "left"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch20_07.png", "out": "course/images/ch20/07_share_grants.png", "marks": [
+  {"rect": [409,170,330,38], "n": 1, "label": "シェア（共有の箱）を作る", "side": "right"},
+  {"rect": [409,224,690,58], "n": 2, "label": "見せるものだけを GRANT", "side": "right", "dx": -300, "dy": 55},
+  {"rect": [315,442,955,85], "n": 3, "label": "DB・スキーマの USAGE とセキュアビューの SELECT だけ", "side": "bottom"}]}]

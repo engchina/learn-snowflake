@@ -1,0 +1,308 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_01.png",
+  "out": "course/images/ch25/01_create_sv.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     105,
+     651,
+     193
+    ],
+    "n": 1,
+    "label": "指標（METRICS）に同義語と説明を付ける",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     985,
+     396,
+     62,
+     24
+    ],
+    "n": 2,
+    "label": "定義の中身",
+    "side": "left",
+    "dx": -6
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_02.png",
+  "out": "course/images/ch25/02_query_sv.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     188,
+     560,
+     160
+    ],
+    "n": 1,
+    "label": "次元と指標を選ぶだけ（JOIN・GROUP BY 不要）",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     363,
+     525,
+     905,
+     148
+    ],
+    "n": 2,
+    "label": "2026年11月の店舗別 売上・注文数・客単価",
+    "side": "top",
+    "dy": -44
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_03.png",
+  "out": "course/images/ch25/03_manager_sv.png",
+  "marks": [
+   {
+    "rect": [
+     671,
+     64,
+     131,
+     24
+    ],
+    "n": 1,
+    "label": "大宮駅店の店長ロール",
+    "side": "left",
+    "dx": -6
+   },
+   {
+    "rect": [
+     363,
+     462,
+     905,
+     196
+    ],
+    "n": 2,
+    "label": "行アクセスポリシーが効いて大宮駅店だけ",
+    "side": "top",
+    "dy": -44
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_04.png",
+  "out": "course/images/ch25/04_analyst_list.png",
+  "marks": [
+   {
+    "rect": [
+     288,
+     335,
+     246,
+     31
+    ],
+    "n": 1,
+    "label": "データベースとスキーマを選ぶ",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     288,
+     404,
+     952,
+     38
+    ],
+    "n": 2,
+    "label": "作ったセマンティックビュー",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_05.png",
+  "out": "course/images/ch25/05_sv_editor.png",
+  "marks": [
+   {
+    "rect": [
+     319,
+     66,
+     297,
+     24
+    ],
+    "n": 1,
+    "label": "ビジュアル／YAML／ダイアグラムで編集",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     809,
+     153,
+     345,
+     22
+    ],
+    "n": 2,
+    "label": "右側でプレイグラウンドを試せる",
+    "side": "bottom",
+    "dy": 8
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_06.png",
+  "out": "course/images/ch25/06_sv_diagram.png",
+  "marks": [
+   {
+    "rect": [
+     487,
+     360,
+     237,
+     40
+    ],
+    "n": 1,
+    "label": "売上明細（ファクト）",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     861,
+     299,
+     237,
+     161
+    ],
+    "n": 2,
+    "label": "店舗・商品（多対1でつながる）",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_07.png",
+  "out": "course/images/ch25/07_analyst_answer.png",
+  "marks": [
+   {
+    "rect": [
+     973,
+     260,
+     280,
+     26
+    ],
+    "n": 1,
+    "label": "日本語で質問",
+    "side": "bottom",
+    "dy": 8
+   },
+   {
+    "rect": [
+     326,
+     378,
+     927,
+     49
+    ],
+    "n": 2,
+    "label": "答え：六本木ヒルズ前店（②の SQL と一致）",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_08.png",
+  "out": "course/images/ch25/08_analyst_sql.png",
+  "marks": [
+   {
+    "rect": [
+     328,
+     229,
+     925,
+     248
+    ],
+    "n": 1,
+    "label": "Cortex Analyst が生成した SQL（SEMANTIC_VIEW 句）",
+    "side": "bottom",
+    "dy": 8
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_09.png",
+  "out": "course/images/ch25/09_zero_rows.png",
+  "marks": [
+   {
+    "rect": [
+     326,
+     271,
+     185,
+     18
+    ],
+    "n": 1,
+    "label": "0 行…",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     367,
+     451,
+     193,
+     17
+    ],
+    "n": 2,
+    "label": "正式名は「さくらコーヒー 大宮駅店」なので一致しない",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_10.png",
+  "out": "course/images/ch25/10_short_name.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     249,
+     745,
+     52
+    ],
+    "n": 1,
+    "label": "短い店名の次元を追加",
+    "side": "left",
+    "dx": -6
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch25_11.png",
+  "out": "course/images/ch25/11_fixed_answer.png",
+  "marks": [
+   {
+    "rect": [
+     326,
+     315,
+     545,
+     17
+    ],
+    "n": 1,
+    "label": "短い店名（store_short_name）で絞り込んだ",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     326,
+     339,
+     927,
+     207
+    ],
+    "n": 2,
+    "label": "大宮駅店の月別推移が返った",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ }
+]

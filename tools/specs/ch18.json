@@ -1,0 +1,192 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_01.png",
+  "out": "course/images/ch18/01_editor_preview.png",
+  "marks": [
+   {
+    "rect": [
+     82,
+     100,
+     213,
+     150
+    ],
+    "n": 1,
+    "label": "アプリはフォルダー",
+    "side": "bottom"
+   },
+   {
+    "rect": [
+     324,
+     63,
+     48,
+     24
+    ],
+    "n": 2,
+    "label": "実行",
+    "side": "right"
+   },
+   {
+    "rect": [
+     390,
+     100,
+     385,
+     540
+    ],
+    "n": 3,
+    "label": "Python のコード",
+    "side": "top",
+    "dy": 40,
+    "dx": 0
+   },
+   {
+    "rect": [
+     795,
+     100,
+     480,
+     480
+    ],
+    "n": 4,
+    "label": "アプリのプレビュー",
+    "side": "bottom"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_02.png",
+  "out": "course/images/ch18/02_deploy_settings.png",
+  "marks": [
+   {
+    "rect": [
+     497,
+     345,
+     330,
+     33
+    ],
+    "n": 1,
+    "label": "アプリのタイトル",
+    "side": "right",
+    "dx": 0
+   },
+   {
+    "rect": [
+     497,
+     515,
+     612,
+     31
+    ],
+    "n": 2,
+    "label": "保存先：SAKURA_COFFEE.ANALYTICS",
+    "side": "top",
+    "dy": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_03.png",
+  "out": "course/images/ch18/03_deploy.png",
+  "marks": [
+   {
+    "rect": [
+     282,
+     140,
+     452,
+     55
+    ],
+    "n": 1,
+    "label": "デプロイ先（コンテナ＋SAKURA_WH）",
+    "side": "bottom",
+    "dx": 0,
+    "dy": 50
+   },
+   {
+    "rect": [
+     665,
+     207,
+     68,
+     24
+    ],
+    "n": 2,
+    "label": "展開（デプロイ）",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_04.png",
+  "out": "course/images/ch18/04_apps_list.png",
+  "marks": [
+   {
+    "rect": [
+     100,
+     268,
+     1135,
+     40
+    ],
+    "n": 1,
+    "label": "デプロイしたアプリ",
+    "side": "bottom"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_05.png",
+  "out": "course/images/ch18/05_app_running.png",
+  "marks": [
+   {
+    "rect": [
+     126,
+     215,
+     1000,
+     55
+    ],
+    "n": 1,
+    "label": "店舗と期間を選ぶ",
+    "side": "top",
+    "dy": -30,
+    "dx": -200
+   },
+   {
+    "rect": [
+     126,
+     280,
+     950,
+     60
+    ],
+    "n": 2,
+    "label": "KPI カード",
+    "side": "bottom",
+    "dx": 300,
+    "dy": -10
+   },
+   {
+    "rect": [
+     957,
+     10,
+     98,
+     34
+    ],
+    "n": 3,
+    "label": "アプリの状態",
+    "side": "bottom"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_06.png",
+  "out": "course/images/ch18/06_share.png",
+  "marks": [
+   {
+    "rect": [
+     373,
+     377,
+     525,
+     30
+    ],
+    "n": 1,
+    "label": "店長ロールに共有（表示のみ）",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ }
+]

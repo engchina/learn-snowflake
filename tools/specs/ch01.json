@@ -1,0 +1,24 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch01_01.png", "out": "course/images/ch01/01_home.png",
+  "marks": [
+    {"rect": [14, 64, 205, 28], "n": 1, "label": "ホーム / CoCo（AIアシスタント）", "side": "right"},
+    {"rect": [14, 106, 205, 345], "n": 2, "label": "ナビゲーションメニュー", "side": "right", "dy": 40},
+    {"rect": [282, 100, 940, 32], "n": 3, "label": "ユニバーサル検索", "side": "bottom", "dx": 300},
+    {"rect": [281, 208, 940, 98], "n": 4, "label": "クイックアクション", "side": "bottom", "dx": 300},
+    {"rect": [12, 485, 210, 112], "n": 5, "label": "トライアルの残りクレジット", "side": "right"},
+    {"rect": [12, 615, 160, 42], "n": 6, "label": "ユーザーメニュー（ロール切替など）", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch01_02.png", "out": "course/images/ch01/02_user_menu.png",
+  "marks": [
+    {"rect": [16, 140, 250, 48], "n": 1, "label": "現在のロール（クリックで切替）", "side": "right"},
+    {"rect": [16, 204, 250, 48], "n": 2, "label": "アカウント情報", "side": "right"},
+    {"rect": [16, 268, 250, 26], "n": 3, "label": "個人設定（言語・既定ロールなど）", "side": "right"},
+    {"rect": [16, 460, 250, 26], "n": 4, "label": "公式ドキュメント", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch01_03.png", "out": "course/images/ch01/03_switch_role.png",
+  "marks": [
+    {"rect": [16, 140, 250, 48], "n": 1, "label": "", "side": "right"},
+    {"rect": [278, 200, 375, 228], "n": 2, "label": "このアカウントで使えるロール一覧", "side": "right", "dx": 0},
+    {"rect": [286, 360, 360, 22], "n": 3, "pad": 2}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch01_04.png", "out": "course/images/ch01/04_preferences.png",
+  "marks": [
+    {"rect": [978, 233, 108, 32], "n": 1, "label": "表示言語", "side": "left"},
+    {"rect": [906, 399, 180, 32], "n": 2, "label": "既定のロール", "side": "left"},
+    {"rect": [920, 471, 166, 32], "n": 3, "label": "既定のウェアハウス", "side": "left"}]}]

@@ -1,0 +1,16 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch11_01.png", "out": "course/images/ch11/01_store_manager_ok.png", "marks": [
+  {"rect": [740,64,130,21], "n": 1, "label": "店長ロールで実行中", "side": "bottom", "dx": -40},
+  {"rect": [315,442,955,165], "n": 2, "label": "ANALYTICS のデータは見られる", "side": "top", "dy": -60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch11_02.png", "out": "course/images/ch11/02_secondary_roles_trap.png", "marks": [
+  {"rect": [409,307,430,19], "n": 1, "label": "見えないはずの個人情報テーブル", "side": "right"},
+  {"rect": [315,442,955,170], "n": 2, "label": "見えてしまった！（セカンダリロールの影響）", "side": "top", "dy": -60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch11_03.png", "out": "course/images/ch11/03_access_denied.png", "marks": [
+  {"rect": [409,261,430,19], "n": 1, "label": "USE SECONDARY ROLES NONE の後で実行", "side": "right"},
+  {"rect": [372,508,839,34], "n": 2, "label": "店長ロールには RAW の USAGE がない → 拒否", "side": "top", "dy": -50}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch11_04.png", "out": "course/images/ch11/04_show_grants.png", "marks": [
+  {"rect": [409,307,270,19], "n": 1, "label": "SHOW GRANTS TO ROLE", "side": "right"},
+  {"rect": [580,442,380,170], "n": 2, "label": "どのオブジェクトに・どの権限が", "side": "top", "dy": -60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch11_05.png", "out": "course/images/ch11/05_role_graph.png", "marks": [
+  {"rect": [96,141,146,32], "n": 1, "label": "グラフ表示", "side": "right"},
+  {"rect": [796,394,161,237], "n": 2, "label": "SYSADMIN の下に カスタムロールの階層", "side": "left", "dx": 0, "dy": 60},
+  {"rect": [980,250,260,200], "n": 3, "label": "コメント・所有者", "side": "bottom"}]}]

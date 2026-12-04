@@ -1,0 +1,23 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_01.png", "out": "course/images/ch15/01_connect.png", "marks": [
+  {"rect": [461,254,404,32], "n": 1, "label": "PyPI からパッケージを入れられる", "side": "left", "dx": -10},
+  {"rect": [461,406,404,32], "n": 2, "label": "ランタイム（Python 3.12）", "side": "left"},
+  {"rect": [461,491,404,80], "n": 3, "label": "コンピュートプール（コンテナ）", "side": "left"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_02.png", "out": "course/images/ch15/02_idle_timeout.png", "marks": [
+  {"rect": [466,340,393,30], "n": 1, "label": "30分 を選ぶ（既定は24時間）", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_03.png", "out": "course/images/ch15/03_sql_cell.png", "marks": [
+  {"rect": [820,113,40,20], "n": 1, "label": "セルの種類（SQL）", "side": "left"},
+  {"rect": [415,145,600,355], "n": 2, "label": "RFM を計算してテーブルに保存", "side": "right", "dx": -200, "dy": -120},
+  {"rect": [347,618,123,24], "n": 3, "label": "結果は Python 変数 dataframe_1 になる", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_04.png", "out": "course/images/ch15/04_python_segment.png", "marks": [
+  {"rect": [415,125,345,100], "n": 1, "label": "R と F のスコアでセグメント判定", "side": "right"},
+  {"rect": [415,268,345,145], "n": 2, "label": "pandas で集計", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_05.png", "out": "course/images/ch15/05_altair_chart.png", "marks": [
+  {"rect": [415,140,630,200], "n": 1, "label": "Altair で散布図", "side": "bottom", "dx": 250, "dy": -30},
+  {"rect": [905,322,130,70], "n": 2, "label": "日本語もOK", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_06.png", "out": "course/images/ch15/06_write_back.png", "marks": [
+  {"rect": [415,203,630,125], "n": 1, "label": "pandas → Snowflake テーブルへ書き戻し", "side": "bottom", "dx": 200, "dy": 160},
+  {"rect": [355,360,350,155], "n": 2, "label": "5つのセグメントの人数", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch15_07.png", "out": "course/images/ch15/07_kernel_menu.png", "marks": [
+  {"rect": [513,100,400,62], "n": 1, "label": "カーネルの停止・再起動", "side": "left"},
+  {"rect": [540,280,350,20], "n": 2, "label": "アイドル30分で自動停止", "side": "left"},
+  {"rect": [513,415,400,22], "n": 3, "label": "サービスを管理", "side": "left"}]}]

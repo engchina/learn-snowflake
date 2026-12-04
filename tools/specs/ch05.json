@@ -1,0 +1,36 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_01.png", "out": "course/images/ch05/01_add_data.png", "marks": [
+  {"rect": [14,260,205,28], "n": 1, "label": "取り込み", "side": "right"},
+  {"rect": [648,97,340,95], "n": 2, "label": "この章：テーブルにデータをロード", "side": "right", "dx": -200, "dy": 70},
+  {"rect": [284,217,340,95], "n": 3, "label": "次の章：ステージ", "side": "right", "dx": -170, "dy": 70}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_02.png", "out": "course/images/ch05/02_upload_dialog.png", "marks": [
+  {"rect": [608,342,54,32], "n": 1, "label": "ファイルを選ぶ（ドラッグ＆ドロップも可）", "side": "right"},
+  {"rect": [290,467,691,42], "n": 2, "label": "1ファイル250MBまで・CSV/JSON/Parquetなど", "side": "bottom"},
+  {"rect": [870,82,122,24], "n": 3, "label": "使うウェアハウス", "side": "left"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_03.png", "out": "course/images/ch05/03_target.png", "marks": [
+  {"rect": [883,82,108,24], "n": 1, "label": "SAKURA_WH に変更", "side": "bottom"},
+  {"rect": [290,302,268,34], "n": 2, "label": "SAKURA_COFFEE.RAW", "side": "right"},
+  {"rect": [290,386,691,32], "n": 3, "label": "新しいテーブルを作成", "side": "top", "dx": 200},
+  {"rect": [290,457,691,34], "n": 4, "label": "テーブル名 STORES", "side": "bottom"},
+  {"rect": [938,575,53,32], "n": 5}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_04.png", "out": "course/images/ch05/04_schema_infer.png", "marks": [
+  {"rect": [70,200,435,355], "n": 1, "label": "ファイル形式（区切り文字・ヘッダーなど）", "side": "top"},
+  {"rect": [587,309,170,250], "n": 2, "label": "推論された型", "side": "top", "dy": 20},
+  {"rect": [765,309,165,250], "n": 3, "label": "列名", "side": "top", "dy": 20},
+  {"rect": [940,309,270,250], "n": 4, "label": "データの例", "side": "top", "dy": 20},
+  {"rect": [59,576,85,30], "n": 5, "label": "裏で動くSQLを見る", "side": "right"},
+  {"rect": [1156,576,68,30], "n": 6}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_05.png", "out": "course/images/ch05/05_generated_sql.png", "marks": [
+  {"rect": [106,212,1088,55], "n": 1, "label": "① テーブル作成", "side": "top", "dx": 300},
+  {"rect": [106,286,728,178], "n": 2, "label": "② ファイル形式（一時）", "side": "right"},
+  {"rect": [106,484,563,71], "n": 3, "label": "③ 一時ステージから COPY INTO", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_06.png", "out": "course/images/ch05/06_loaded.png", "marks": [
+  {"rect": [385,268,511,36], "n": 1, "label": "32行ロード成功", "side": "top", "dy": -14},
+  {"rect": [370,333,540,75], "n": 2, "label": "続けてSQLで確認できる", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_07.png", "out": "course/images/ch05/07_counts.png", "marks": [
+  {"rect": [395,148,620,90], "n": 1, "label": "UNION ALL で3つの件数を縦に並べる", "side": "right", "dx": -100, "dy": -50},
+  {"rect": [315,345,955,95], "n": 2, "label": "32 / 30 / 15,000 件", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_08.png", "out": "course/images/ch05/08_inferred_types.png", "marks": [
+  {"rect": [493,444,169,195], "n": 1, "label": "自動推論：VARCHAR(最大長)・NUMBER(38,0)・BOOLEAN", "side": "right", "dx": 180, "dy": -150}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch05_09.png", "out": "course/images/ch05/09_region.png", "marks": [
+  {"rect": [406,135,542,53], "n": 1, "label": "COMMENT ON で説明を付ける", "side": "right"},
+  {"rect": [315,408,955,200], "n": 2, "label": "関東に14店舗が集中", "side": "bottom"}]}]

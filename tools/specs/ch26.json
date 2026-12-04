@@ -1,0 +1,248 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_01.png",
+  "out": "course/images/ch26/01_search_manual_udf.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     122,
+     358,
+     171
+    ],
+    "n": 1,
+    "label": "キーワードでマニュアルを探す関数",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     363,
+     468,
+     905,
+     18
+    ],
+    "n": 2,
+    "label": "「モバイルオーダー 返金」で該当箇所が返る",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_02.png",
+  "out": "course/images/ch26/02_create_agent.png",
+  "marks": [
+   {
+    "rect": [
+     373,
+     248,
+     534,
+     32
+    ],
+    "n": 1,
+    "label": "置き場所：SAKURA_COFFEE.AI",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     373,
+     327,
+     534,
+     32
+    ],
+    "n": 2,
+    "label": "オブジェクト名",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     373,
+     476,
+     534,
+     32
+    ],
+    "n": 3,
+    "label": "表示名",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_03.png",
+  "out": "course/images/ch26/03_add_analyst_tool.png",
+  "marks": [
+   {
+    "rect": [
+     348,
+     137,
+     729,
+     71
+    ],
+    "n": 1,
+    "label": "第25章のセマンティックビュー",
+    "side": "left",
+    "dx": -10
+   },
+   {
+    "rect": [
+     337,
+     268,
+     740,
+     32
+    ],
+    "n": 2,
+    "label": "ツール名",
+    "side": "left",
+    "dx": -10
+   },
+   {
+    "rect": [
+     337,
+     389,
+     740,
+     66
+    ],
+    "n": 3,
+    "label": "いつ使うツールかを説明（AI が読む）",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_04.png",
+  "out": "course/images/ch26/04_add_custom_tool.png",
+  "marks": [
+   {
+    "rect": [
+     393,
+     133,
+     687,
+     55
+    ],
+    "n": 1,
+    "label": "ツールの説明",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     406,
+     462,
+     611,
+     32
+    ],
+    "n": 2,
+    "label": "関数の引数が自動で入る",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     406,
+     542,
+     659,
+     35
+    ],
+    "n": 3,
+    "label": "引数の渡し方を説明",
+    "side": "bottom",
+    "dy": 4
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_05.png",
+  "out": "course/images/ch26/05_agent_tools.png",
+  "marks": [
+   {
+    "rect": [
+     112,
+     229,
+     1121,
+     90
+    ],
+    "n": 1,
+    "label": "数字の質問用：Cortex Analyst",
+    "side": "bottom",
+    "dy": 6
+   },
+   {
+    "rect": [
+     112,
+     533,
+     1121,
+     136
+    ],
+    "n": 2,
+    "label": "マニュアルの質問用：カスタムツール",
+    "side": "top",
+    "dy": -6
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_06.png",
+  "out": "course/images/ch26/06_preview_trial_error.png",
+  "marks": [
+   {
+    "rect": [
+     739,
+     247,
+     477,
+     20
+    ],
+    "n": 1,
+    "label": "数字とマニュアルの両方が必要な質問",
+    "side": "bottom",
+    "dy": 10
+   },
+   {
+    "rect": [
+     120,
+     357,
+     925,
+     41
+    ],
+    "n": 2,
+    "label": "トライアルではエージェントを実行できない",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_07.png",
+  "out": "course/images/ch26/07_show_agents.png",
+  "marks": [
+   {
+    "rect": [
+     411,
+     284,
+     564,
+     18
+    ],
+    "n": 1,
+    "label": "店長ロールにも使わせる",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     363,
+     463,
+     907,
+     27
+    ],
+    "n": 2,
+    "label": "エージェントは SQL でも管理できるオブジェクト",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ }
+]

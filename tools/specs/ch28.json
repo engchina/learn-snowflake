@@ -1,0 +1,196 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_01.png",
+  "out": "course/images/ch28/01_features.png",
+  "marks": [
+   {
+    "rect": [
+     416,
+     140,
+     629,
+     149
+    ],
+    "n": 1,
+    "label": "店舗の種類・土日・祝日・季節などを数値の特徴量に",
+    "side": "bottom",
+    "dy": 4
+   },
+   {
+    "rect": [
+     350,
+     463,
+     695,
+     26
+    ],
+    "n": 2,
+    "label": "店舗 × 日付ごとに1行",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_02.png",
+  "out": "course/images/ch28/02_train.png",
+  "marks": [
+   {
+    "rect": [
+     416,
+     166,
+     345,
+     22
+    ],
+    "n": 1,
+    "label": "日付で学習用とテスト用に分ける",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     348,
+     358,
+     378,
+     44
+    ],
+    "n": 2,
+    "label": "テスト期間の平均誤差率 31.5%",
+    "side": "right",
+    "dx": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_03.png",
+  "out": "course/images/ch28/03_importance.png",
+  "marks": [
+   {
+    "rect": [
+     348,
+     320,
+     688,
+     112
+    ],
+    "n": 1,
+    "label": "店舗の立地と土日・祝日が効いている",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_04.png",
+  "out": "course/images/ch28/04_registry.png",
+  "marks": [
+   {
+    "rect": [
+     416,
+     232,
+     484,
+     126
+    ],
+    "n": 1,
+    "label": "モデルと評価指標をレジストリに登録",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     348,
+     505,
+     697,
+     27
+    ],
+    "n": 2,
+    "label": "SAKURA_COFFEE.ML のオブジェクトになった",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_05.png",
+  "out": "course/images/ch28/05_predict_sql.png",
+  "marks": [
+   {
+    "rect": [
+     416,
+     220,
+     200,
+     42
+    ],
+    "n": 1,
+    "label": "店舗の属性は STORES から",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     463,
+     306,
+     582,
+     44
+    ],
+    "n": 2,
+    "label": "モデル!PREDICT(...) を SQL から呼ぶ",
+    "side": "right",
+    "dx": -200,
+    "dy": -40
+   },
+   {
+    "rect": [
+     348,
+     596,
+     688,
+     56
+    ],
+    "n": 3,
+    "label": "オフィス街の店なので土日は下がる",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch28_06.png",
+  "out": "course/images/ch28/06_model_version.png",
+  "marks": [
+   {
+    "rect": [
+     96,
+     223,
+     713,
+     40
+    ],
+    "n": 1,
+    "label": "登録時の評価指標",
+    "side": "right",
+    "dx": -230
+   },
+   {
+    "rect": [
+     96,
+     389,
+     713,
+     171
+    ],
+    "n": 2,
+    "label": "PREDICT 関数と8つの入力",
+    "side": "right",
+    "dx": -260,
+    "dy": -65
+   },
+   {
+    "rect": [
+     848,
+     442,
+     389,
+     48
+    ],
+    "n": 3,
+    "label": "学習フレームワーク",
+    "side": "bottom",
+    "dy": 8
+   }
+  ]
+ }
+]

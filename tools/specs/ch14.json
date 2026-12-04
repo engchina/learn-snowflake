@@ -1,0 +1,14 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch14_01.png", "out": "course/images/ch14/01_show_dt.png", "marks": [
+  {"rect": [565,444,185,55], "n": 1, "label": "目標の鮮度", "side": "bottom"},
+  {"rect": [753,444,182,55], "n": 2, "label": "更新方式：差分／適応型", "side": "bottom"},
+  {"rect": [1128,444,142,55], "n": 3, "label": "行数", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch14_02.png", "out": "course/images/ch14/02_refresh.png", "marks": [
+  {"rect": [409,224,328,18], "n": 1, "label": "今すぐ更新（上流も連動）", "side": "right"},
+  {"rect": [315,527,955,28], "n": 2, "label": "12/2 が反映された", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch14_03.png", "out": "course/images/ch14/03_refresh_history.png", "marks": [
+  {"rect": [645,444,328,55], "n": 1, "label": "手動更新も INCREMENTAL（差分だけ処理）", "side": "bottom", "dy": 60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch14_04.png", "out": "course/images/ch14/04_dt_graph.png", "marks": [
+  {"rect": [415,305,170,207], "n": 1, "label": "元の RAW テーブル", "side": "bottom"},
+  {"rect": [632,375,335,70], "n": 2, "label": "ダイナミックテーブルの連鎖", "side": "bottom", "dy": 80},
+  {"rect": [862,198,90,22], "n": 3, "label": "更新履歴", "side": "right"},
+  {"rect": [985,330,280,320], "n": 4, "label": "現在のラグ・状態", "side": "left", "dy": 140}]}]

@@ -1,0 +1,37 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_01.png", "out": "course/images/ch06/01_stage_empty.png", "marks": [
+  {"rect": [120,418,248,29], "n": 1, "label": "RAW → ステージ → SALES_STAGE", "side": "bottom"},
+  {"rect": [940,365,300,105], "n": 2, "label": "内部ステージ・ディレクトリテーブル有効", "side": "bottom"},
+  {"rect": [1016,24,199,32], "n": 3, "label": "ファイルをアップロード", "side": "bottom", "dx": -40}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_02.png", "out": "course/images/ch06/02_upload_orders.png", "marks": [
+  {"rect": [315,168,650,272], "n": 1, "label": "23ファイルをまとめて選択", "side": "right", "dx": -120, "dy": -150},
+  {"rect": [314,508,480,34], "n": 2, "label": "アップロード先ステージ", "side": "right"},
+  {"rect": [313,604,652,34], "n": 3, "label": "フォルダー：orders", "side": "top", "dx": 200}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_03.png", "out": "course/images/ch06/03_stage_files.png", "marks": [
+  {"rect": [400,268,230,20], "n": 1, "label": "合計46ファイル", "side": "right"},
+  {"rect": [400,325,500,80], "n": 2, "label": "フォルダーごとに整理された", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_04.png", "out": "course/images/ch06/04_list.png", "marks": [
+  {"rect": [409,315,135,17], "n": 1, "label": "LIST @ステージ名", "side": "right"},
+  {"rect": [985,378,70,22], "n": 2, "label": "46行＝46ファイル", "side": "top", "dx": -60},
+  {"rect": [364,505,410,135], "n": 3, "label": "パス・サイズ・MD5・更新日時", "side": "right", "dx": 120, "dy": 60}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_05.png", "out": "course/images/ch06/05_query_stage.png", "marks": [
+  {"rect": [409,279,472,53], "n": 1, "label": "ロード前にファイルを直接 SELECT", "side": "right", "dx": -60, "dy": -45},
+  {"rect": [364,442,204,143], "n": 2, "label": "どのファイルの行か", "side": "bottom"},
+  {"rect": [569,406,701,178], "n": 3, "label": "$1, $2 ... ＝ 列番号", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_06.png", "out": "course/images/ch06/06_copy_error.png", "marks": [
+  {"rect": [406,261,254,54], "n": 1, "label": "既定（ABORT_STATEMENT）で COPY", "side": "right"},
+  {"rect": [372,495,839,60], "n": 2, "label": "2025年3月のファイル102行目：存在しない日付", "side": "top", "dy": -50},
+  {"rect": [758,567,70,26], "n": 3, "label": "CoCo が修正案を出してくれる", "side": "right"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_07.png", "out": "course/images/ch06/07_validation.png", "crop": [315,335,965,200], "dim": false, "marks": [
+  {"rect": [364,442,315,78], "n": 1, "label": "", "pad": 2},
+  {"rect": [685,442,325,78], "n": 2, "label": "", "pad": 2},
+  {"rect": [890,405,95,115], "n": 3, "label": "", "pad": 2}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_08.png", "out": "course/images/ch06/08_on_error_continue.png", "marks": [
+  {"rect": [406,261,330,72], "n": 1, "label": "ON_ERROR = CONTINUE", "side": "right"},
+  {"rect": [640,440,95,62], "n": 2, "label": "LOADED 22 / PARTIALLY 1", "side": "top", "dy": -48},
+  {"rect": [1085,440,95,62], "n": 3, "label": "エラー行数（0〜3）", "side": "top", "dy": -48}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_09.png", "out": "course/images/ch06/09_no_duplicate.png", "marks": [
+  {"rect": [406,269,330,62], "n": 1, "label": "同じ COPY をもう一度", "side": "right"},
+  {"rect": [364,440,500,22], "n": 2, "label": "0ファイル処理＝二重ロードされない", "side": "bottom"}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch06_10.png", "out": "course/images/ch06/10_copy_history.png", "marks": [
+  {"rect": [406,243,490,90], "n": 1, "label": "COPY_HISTORY 関数", "side": "right"},
+  {"rect": [364,570,900,26], "n": 2, "label": "2025/03 は Partially loaded（3行エラー）", "side": "bottom"}]}]

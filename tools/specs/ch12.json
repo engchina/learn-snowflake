@@ -1,0 +1,18 @@
+[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch12_01.png", "out": "course/images/ch12/01_view.png", "marks": [
+  {"rect": [700,64,155,21], "n": 1, "label": "アナリストロールで作成", "side": "bottom", "dx": -60},
+  {"rect": [409,245,218,86], "n": 2, "label": "ビューもテーブルと同じように SELECT", "side": "right"},
+  {"rect": [315,442,955,190], "n": 3, "label": "店舗×日 の売上（大宮駅店）", "side": "top", "dy": -60, "dx": 250}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch12_02.png", "out": "course/images/ch12/02_secure_view_as_manager.png", "marks": [
+  {"rect": [655,64,205,21], "n": 1, "label": "店長ロール", "side": "bottom", "dx": -40},
+  {"rect": [409,261,200,19], "n": 2, "label": "セキュアビュー経由", "side": "right"},
+  {"rect": [315,442,955,190], "n": 3, "label": "個人情報なしの集計だけが見える", "side": "top", "dy": -60, "dx": 250}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch12_03.png", "out": "course/images/ch12/03_secure_ddl_hidden.png", "marks": [
+  {"rect": [409,315,510,19], "n": 1, "label": "定義を見ようとすると…", "side": "right"},
+  {"rect": [560,512,500,30], "n": 2, "label": "所有者以外には定義が非公開", "side": "top", "dy": -50}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch12_04.png", "out": "course/images/ch12/04_materialized_view.png", "marks": [
+  {"rect": [409,100,425,124], "n": 1, "label": "結果を保存しておく MV", "side": "right"},
+  {"rect": [315,442,955,190], "n": 2, "label": "大宮駅店の月次売上（事前集計済み）", "side": "top", "dy": -60, "dx": 250}]},
+ {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch12_05.png", "out": "course/images/ch12/05_show_views.png", "marks": [
+  {"rect": [611,444,121,80], "n": 1, "label": "セキュア？", "side": "bottom"},
+  {"rect": [734,444,151,80], "n": 2, "label": "マテリアライズド？", "side": "bottom"},
+  {"rect": [886,444,132,80], "n": 3, "label": "所有ロール", "side": "bottom"}]}]
