@@ -25,8 +25,8 @@ CREATE OR REPLACE FILE FORMAT WHOLE_FILE
 
 CREATE OR REPLACE TABLE MANUALS AS
 SELECT METADATA$FILENAME                                  AS FILE_NAME,
-       LTRIM(SPLIT_PART($1, '\n', 1), '# ')               AS TITLE,      -- 1行目（# 見出し）がタイトル
-       $1                                                 AS CONTENT
+       LTRIM(SPLIT_PART(REPLACE($1, '\r', ''), '\n', 1), '# ') AS TITLE,  -- 1行目（# 見出し）がタイトル
+       REPLACE($1, '\r', '')                             AS CONTENT     -- Windows の改行（CRLF）の \r を取り除く
 FROM @DOC_STAGE (FILE_FORMAT => 'WHOLE_FILE');
 
 -- 箇条書き1つ＝1チャンク。どの文書の話かわかるよう、タイトルを先頭に付ける

@@ -43,7 +43,7 @@ GRANT ROLE SC_STORE_MANAGER TO USER IDENTIFIER($me);
 
 -- ⑤ 店長として試す
 USE ROLE SC_STORE_MANAGER;
-USE SECONDARY ROLES NONE;   -- 他に持っているロールの権限を混ぜない（純粋に店長の権限だけで試す）
+-- USE SECONDARY ROLES NONE;   -- Step 3 で先頭の -- を外す（他に持っているロールの権限を混ぜず、純粋に店長の権限だけで試す）
 USE WAREHOUSE SAKURA_WH;
 
 -- OK：分析用データは見られる

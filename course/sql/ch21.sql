@@ -53,7 +53,7 @@ CREATE OR REPLACE MASKING POLICY MASK_BIRTH_DATE AS (VAL DATE) RETURNS DATE ->
   COMMENT = '生年月日のマスク（年のみ）';
 
 -- ④ タグにマスキングポリシーを結びつける（タグベースマスキング）
---    「個人情報」タグが付いた STRING 列には、自動で MASK_PII_STRING がかかる
+--    CONFIDENTIALITY タグが付いた STRING 列には、タグの値に関係なく自動で MASK_PII_STRING がかかる
 ALTER TAG CONFIDENTIALITY SET MASKING POLICY MASK_PII_STRING;
 
 -- ⑤ 列にタグとポリシーを付ける

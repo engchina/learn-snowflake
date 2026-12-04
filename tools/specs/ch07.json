@@ -1,7 +1,7 @@
 [{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch07_01.png", "out": "course/images/ch07/01_store_ranking.png", "marks": [
   {"rect": [417,248,300,36], "n": 1, "label": "JOIN で店舗名を付け、2026年に絞る", "side": "right"},
   {"rect": [417,298,140,36], "n": 2, "label": "売上の大きい順に10件", "side": "right"},
-  {"rect": [315,505,955,135], "n": 3, "label": "駅ナカ店が上位を独占", "side": "top", "dx": 250, "dy": -10}]},
+  {"rect": [315,505,955,135], "n": 3, "label": "上位10店のうち8店が駅ナカ", "side": "top", "dx": 250, "dy": -10}]},
  {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch07_02.png", "out": "course/images/ch07/02_category_margin.png", "marks": [
   {"rect": [417,243,520,20], "n": 1, "label": "上で付けた別名を再利用", "side": "right", "dx": -100, "dy": -45},
   {"rect": [1094,444,176,166], "n": 2, "label": "コーヒーは粗利率80%", "side": "left"}]},
