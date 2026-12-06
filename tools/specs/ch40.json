@@ -1,0 +1,176 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch40_01.png",
+  "out": "course/images/ch40/01_event_table.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     196,
+     580,
+     52
+    ],
+    "n": 1,
+    "label": "データベースに、イベントテーブルとログの重要度を設定",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     76
+    ],
+    "n": 2,
+    "label": "DATABASE レベルで設定された",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch40_02.png",
+  "out": "course/images/ch40/02_logs.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     198,
+     520,
+     130
+    ],
+    "n": 1,
+    "label": "RECORD_TYPE = 'LOG' の行を見る",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     50
+    ],
+    "n": 2,
+    "label": "INFO と WARN のログ。書いたプロシージャもわかる",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch40_03.png",
+  "out": "course/images/ch40/03_traces.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     182,
+     320,
+     132
+    ],
+    "n": 1,
+    "label": "SPAN と SPAN_EVENT の行を見る",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     508,
+     950,
+     24
+    ],
+    "n": 2,
+    "label": "ADD_EVENT で残した出来事と値",
+    "side": "bottom",
+    "dy": 60
+   },
+   {
+    "rect": [
+     1290,
+     482,
+     266,
+     76
+    ],
+    "n": 3,
+    "label": "同じ TRACE_ID＝1回の CALL",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch40_04.png",
+  "out": "course/images/ch40/04_alert_history.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     560,
+     82
+    ],
+    "n": 1,
+    "label": "ALERT_HISTORY でアラートの実行を見る",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     534,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "1回目：条件に合ったので TRIGGERED",
+    "side": "bottom",
+    "dy": 50
+   },
+   {
+    "rect": [
+     334,
+     508,
+     1222,
+     24
+    ],
+    "n": 3,
+    "label": "2回目：前回より後の失敗はなく CONDITION_FALSE",
+    "side": "bottom",
+    "dy": 120
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch40_05.png",
+  "out": "course/images/ch40/05_alert_log.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     384,
+     96,
+     460,
+     46
+    ],
+    "n": 1,
+    "label": "条件の SQL の結果を RESULT_SCAN で受け取る",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "失敗したファイルの名前と理由が残った",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]

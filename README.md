@@ -97,8 +97,7 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 37 | [タスクを使いこなす：タスクグラフ・サーバーレス・トリガー・失敗からの再実行](course/04-data-engineering/ch37.md) | AFTER / FINALIZE、CONFIG と戻り値、サーバーレスタスク、RETRY LAST、トリガータスク、TASK_HISTORY |
 | 38 | [ファイルが届いたら読み込む：Snowpipe・読み込み前の検査・読み込みの監視](course/04-data-engineering/ch38.md) | VALIDATION_MODE、METADATA$FILENAME、CREATE PIPE、ON_ERROR = SKIP_FILE、ALTER PIPE REFRESH、COPY_HISTORY、AUTO_INGEST とストレージ統合 |
 | 39 | [Iceberg テーブル：オープンな形式で、Snowflake の中にデータを置く](course/04-data-engineering/ch39.md) | CREATE ICEBERG TABLE（CATALOG = SNOWFLAKE）、型の決まり、メタデータとスナップショット、タイムトラベル、Dynamic Iceberg Table |
-
-> 第40章は執筆中です。
+| 40 | [見張りを置く：イベントテーブル（ログ・トレース）とアラート](course/04-data-engineering/ch40.md) | CREATE EVENT TABLE、LOG_LEVEL / TRACE_LEVEL、SYSTEM$LOG・SYSTEM$ADD_EVENT、CREATE ALERT（サーバーレス）、ALERT_HISTORY、SYSTEM$SEND_EMAIL |
 
 ### 第5部 生成 AI「AI を業務の部品にする」（SnowPro Specialty: Gen AI 対策）
 | 章 | タイトル | 主な機能 |
