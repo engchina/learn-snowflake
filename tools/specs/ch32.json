@@ -1,0 +1,250 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_01.png",
+  "out": "course/images/ch32/01_pivot.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     245,
+     660,
+     32
+    ],
+    "n": 1,
+    "label": "チャネルの値を列にする",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     640,
+     450,
+     915,
+     30
+    ],
+    "n": 2,
+    "label": "店頭・モバイル・デリバリーが横に並んだ",
+    "side": "bottom",
+    "dy": 200
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_02.png",
+  "out": "course/images/ch32/02_pivot_any.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     245,
+     360,
+     18
+    ],
+    "n": 1,
+    "label": "ANY：値を書かずに全部を列にする",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     562,
+     450,
+     995,
+     30
+    ],
+    "n": 2,
+    "label": "列名は '2026-07' のように引用符付き",
+    "side": "bottom",
+    "dy": 160
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_03.png",
+  "out": "course/images/ch32/03_unpivot.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     196,
+     460,
+     18
+    ],
+    "n": 1,
+    "label": "3つの列を「チャネル・売上」の2列に戻す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     480,
+     1215,
+     78
+    ],
+    "n": 2,
+    "label": "1カテゴリ＝3行の縦持ちに戻った",
+    "side": "bottom",
+    "dy": 190
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_04.png",
+  "out": "course/images/ch32/04_rollup.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     229,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "ROLLUP：地域→業態の小計",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     648,
+     506,
+     905,
+     26
+    ],
+    "n": 2,
+    "label": "業態が null の行＝地域の小計（集計レベル 1）",
+    "side": "bottom",
+    "dy": 150
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_05.png",
+  "out": "course/images/ch32/05_grouping_sets.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     213,
+     345,
+     18
+    ],
+    "n": 1,
+    "label": "地域ごと・業態ごと・全体",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     480,
+     1215,
+     154
+    ],
+    "n": 2,
+    "label": "3種類の集計が1つの結果に",
+    "side": "bottom",
+    "dy": 70
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_06.png",
+  "out": "course/images/ch32/06_match_recognize.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     390,
+     295,
+     180,
+     18
+    ],
+    "n": 1,
+    "label": "基準の1回 ＋ 伸び続ける3回以上",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     390,
+     345,
+     270,
+     18
+    ],
+    "n": 2,
+    "label": "前の間隔より長ければ LONGER",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1234,
+     480,
+     318,
+     256
+    ],
+    "n": 3,
+    "label": "来店間隔がだんだん伸びている",
+    "side": "left",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_07.png",
+  "out": "course/images/ch32/07_asof_join.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     213,
+     615,
+     46
+    ],
+    "n": 1,
+    "label": "注文時刻以前で最も近い計測値を1つだけ結合",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1062,
+     532,
+     490,
+     124
+    ],
+    "n": 2,
+    "label": "8時以降の注文は E41 の最中だった",
+    "side": "bottom",
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch32_08.png",
+  "out": "course/images/ch32/08_asof_count.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     334,
+     506,
+     1215,
+     24
+    ],
+    "n": 1,
+    "label": "E41 の最中に受けた注文は16件",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ }
+]
