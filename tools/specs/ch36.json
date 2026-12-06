@@ -1,0 +1,267 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_01.png",
+  "out": "course/images/ch36/01_downstream.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     386,
+     180,
+     166,
+     18
+    ],
+    "n": 1,
+    "label": "いつ新しくするかは下流しだい",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     386,
+     213,
+     186,
+     18
+    ],
+    "n": 2,
+    "label": "差分で更新する",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     340,
+     484,
+     292,
+     18
+    ],
+    "n": 3,
+    "label": "作成できた",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_02.png",
+  "out": "course/images/ch36/02_show_dt.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     147,
+     584,
+     62
+    ],
+    "n": 1,
+    "label": "SHOW の結果を SELECT で絞る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     588,
+     482,
+     232,
+     46
+    ],
+    "n": 2,
+    "label": "目標の新しさ",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     824,
+     482,
+     230,
+     46
+    ],
+    "n": 3,
+    "label": "AUTO が選んだ更新方法",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_03.png",
+  "out": "course/images/ch36/03_current_date.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     394,
+     213,
+     180,
+     18
+    ],
+    "n": 1,
+    "label": "差分で更新を指定",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     382,
+     280,
+     352,
+     18
+    ],
+    "n": 2,
+    "label": "今日から14日前まで",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     340,
+     484,
+     292,
+     18
+    ],
+    "n": 3,
+    "label": "エラーにならず作れた",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_04.png",
+  "out": "course/images/ch36/04_limit_error.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     394,
+     197,
+     180,
+     18
+    ],
+    "n": 1,
+    "label": "差分で更新を指定",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     382,
+     280,
+     136,
+     34
+    ],
+    "n": 2,
+    "label": "ORDER BY ＋ LIMIT",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     662,
+     584,
+     524,
+     18
+    ],
+    "n": 3,
+    "label": "LIMIT は差分で更新できない",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_05.png",
+  "out": "course/images/ch36/05_refresh_mode_reason.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     394,
+     197,
+     134,
+     18
+    ],
+    "n": 1,
+    "label": "AUTO に任せる",
+    "side": "right",
+    "dx": 30
+   },
+   {
+    "rect": [
+     745,
+     534,
+     392,
+     20
+    ],
+    "n": 2,
+    "label": "AUTO が選んだのは ADAPTIVE",
+    "side": "left",
+    "dx": 40
+   },
+   {
+    "rect": [
+     745,
+     560,
+     810,
+     20
+    ],
+    "n": 3,
+    "label": "FULL になり、理由が表示される",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_06.png",
+  "out": "course/images/ch36/06_refresh_history.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     382,
+     213,
+     290,
+     18
+    ],
+    "n": 1,
+    "label": "手動でリフレッシュ",
+    "side": "right",
+    "dx": 300
+   },
+   {
+    "rect": [
+     333,
+     482,
+     990,
+     46
+    ],
+    "n": 2,
+    "label": "上流も一緒に、差分だけ処理",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch36_07.png",
+  "out": "course/images/ch36/07_daily_sales.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     333,
+     534,
+     1220,
+     20
+    ],
+    "n": 1,
+    "label": "11/30 の売上が入った",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]

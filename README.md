@@ -91,8 +91,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 33 | [半構造化データとスキーマの変化：届くデータの形が変わっても止まらない](course/04-data-engineering/ch33.md) | INFER_SCHEMA、USING TEMPLATE、スキーマの自動変更、FLATTEN、構造化型 |
 | 34 | [UDTF・ベクトル化 UDF・プロシージャを深掘りする](course/04-data-engineering/ch34.md) | SQL/Python UDTF、ベクトル化 UDF、OWNER/CALLER 権限、表を返すプロシージャ、例外 |
 | 35 | [Snowpark を使いこなす：窓関数・キャッシュ・UDF とプロシージャの登録・Snowpark pandas](course/04-data-engineering/ch35.md) | Window、cache_result、@udf / @sproc、save_as_table、Snowpark pandas API |
+| 36 | [ダイナミックテーブルを設計する：DOWNSTREAM・差分更新・リフレッシュの履歴](course/04-data-engineering/ch36.md) | TARGET_LAG = DOWNSTREAM、REFRESH_MODE（INCREMENTAL / FULL / AUTO）、refresh_mode_reason、DYNAMIC_TABLE_REFRESH_HISTORY |
 
-> 第36章以降は執筆中です。
+> 第37章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
