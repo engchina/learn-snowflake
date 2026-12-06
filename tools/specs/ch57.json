@@ -1,0 +1,149 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch57_01.png",
+  "out": "course/images/ch57/01_replication_accounts.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     164,
+     450,
+     33
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "レプリケーションを有効にしたアカウントの一覧",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1224,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "DR 用のアカウント SAKURA_DR（同じ AWS 東京）",
+    "dy": 90
+   },
+   {
+    "rect": [
+     334,
+     507,
+     1224,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "いまのアカウント（プライマリになる）",
+    "dx": 300,
+    "dy": 125
+   }
+  ],
+  "masks": [
+   [
+    720,
+    510,
+    70,
+    18
+   ]
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch57_02.png",
+  "out": "course/images/ch57/02_replication_group.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     164,
+     500,
+     80
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "何を・どこへ・何分ごとに",
+    "dx": 40
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1224,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "セカンダリ（SAKURA_DR のアカウント）：is_primary = false",
+    "dy": 90
+   },
+   {
+    "rect": [
+     334,
+     507,
+     1224,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "プライマリ：データベースを、10分ごとに SAKURA_DR へ",
+    "dx": 300,
+    "dy": 125
+   }
+  ],
+  "masks": [
+   [
+    340,
+    510,
+    62,
+    18
+   ],
+   [
+    1124,
+    510,
+    58,
+    18
+   ],
+   [
+    1249,
+    510,
+    79,
+    18
+   ]
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch57_03.png",
+  "out": "course/images/ch57/03_failover_group_edition.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     164,
+     600,
+     77
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "フェイルオーバーグループ（ユーザー・ロール・ウェアハウスも）",
+    "dx": 20
+   },
+   {
+    "rect": [
+     600,
+     580,
+     850,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "Enterprise では作れない：Business Critical 以上が必要",
+    "dy": 40
+   }
+  ]
+ }
+]

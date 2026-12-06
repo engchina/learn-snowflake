@@ -11,7 +11,7 @@
 - 🧪 すべての SQL / Python は `course/sql/` にあり、そのまま実行可能
 - 🗂️ 合成データは `data/generate.py`（標準ライブラリのみ・seed 固定）で何度でも同じものを再生成可能
 - 🎓 初級 → 中級 → 上級、各10章。最後まで進めば「小白（初心者）」から「高手（エキスパート）」へ
-- 🏅 第4部からは SnowPro Advanced（Data Engineer / Architect / Administrator）と Gen AI 認定の対策ポイント付き（執筆中）
+- 🏅 第4部からは SnowPro Advanced（Data Engineer / Architect / Administrator）と Gen AI 認定の対策ポイント付き
 
 > 画面は 2026年12月時点の Snowsight（日本語 UI）です。Snowflake は頻繁に UI が更新されるため、
 > ボタンの位置や名称が多少異なる場合があります。その場合は **赤枠の「役割」** を手がかりに探してください。
@@ -125,11 +125,10 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 54 | [ウェアハウスを設計する：マルチクラスター・クエリアクセラレーション・Snowpark 最適化・リソースモニター](course/06-architecture/ch54.md) | MIN/MAX_CLUSTER_COUNT・SCALING_POLICY、ENABLE_QUERY_ACCELERATION、SNOWPARK-OPTIMIZED、RESOURCE MONITOR、WAREHOUSE_LOAD_HISTORY |
 | 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
 | 56 | [コストを管理する：何にいくら使ったか・予算・ストレージ・クエリごとのコスト](course/06-architecture/ch56.md) | METERING_DAILY_HISTORY、SNOWFLAKE.CORE.BUDGET、TABLE_STORAGE_METRICS、QUERY_ATTRIBUTION_HISTORY、USAGE_IN_CURRENCY_DAILY |
+| 57 | [事業継続：レプリケーション・フェイルオーバー・クライアントリダイレクト](course/06-architecture/ch57.md) | SHOW REPLICATION ACCOUNTS、CREATE REPLICATION GROUP・AS REPLICA OF・REFRESH、FAILOVER GROUP、CONNECTION（クライアントリダイレクト） |
 | 58 | [データ共有を設計する：相手ごとの行・データベースロール・共有の届け方](course/06-architecture/ch58.md) | CURRENT_ACCOUNT()、SIMULATED_DATA_SHARING_CONSUMER、DATABASE ROLE の共有、ALTER SHARE ADD ACCOUNTS、リスティング、リーダーアカウント |
 | 59 | [アプリとして配る：Native App Framework と Snowpark Container Services](course/06-architecture/ch59.md) | APPLICATION PACKAGE、manifest.yml、セットアップスクリプト、REGISTER VERSION、CREATE APPLICATION、COMPUTE POOL、IMAGE REPOSITORY |
 | 60 | [第4〜6部のまとめ：棚卸し・コストの振り返り・止め忘れを見つけて止める](course/06-architecture/ch60.md) | INFORMATION_SCHEMA（IS_HYBRID / IS_ICEBERG / IS_DYNAMIC）、METERING_DAILY_HISTORY、->> と $1〜$n、SUSPEND |
-
-> 第57章は執筆中です。
 
 ---
 
