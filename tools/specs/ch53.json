@@ -1,0 +1,179 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch53_01.png",
+  "out": "course/images/ch53/01_user_types.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     820,
+     100
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "TYPE = SERVICE（プログラム）と PERSON（人）",
+    "dx": -430,
+    "dy": -40
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     50
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "パスワードも公開鍵もないので、まだだれもログインできない"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch53_02.png",
+  "out": "course/images/ch53/02_network_policy.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     620,
+     82
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "ネットワークルール：許す IP アドレスの一覧",
+    "dx": 0
+   },
+   {
+    "rect": [
+     375,
+     262,
+     780,
+     84
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "ポリシーにまとめ、サービスユーザーだけに付ける",
+    "dx": 0
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "ポリシーが使うルール",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch53_03.png",
+  "out": "course/images/ch53/03_authentication_policy.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     660,
+     66
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "キーペア認証で、ドライバー・CLI からだけ"
+   },
+   {
+    "rect": [
+     334,
+     557,
+     852,
+     52
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "許す方法とクライアント（既定は ALL）",
+    "dx": 40
+   },
+   {
+    "rect": [
+     334,
+     685,
+     1222,
+     50
+    ],
+    "n": 3,
+    "side": "top",
+    "label": "MFA と PAT（プログラム用アクセストークン）の設定もここ",
+    "dx": 200,
+    "dy": -20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch53_04.png",
+  "out": "course/images/ch53/04_policy_references.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     213,
+     620,
+     34
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "人のユーザーに、パスワード・セッションのポリシーも付ける",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     76
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "1人のユーザーに、3種類のポリシーが付いている"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch53_05.png",
+  "out": "course/images/ch53/05_login_history.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     230,
+     680,
+     100
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "どのクライアントが、どの方法でログインしたか"
+   },
+   {
+    "rect": [
+     334,
+     506,
+     1222,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "パスワードでの失敗。続くなら調べる",
+    "dy": 90
+   }
+  ]
+ }
+]

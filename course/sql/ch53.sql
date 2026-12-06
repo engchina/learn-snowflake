@@ -1,0 +1,100 @@
+-- =========================================================
+-- 第53章 入り口を守る：ユーザーの種類・ネットワークポリシー・認証／パスワード／セッションのポリシー
+-- =========================================================
+USE ROLE ACCOUNTADMIN;
+USE WAREHOUSE SAKURA_WH;
+CREATE SCHEMA IF NOT EXISTS SAKURA_COFFEE.GOVERNANCE COMMENT = 'タグ・ポリシーの置き場';
+
+-- ① 試すためのユーザーを2人作る（どちらもパスワードを持たないので、このままではログインできない）
+USE ROLE USERADMIN;
+CREATE USER IF NOT EXISTS SAKURA_ETL_SVC                -- プログラム（夜間バッチ）用。TYPE = SERVICE はパスワード・MFA を使えない
+  TYPE = SERVICE
+  COMMENT = '第53章：夜間バッチのサービスユーザー';
+CREATE USER IF NOT EXISTS SAKURA_STORE_MANAGER          -- 人（店長）用
+  TYPE = PERSON
+  COMMENT = '第53章：ポリシーを試すための人のユーザー';
+
+SHOW USERS LIKE 'SAKURA_%'
+  ->> SELECT "name", "type", "has_password", "has_rsa_public_key", "has_mfa", "disabled"
+      FROM $1;
+
+-- ② ネットワークルールとネットワークポリシー：夜間バッチのサーバーからだけ、ログインを許す
+USE ROLE ACCOUNTADMIN;
+CREATE OR REPLACE NETWORK RULE SAKURA_COFFEE.GOVERNANCE.ETL_SERVER_IPS
+  TYPE = IPV4
+  MODE = INGRESS                                          -- Snowflake に入ってくる通信
+  VALUE_LIST = ('203.0.113.10', '203.0.113.16/28')        -- 例のアドレス（ドキュメント用の範囲）
+  COMMENT = '夜間バッチのサーバー';
+
+CREATE OR REPLACE NETWORK POLICY SAKURA_ETL_ONLY
+  ALLOWED_NETWORK_RULE_LIST = ('SAKURA_COFFEE.GOVERNANCE.ETL_SERVER_IPS')
+  COMMENT = '夜間バッチのサーバーからだけ';
+
+ALTER USER SAKURA_ETL_SVC SET NETWORK_POLICY = SAKURA_ETL_ONLY;   -- このユーザーだけに付ける（アカウント全体には付けない）
+
+DESC NETWORK POLICY SAKURA_ETL_ONLY;
+
+--    ⚠️ アカウント全体に付けると、ここにない場所からはだれもログインできなくなる。この講座では実行しない
+--    （自分の IP アドレスが許されていないポリシーは、アカウントに付けようとしてもエラーになる）
+-- ALTER ACCOUNT SET NETWORK_POLICY = <会社のネットワークを許すポリシー>;
+
+-- ③ 認証ポリシー：どの方法で、どのクライアントからログインできるか
+CREATE OR REPLACE AUTHENTICATION POLICY SAKURA_COFFEE.GOVERNANCE.SERVICE_KEYPAIR_ONLY
+  AUTHENTICATION_METHODS = ('KEYPAIR')                    -- キーペア認証だけ
+  CLIENT_TYPES = ('DRIVERS', 'SNOWSQL', 'SNOWFLAKE_CLI')  -- Snowsight（SNOWFLAKE_UI）からは入れない
+  COMMENT = 'サービスユーザー：キーペア認証・ドライバーだけ';
+
+CREATE OR REPLACE AUTHENTICATION POLICY SAKURA_COFFEE.GOVERNANCE.PERSON_SSO_OR_MFA
+  AUTHENTICATION_METHODS = ('SAML', 'PASSWORD')           -- SSO か、パスワード
+  MFA_ENROLLMENT = REQUIRED                               -- パスワードで入る人は、MFA の登録が必須
+  COMMENT = '人：SSO か、パスワード＋MFA';
+
+ALTER USER SAKURA_ETL_SVC       SET AUTHENTICATION POLICY SAKURA_COFFEE.GOVERNANCE.SERVICE_KEYPAIR_ONLY;
+ALTER USER SAKURA_STORE_MANAGER SET AUTHENTICATION POLICY SAKURA_COFFEE.GOVERNANCE.PERSON_SSO_OR_MFA;
+
+DESC AUTHENTICATION POLICY SAKURA_COFFEE.GOVERNANCE.SERVICE_KEYPAIR_ONLY;
+
+--    サービスユーザーには、公開鍵を登録する（秘密鍵は、バッチのサーバーにだけ置く）
+--    openssl genrsa 2048 | openssl pkcs8 -topk8 -inform PEM -out rsa_key.p8 -nocrypt
+--    openssl rsa -in rsa_key.p8 -pubout -out rsa_key.pub
+-- ALTER USER SAKURA_ETL_SVC SET RSA_PUBLIC_KEY = '<rsa_key.pub の中身（BEGIN／END の行を除く）>';
+
+-- ④ パスワードポリシーとセッションポリシー（人のユーザー向け）
+CREATE OR REPLACE PASSWORD POLICY SAKURA_COFFEE.GOVERNANCE.PERSON_PASSWORD
+  PASSWORD_MIN_LENGTH = 14
+  PASSWORD_MIN_SPECIAL_CHARS = 1
+  PASSWORD_MAX_AGE_DAYS = 90                              -- 90日で変更
+  PASSWORD_MAX_RETRIES = 5                                -- 5回まちがえたら
+  PASSWORD_LOCKOUT_TIME_MINS = 30                         -- 30分ロック
+  PASSWORD_HISTORY = 5                                    -- 直近5回と同じパスワードは使えない
+  COMMENT = '人のユーザーのパスワード';
+
+CREATE OR REPLACE SESSION POLICY SAKURA_COFFEE.GOVERNANCE.STORE_SESSION
+  SESSION_IDLE_TIMEOUT_MINS = 60                          -- ドライバーなどで、60分なにもしなければ切る
+  SESSION_UI_IDLE_TIMEOUT_MINS = 15                       -- Snowsight で、15分なにもしなければ切る
+  COMMENT = '店舗の共用 PC 向け';
+
+ALTER USER SAKURA_STORE_MANAGER SET PASSWORD POLICY SAKURA_COFFEE.GOVERNANCE.PERSON_PASSWORD;
+ALTER USER SAKURA_STORE_MANAGER SET SESSION POLICY  SAKURA_COFFEE.GOVERNANCE.STORE_SESSION;
+
+-- ⑤ どのユーザーに、どのポリシーが付いているか
+SELECT POLICY_NAME, POLICY_KIND, REF_ENTITY_NAME, REF_ENTITY_DOMAIN, POLICY_STATUS
+FROM TABLE(SAKURA_COFFEE.INFORMATION_SCHEMA.POLICY_REFERENCES(
+       REF_ENTITY_NAME => 'SAKURA_STORE_MANAGER', REF_ENTITY_DOMAIN => 'USER'));
+
+--    ログインの記録：どの方法で入ったか、失敗はないか（ACCOUNT_USAGE は最大2時間遅れる）
+SELECT REPORTED_CLIENT_TYPE, FIRST_AUTHENTICATION_FACTOR, SECOND_AUTHENTICATION_FACTOR, IS_SUCCESS,
+       COUNT(*) AS LOGINS
+FROM SNOWFLAKE.ACCOUNT_USAGE.LOGIN_HISTORY
+WHERE EVENT_TIMESTAMP >= DATEADD(DAY, -30, CURRENT_TIMESTAMP())
+GROUP BY ALL
+ORDER BY LOGINS DESC;
+
+-- ⑥ 後片付け：試したユーザーからポリシーを外して、ユーザーを消す（ポリシーは残す）
+ALTER USER SAKURA_ETL_SVC       UNSET NETWORK_POLICY;
+ALTER USER SAKURA_ETL_SVC       UNSET AUTHENTICATION POLICY;
+ALTER USER SAKURA_STORE_MANAGER UNSET AUTHENTICATION POLICY;
+ALTER USER SAKURA_STORE_MANAGER UNSET PASSWORD POLICY;
+ALTER USER SAKURA_STORE_MANAGER UNSET SESSION POLICY;
+DROP USER IF EXISTS SAKURA_ETL_SVC;
+DROP USER IF EXISTS SAKURA_STORE_MANAGER;
