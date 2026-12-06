@@ -1,0 +1,169 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch51_01.png",
+  "out": "course/images/ch51/01_account_identity.png",
+  "vw": 1568,
+  "masks": [
+   [
+    334,
+    482,
+    812,
+    24
+   ]
+  ],
+  "marks": [
+   {
+    "rect": [
+     376,
+     146,
+     840,
+     100
+    ],
+    "n": 1,
+    "label": "組織名・アカウント名・ロケーター・リージョン",
+    "side": "bottom",
+    "dy": 130
+   },
+   {
+    "rect": [
+     334,
+     482,
+     812,
+     24
+    ],
+    "n": 2,
+    "label": "組織名-アカウント名 と ロケーター（ぼかしています）",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1147,
+     482,
+     184,
+     24
+    ],
+    "n": 3,
+    "label": "AWS 東京リージョン",
+    "side": "bottom",
+    "dy": 90
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch51_02.png",
+  "out": "course/images/ch51/02_accounts.png",
+  "vw": 1568,
+  "masks": [
+   [
+    334,
+    482,
+    206,
+    24
+   ]
+  ],
+  "marks": [
+   {
+    "rect": [
+     370,
+     280,
+     560,
+     82
+    ],
+    "n": 1,
+    "label": "ORGADMIN で、組織のアカウントを一覧にする",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     50
+    ],
+    "n": 2,
+    "label": "最初のアカウントと、ORGADMIN で作った SAKURA_DR",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch51_03.png",
+  "out": "course/images/ch51/03_org_usage.png",
+  "vw": 1568,
+  "masks": [
+   [
+    334,
+    558,
+    422,
+    178
+   ]
+  ],
+  "marks": [
+   {
+    "rect": [
+     370,
+     148,
+     500,
+     82
+    ],
+    "n": 1,
+    "label": "ORGANIZATION_USAGE：組織全体の使用量",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     254
+    ],
+    "n": 2,
+    "label": "アカウントごと・サービスごとのクレジット（上の3行が SAKURA_DR）",
+    "side": "top"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch51_04.png",
+  "out": "course/images/ch51/04_parameter_levels.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     164,
+     690,
+     50
+    ],
+    "n": 1,
+    "label": "アカウント・セッション・ウェアハウスに設定",
+    "side": "right"
+   },
+   {
+    "rect": [
+     370,
+     246,
+     540,
+     100
+    ],
+    "n": 2,
+    "label": "->> でつないだ3つの SHOW を、$1〜$3 で並べる",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     76
+    ],
+    "n": 3,
+    "label": "どこで設定された値か（level）がわかる",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
