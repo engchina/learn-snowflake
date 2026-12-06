@@ -1,0 +1,138 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch59_01.png",
+  "out": "course/images/ch59/01_app_stage.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     500,
+     100
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "アプリのファイルを、ステージに書く"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     300,
+     77
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "manifest・セットアップスクリプト・README の3つ",
+    "dx": 330,
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch59_02.png",
+  "out": "course/images/ch59/02_install_app.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     1010,
+     25
+    ],
+    "n": 1,
+    "side": "bottom",
+    "label": "バージョン V1 を登録",
+    "dy": 10,
+    "dx": 520
+   },
+   {
+    "rect": [
+     375,
+     181,
+     290,
+     50
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "パッケージから、自分のアカウントにインストール"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1010,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "アプリ SAKURA_STORE_APP（パッケージ SAKURA_APP_PKG の V1）",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch59_03.png",
+  "out": "course/images/ch59/03_use_app.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     313,
+     385,
+     25
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "アプリが公開した関数を呼ぶ"
+   },
+   {
+    "rect": [
+     290,
+     481,
+     1268,
+     130
+    ],
+    "n": 2,
+    "side": "top",
+    "label": "売上の多い店舗ベスト5",
+    "dx": -300,
+    "dy": -25
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch59_04.png",
+  "out": "course/images/ch59/04_compute_pool.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     164,
+     320,
+     130
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "いちばん小さい CPU のコンピュートプール（止めたまま作る）",
+    "dx": 200
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1230,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "SAKURA_POOL は SUSPENDED（動いていないので料金はかからない）",
+    "dy": 70
+   }
+  ]
+ }
+]
