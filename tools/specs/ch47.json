@@ -1,0 +1,169 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch47_01.png",
+  "out": "course/images/ch47/01_create_agent.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     403,
+     147,
+     500,
+     82
+    ],
+    "n": 1,
+    "label": "ツールの使い分けを指示",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     403,
+     230,
+     522,
+     50
+    ],
+    "n": 2,
+    "label": "答え方を指示",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     250,
+     20
+    ],
+    "n": 3,
+    "label": "作成できた",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch47_02.png",
+  "out": "course/images/ch47/02_describe_agent.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     409,
+     97,
+     352,
+     18
+    ],
+    "n": 1,
+    "label": "仕様（YAML）の tools を取り出す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     48
+    ],
+    "n": 2,
+    "label": "2つのツール",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch47_03.png",
+  "out": "course/images/ch47/03_agent_run.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     425,
+     214,
+     762,
+     50
+    ],
+    "n": 1,
+    "label": "エージェント名と、質問（JSON）",
+    "side": "right",
+    "dx": 15
+   },
+   {
+    "rect": [
+     801,
+     482,
+     346,
+     74
+    ],
+    "n": 2,
+    "label": "質問に合わせて、ツールを選んだ",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch47_04.png",
+  "out": "course/images/ch47/04_answers.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     801,
+     482,
+     346,
+     74
+    ],
+    "n": 1,
+    "label": "数字は Analyst、マニュアルは Search",
+    "side": "bottom",
+    "dy": 50
+   },
+   {
+    "rect": [
+     1148,
+     482,
+     410,
+     74
+    ],
+    "n": 2,
+    "label": "答え",
+    "side": "bottom",
+    "dy": 110
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch47_05.png",
+  "out": "course/images/ch47/05_generated_sql.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     880,
+     507,
+     358,
+     22
+    ],
+    "n": 1,
+    "label": "検証済みの質問を手本にした",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1240,
+     507,
+     318,
+     22
+    ],
+    "n": 2,
+    "label": "Analyst が作った SQL",
+    "side": "bottom",
+    "dy": 100
+   }
+  ]
+ }
+]
