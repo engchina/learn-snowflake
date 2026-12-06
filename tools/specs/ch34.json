@@ -1,0 +1,286 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_01.png",
+  "out": "course/images/ch34/01_sql_udtf.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     465,
+     180
+    ],
+    "n": 1,
+    "label": "表を返す関数（RETURNS TABLE）",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     370,
+     357,
+     550,
+     34
+    ],
+    "n": 2,
+    "label": "TABLE(...) で囲んで FROM に書く",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     538,
+     1200,
+     50
+    ],
+    "n": 3,
+    "label": "9時の次は12時：E41 の間は注文が入っていない",
+    "side": "bottom",
+    "dy": 150
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_02.png",
+  "out": "course/images/ch34/02_python_udtf.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     275,
+     655,
+     18
+    ],
+    "n": 1,
+    "label": "店舗ごとに分け、日付の順に渡す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     570,
+     488,
+     960,
+     226
+    ],
+    "n": 2,
+    "label": "落ち込みが大きい日は、どの店舗も土日",
+    "side": "bottom",
+    "dy": 10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_03.png",
+  "out": "course/images/ch34/03_vectorized_udf.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     128,
+     535,
+     82
+    ],
+    "n": 1,
+    "label": "DataFrame で行のまとまりを受け取る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1214,
+     488,
+     320,
+     100
+    ],
+    "n": 2,
+    "label": "ランクに応じたポイント",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_04.png",
+  "out": "course/images/ch34/04_owner_rights.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     383,
+     177,
+     115,
+     18
+    ],
+    "n": 1,
+    "label": "所有者の権限で実行",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     632,
+     258,
+     92,
+     18
+    ],
+    "n": 2,
+    "label": "セッション変数を使う",
+    "side": "right",
+    "dx": 250
+   },
+   {
+    "rect": [
+     540,
+     590,
+     735,
+     34
+    ],
+    "n": 3,
+    "label": "所有者の権限ではセッション変数を使えない",
+    "side": "top",
+    "dy": -50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_05.png",
+  "out": "course/images/ch34/05_caller_rights.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     383,
+     177,
+     115,
+     18
+    ],
+    "n": 1,
+    "label": "呼び出し元の権限で実行",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     488,
+     170,
+     24
+    ],
+    "n": 2,
+    "label": "セッション変数が使えた",
+    "side": "right",
+    "dx": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_06.png",
+  "out": "course/images/ch34/06_proc_table.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     128,
+     400,
+     50
+    ],
+    "n": 1,
+    "label": "自分で決めた例外",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     383,
+     241,
+     480,
+     148
+    ],
+    "n": 2,
+    "label": "結果を RESULTSET に入れて表として返す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     488,
+     1200,
+     126
+    ],
+    "n": 3,
+    "label": "CALL の結果が表で返ってきた",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_07.png",
+  "out": "course/images/ch34/07_result_scan.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     241,
+     435,
+     18
+    ],
+    "n": 1,
+    "label": "直前の CALL の結果を表として使う",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     488,
+     1200,
+     76
+    ],
+    "n": 2,
+    "label": "QTY が 80 以上の3行",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch34_08.png",
+  "out": "course/images/ch34/08_raise.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     290,
+     205,
+     18
+    ],
+    "n": 1,
+    "label": "件数に 50 を渡す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     660,
+     597,
+     820,
+     22
+    ],
+    "n": 2,
+    "label": "自分で決めた例外のメッセージ",
+    "side": "top",
+    "dy": -50
+   }
+  ]
+ }
+]
