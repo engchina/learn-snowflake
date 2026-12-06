@@ -1,0 +1,215 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_01.png",
+  "out": "course/images/ch52/01_functional_role_grants.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     212,
+     840,
+     116
+    ],
+    "n": 1,
+    "side": "bottom",
+    "label": "機能ロールに、アクセスロール（データベースロール）を付ける"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     100
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "データベースロール2つ・CREATE TABLE・ウェアハウスの USAGE",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_02.png",
+  "out": "course/images/ch52/02_database_role_grants.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     164,
+     360,
+     18
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "アクセスロールの権限を見る",
+    "dx": 420
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "side": "top",
+    "label": "データベースの USAGE は自動で付いている"
+   },
+   {
+    "rect": [
+     334,
+     508,
+     1222,
+     228
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "RAW_READ を含み、RAW の表に INSERT・UPDATE・DELETE",
+    "dy": -120
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_03.png",
+  "out": "course/images/ch52/03_viewer_reads_mart.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     148,
+     700,
+     66
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "ACCOUNTADMIN で、自分に機能ロールを付ける"
+   },
+   {
+    "rect": [
+     370,
+     230,
+     540,
+     50
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "店長のロールだけにして、MART を読む",
+    "dx": 380
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     128
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "MART の表は読める",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_04.png",
+  "out": "course/images/ch52/04_viewer_raw_denied.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     280,
+     320,
+     18
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "RAW を読もうとすると"
+   },
+   {
+    "rect": [
+     550,
+     575,
+     750,
+     32
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "RAW の USAGE がないので、見えない",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_05.png",
+  "out": "course/images/ch52/05_managed_access.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     130,
+     400,
+     116
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "エンジニアは MART に表を作れた"
+   },
+   {
+    "rect": [
+     370,
+     246,
+     470,
+     18
+    ],
+    "n": 2,
+    "side": "right"
+   },
+   {
+    "rect": [
+     550,
+     580,
+     750,
+     26
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "管理アクセスでは、スキーマの持ち主か MANAGE GRANTS のロールだけが権限を配れる",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch52_06.png",
+  "out": "course/images/ch52/06_future_grants.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     280,
+     370,
+     34
+    ],
+    "n": 1,
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     76
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "FUTURE の権限で、新しい表もすぐ読めた",
+    "dy": 30
+   }
+  ]
+ }
+]

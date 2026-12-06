@@ -120,10 +120,11 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 章 | タイトル | 主な機能 |
 |---|---|---|
 | 51 | [組織とアカウント：アカウント識別子・ORGADMIN・パラメータの階層](course/06-architecture/ch51.md) | 組織名-アカウント名とロケーター、SHOW ACCOUNTS / SHOW REGIONS、CREATE ACCOUNT、ORGANIZATION_USAGE、パラメータの階層と level |
+| 52 | [ロールを設計する：アクセスロールと機能ロール・データベースロール・管理アクセススキーマ](course/06-architecture/ch52.md) | アクセスロールと機能ロール、CREATE DATABASE ROLE、FUTURE GRANTS、WITH MANAGED ACCESS、システムロールの役割分担 |
 | 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
 | 60 | [第4〜6部のまとめ：棚卸し・コストの振り返り・止め忘れを見つけて止める](course/06-architecture/ch60.md) | INFORMATION_SCHEMA（IS_HYBRID / IS_ICEBERG / IS_DYNAMIC）、METERING_DAILY_HISTORY、->> と $1〜$n、SUSPEND |
 
-> 第52〜54章・第56〜59章は執筆中です。
+> 第53〜54章・第56〜59章は執筆中です。
 
 ---
 
