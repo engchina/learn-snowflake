@@ -1,0 +1,183 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch42_01.png",
+  "out": "course/images/ch42/01_distinct.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     164,
+     186,
+     18
+    ],
+    "n": 1,
+    "label": "重複を除いた件数",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     20
+    ],
+    "n": 2,
+    "label": "169件のうち、ちがう文章は134件",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch42_02.png",
+  "out": "course/images/ch42/02_classify_multi.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     434,
+     163,
+     560,
+     94
+    ],
+    "n": 1,
+    "label": "ラベルに説明を付ける",
+    "side": "right",
+    "dx": 20,
+    "pad": 3
+   },
+   {
+    "rect": [
+     434,
+     265,
+     460,
+     30
+    ],
+    "n": 2,
+    "label": "複数のラベルを選ばせる",
+    "side": "right",
+    "dx": 120,
+    "pad": 3
+   },
+   {
+    "rect": [
+     374,
+     313,
+     282,
+     52
+    ],
+    "n": 3,
+    "label": "重複を除いた文章だけ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     46
+    ],
+    "n": 4,
+    "label": "価格・待ち時間の星が低い",
+    "side": "bottom",
+    "dy": 140
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch42_03.png",
+  "out": "course/images/ch42/03_extract.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     436,
+     197,
+     720,
+     18
+    ],
+    "n": 1,
+    "label": "抜き出す項目と質問",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     900,
+     482,
+     654,
+     250
+    ],
+    "n": 2,
+    "label": "見つからない項目は None",
+    "side": "left",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch42_04.png",
+  "out": "course/images/ch42/04_ai_filter_join.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     394,
+     345,
+     740,
+     18
+    ],
+    "n": 1,
+    "label": "AI の判定を JOIN の条件にする",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     98
+    ],
+    "n": 2,
+    "label": "対策ごとに、解決できる不満の件数",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch42_05.png",
+  "out": "course/images/ch42/05_summarize_agg.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     197,
+     212,
+     18
+    ],
+    "n": 1,
+    "label": "グループごとに要約",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1107,
+     482,
+     448,
+     72
+    ],
+    "n": 2,
+    "label": "口コミ全体の要約",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
