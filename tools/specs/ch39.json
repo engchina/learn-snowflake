@@ -1,0 +1,259 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_01.png",
+  "out": "course/images/ch39/01_type_error.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     147,
+     284,
+     50
+    ],
+    "n": 1,
+    "label": "そのまま Iceberg にコピー",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     544,
+     577,
+     750,
+     34
+    ],
+    "n": 2,
+    "label": "TIMESTAMP_NTZ(9) は使えない",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_02.png",
+  "out": "course/images/ch39/02_show_iceberg.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     486,
+     197,
+     180,
+     18
+    ],
+    "n": 1,
+    "label": "時刻を小数6桁にそろえる",
+    "side": "right",
+    "dx": 300
+   },
+   {
+    "rect": [
+     571,
+     482,
+     504,
+     20
+    ],
+    "n": 2,
+    "label": "Snowflake が管理するカタログと保存先",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1076,
+     482,
+     480,
+     20
+    ],
+    "n": 3,
+    "label": "置き場所と種類",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_03.png",
+  "out": "course/images/ch39/03_metadata.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     230,
+     440,
+     18
+    ],
+    "n": 1,
+    "label": "メタデータファイルの場所を調べる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1080,
+     484,
+     398,
+     18
+    ],
+    "n": 2,
+    "label": "1つ目のメタデータファイル",
+    "side": "bottom",
+    "dy": 40
+   }
+  ],
+  "masks": [
+   [
+    510,
+    484,
+    256,
+    18
+   ]
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_04.png",
+  "out": "course/images/ch39/04_join.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     164,
+     420,
+     34
+    ],
+    "n": 1,
+    "label": "Iceberg とふつうのテーブルを JOIN",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     124
+    ],
+    "n": 2,
+    "label": "11月の売上上位5店",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_05.png",
+  "out": "course/images/ch39/05_time_travel.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     147,
+     362,
+     18
+    ],
+    "n": 1,
+    "label": "11/30 の注文を削除",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     566,
+     213,
+     300,
+     18
+    ],
+    "n": 2,
+    "label": "削除する前の状態を読む",
+    "side": "right",
+    "dx": 190
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     20
+    ],
+    "n": 3,
+    "label": "543件減った。削除の前も見られる",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_06.png",
+  "out": "course/images/ch39/06_new_snapshot.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     1080,
+     484,
+     398,
+     18
+    ],
+    "n": 1,
+    "label": "新しいメタデータファイル（00002）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ],
+  "masks": [
+   [
+    510,
+    484,
+    256,
+    18
+   ]
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch39_07.png",
+  "out": "course/images/ch39/07_dynamic_iceberg.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     374,
+     147,
+     390,
+     18
+    ],
+    "n": 1,
+    "label": "ダイナミックテーブルを Iceberg で",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     386,
+     362,
+     146,
+     18
+    ],
+    "n": 2,
+    "label": "カタログは Snowflake",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1252,
+     482,
+     300,
+     20
+    ],
+    "n": 3,
+    "label": "Iceberg 形式",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
