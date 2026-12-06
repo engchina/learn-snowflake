@@ -1,0 +1,170 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch56_01.png",
+  "out": "course/images/ch56/01_credits_by_service.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     500,
+     133
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "サービスの種類ごとに、この30日のクレジット"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     388,
+     25
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "SPCS：コンテナで動くノートブックなど",
+    "dx": 20,
+    "dy": 125
+   },
+   {
+    "rect": [
+     998,
+     507,
+     268,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "クラウドサービスの差し引き（10%まで無料）",
+    "dy": 150
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch56_02.png",
+  "out": "course/images/ch56/02_budget.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     780,
+     117
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "予算を作り、上限と見張る対象を決める",
+    "dx": -20,
+    "dy": -40
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     50
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "ウェアハウスも、サーバーレスのパイプも、1つの予算で見張れる",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch56_03.png",
+  "out": "course/images/ch56/03_table_storage.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     530,
+     150
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "表ごとの、いまのデータ・タイムトラベル・フェイルセーフ"
+   },
+   {
+    "rect": [
+     918,
+     455,
+     436,
+     282
+    ],
+    "n": 2,
+    "side": "left",
+    "label": "変更・削除が多い表ほど、ここが増える",
+    "dx": -30,
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch56_04.png",
+  "out": "course/images/ch56/04_query_attribution.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     480,
+     183
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "同じ形のクエリをまとめて、クレジットを合計"
+   },
+   {
+    "rect": [
+     1311,
+     481,
+     248,
+     128
+    ],
+    "n": 2,
+    "side": "left",
+    "label": "クエリに割り振られたクレジット",
+    "dx": -60,
+    "dy": 110
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch56_05.png",
+  "out": "course/images/ch56/05_usage_in_currency.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     213,
+     500,
+     84
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "組織全体を、金額（USD）で見る"
+   },
+   {
+    "rect": [
+     334,
+     660,
+     1222,
+     25
+    ],
+    "n": 2,
+    "side": "top",
+    "label": "クラウドサービスの差し引きは、マイナスで出る",
+    "dx": 200,
+    "dy": -10
+   }
+  ]
+ }
+]

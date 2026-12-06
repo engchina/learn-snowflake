@@ -124,9 +124,10 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 53 | [入り口を守る：ユーザーの種類・ネットワークポリシー・認証／パスワード／セッションのポリシー](course/06-architecture/ch53.md) | TYPE = SERVICE / PERSON、NETWORK RULE / NETWORK POLICY、AUTHENTICATION / PASSWORD / SESSION POLICY、POLICY_REFERENCES、LOGIN_HISTORY |
 | 54 | [ウェアハウスを設計する：マルチクラスター・クエリアクセラレーション・Snowpark 最適化・リソースモニター](course/06-architecture/ch54.md) | MIN/MAX_CLUSTER_COUNT・SCALING_POLICY、ENABLE_QUERY_ACCELERATION、SNOWPARK-OPTIMIZED、RESOURCE MONITOR、WAREHOUSE_LOAD_HISTORY |
 | 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
+| 56 | [コストを管理する：何にいくら使ったか・予算・ストレージ・クエリごとのコスト](course/06-architecture/ch56.md) | METERING_DAILY_HISTORY、SNOWFLAKE.CORE.BUDGET、TABLE_STORAGE_METRICS、QUERY_ATTRIBUTION_HISTORY、USAGE_IN_CURRENCY_DAILY |
 | 60 | [第4〜6部のまとめ：棚卸し・コストの振り返り・止め忘れを見つけて止める](course/06-architecture/ch60.md) | INFORMATION_SCHEMA（IS_HYBRID / IS_ICEBERG / IS_DYNAMIC）、METERING_DAILY_HISTORY、->> と $1〜$n、SUSPEND |
 
-> 第56〜59章は執筆中です。
+> 第57〜59章は執筆中です。
 
 ---
 
