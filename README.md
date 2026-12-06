@@ -33,6 +33,7 @@
    最後は「データに何でも聞けるエージェント」を全社に展開する。
 4. **第4部（データエンジニアリング）**：データを正しく・壊さず・繰り返し流し続ける。会員ランクの履歴を残すところから始める。
 5. **第5部（生成 AI）**：AI を毎日の業務の部品にする。答えの形・コスト・検索・エージェントを設計する。
+6. **第6部（アーキテクチャと管理）**：データが増えても速く、安く、安全に動く全社の基盤を設計する。
 
 ---
 
@@ -111,10 +112,15 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 49 | [文書から AI でデータを取り出す：AI_PARSE_DOCUMENT・AI_EXTRACT で納品書を表にする](course/05-generative-ai/ch49.md) | TO_FILE、AI_PARSE_DOCUMENT（LAYOUT）、AI_EXTRACT（JSON スキーマ・表・scores） 💳 |
 | 50 | [AI を見張り続ける：評価の自動化・モデルの比較・プロンプトインジェクション](course/05-generative-ai/ch50.md) | ストアドプロシージャ、AI_COMPLETE のモデル比較、LLM による評価、タスク（CRON）、プロンプトインジェクション対策 💳 |
 
-> 第51章以降は執筆中です。
-
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
+
+### 第6部 アーキテクチャと管理「全社の基盤を設計する」（SnowPro Advanced: Architect / Administrator 対策）
+| 章 | タイトル | 主な機能 |
+|---|---|---|
+| 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
+
+> 第51〜54章・第56〜60章は執筆中です。
 
 ---
 

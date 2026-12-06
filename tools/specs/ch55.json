@@ -1,0 +1,220 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_01.png",
+  "out": "course/images/ch55/01_before_pruning.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     148,
+     400,
+     92
+    ],
+    "n": 1,
+    "label": "11月30日の1日分だけを集計",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "24個中24個を読んだ（しぼれていない）",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_02.png",
+  "out": "course/images/ch55/02_after_sorting.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     98,
+     700,
+     48
+    ],
+    "n": 1,
+    "label": "日時の順に並べ直し、クラスタリングキーを付ける",
+    "side": "bottom",
+    "dy": 30
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "24個中1個だけ読んだ",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_03.png",
+  "out": "course/images/ch55/03_lookup_before.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     148,
+     460,
+     24
+    ],
+    "n": 1,
+    "label": "レシート番号で1枚だけ探す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "24個すべて読んだ",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_04.png",
+  "out": "course/images/ch55/04_lookup_after.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     148,
+     460,
+     24
+    ],
+    "n": 1,
+    "label": "検索最適化のできあがり後に、もう一度探す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "Search Optimization Access で 24個中1個",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_05.png",
+  "out": "course/images/ch55/05_hybrid_table.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     164,
+     380,
+     104
+    ],
+    "n": 1,
+    "label": "主キーとインデックスを持つハイブリッドテーブル",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "更新した1行を主キーで読む",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_06.png",
+  "out": "course/images/ch55/06_pk_enforced.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     246,
+     530,
+     20
+    ],
+    "n": 1,
+    "label": "同じ主キーの行を入れる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     820,
+     580,
+     240,
+     26
+    ],
+    "n": 2,
+    "label": "ハイブリッドテーブルはエラーにする",
+    "side": "right",
+    "dx": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch55_07.png",
+  "out": "course/images/ch55/07_standard_table.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     280,
+     790,
+     42
+    ],
+    "n": 1,
+    "label": "ふつうの表に、同じ主キーの行を2つ入れる",
+    "side": "right",
+    "dx": -200,
+    "dy": -70
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     54
+    ],
+    "n": 2,
+    "label": "2行とも入ってしまう（主キーは守られない）",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ }
+]
