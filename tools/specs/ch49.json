@@ -1,0 +1,226 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_01.png",
+  "out": "course/images/ch49/01_stage.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     164,
+     280,
+     36
+    ],
+    "n": 1,
+    "label": "ディレクトリテーブルとサーバー側の暗号化",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     383,
+     246,
+     500,
+     34
+    ],
+    "n": 2,
+    "label": "ステージのファイルの一覧",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     100
+    ],
+    "n": 3,
+    "label": "アップロードした4つの納品書",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_02.png",
+  "out": "course/images/ch49/02_parse_layout.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     396,
+     197,
+     460,
+     46
+    ],
+    "n": 1,
+    "label": "ファイルを LAYOUT モードで読む",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     945,
+     514,
+     300,
+     128
+    ],
+    "n": 2,
+    "label": "明細が Markdown の表になった",
+    "side": "right",
+    "dx": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_03.png",
+  "out": "course/images/ch49/03_extract.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     453,
+     131,
+     500,
+     112
+    ],
+    "n": 1,
+    "label": "表は列ごとの配列で取り出す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     619,
+     482,
+     603,
+     100
+    ],
+    "n": 2,
+    "label": "番号・店名・日付・合計",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1223,
+     482,
+     334,
+     100
+    ],
+    "n": 3,
+    "label": "明細（列ごとの配列）",
+    "side": "bottom",
+    "dy": 80,
+    "dx": -60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_04.png",
+  "out": "course/images/ch49/04_items.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     409,
+     131,
+     350,
+     18
+    ],
+    "n": 1,
+    "label": "配列を FLATTEN して1行ずつに",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     665,
+     482,
+     116,
+     254
+    ],
+    "n": 2,
+    "label": "店名から店舗 ID",
+    "side": "left",
+    "dx": -10
+   },
+   {
+    "rect": [
+     1203,
+     482,
+     355,
+     254
+    ],
+    "n": 3,
+    "label": "数字に変換した明細",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_05.png",
+  "out": "course/images/ch49/05_validation.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     147,
+     520,
+     18
+    ],
+    "n": 1,
+    "label": "数量×単価、明細の合計×1.08 で確かめる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     508,
+     1222,
+     22
+    ],
+    "n": 2,
+    "label": "印字された合計が計算と合わない",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch49_06.png",
+  "out": "course/images/ch49/06_scores.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     536,
+     247,
+     140,
+     18
+    ],
+    "n": 1,
+    "label": "確からしさも返す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1152,
+     482,
+     404,
+     100
+    ],
+    "n": 2,
+    "label": "どれも 0.92（印字ミスでも同じ）",
+    "side": "bottom",
+    "dy": 60,
+    "dx": -100
+   }
+  ]
+ }
+]
