@@ -27,7 +27,7 @@ JOIN SAKURA_COFFEE.RAW.PRODUCTS p ON i.PRODUCT_ID = p.PRODUCT_ID;
 
 -- ② ダイナミックテーブル2：店舗別・日別の売上（1つ目を元に作る）
 CREATE OR REPLACE DYNAMIC TABLE DT_STORE_DAILY
-  TARGET_LAG = '1 hour'            -- 元データの変更から「1時間以内」に反映されることを保証
+  TARGET_LAG = '1 hour'            -- 元データの変更から「1時間以内」に反映されることを目標にする
   WAREHOUSE  = SAKURA_WH
   COMMENT    = '店舗別日次売上（鮮度1時間以内）'
 AS

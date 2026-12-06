@@ -83,7 +83,7 @@ CALL CLOSE_MONTH('2026-11-01');
 
 SELECT * FROM MONTHLY_CLOSING ORDER BY SALES DESC LIMIT 5;
 
--- ④ 作成した関数・プロシージャの一覧
+-- ④ 作成した関数の一覧（SHOW USER FUNCTIONS にプロシージャは出ない）
 SHOW USER FUNCTIONS IN SCHEMA SAKURA_COFFEE.ANALYTICS
   ->> SELECT "name", "language", "arguments", "description" FROM $1;
 

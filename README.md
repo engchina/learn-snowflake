@@ -114,7 +114,8 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 50 | [AI を見張り続ける：評価の自動化・モデルの比較・プロンプトインジェクション](course/05-generative-ai/ch50.md) | ストアドプロシージャ、AI_COMPLETE のモデル比較、LLM による評価、タスク（CRON）、プロンプトインジェクション対策 💳 |
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
-> 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
+> 該当する章は有料アカウントで実行してください。
+> AI 機能の画面（第23・24・26章の一部、第4部・第5部、第55章）は、Snowflake Japan が2026年12月4日に開催したハンズオンイベント（[Snowflake ASCENT](https://www.snowflake.com/events/ascent-snowflake/)）で参加者に配られた学習用アカウントで、実際に実行して撮影しています。このようなイベントの学習用アカウントでは、AI 機能も試せます（期間限定）。
 
 ### 第6部 アーキテクチャと管理「全社の基盤を設計する」（SnowPro Advanced: Architect / Administrator 対策）
 | 章 | タイトル | 主な機能 |
@@ -135,6 +136,7 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 ## はじめる前に
 
 1. **Snowflake アカウント**：[30日間無料トライアル](https://signup.snowflake.com/) で十分です（Enterprise エディション推奨、リージョンは AWS 東京を推奨）。
+   AI 機能（💳 の章）は、トライアルアカウントでは使えません。有料アカウントか、Snowflake のハンズオンイベント（[Snowflake ASCENT](https://www.snowflake.com/events/ascent-snowflake/) など）で配られる学習用アカウントを使ってください。
 2. **合成データ**：このリポジトリの `data/output/` に生成済みです。自分で作り直す場合は：
    ```powershell
    python data/generate.py
