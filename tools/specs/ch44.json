@@ -1,0 +1,243 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_01.png",
+  "out": "course/images/ch44/01_create_service.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     384,
+     164,
+     340,
+     18
+    ],
+    "n": 1,
+    "label": "絞り込みに使う列",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     384,
+     197,
+     334,
+     34
+    ],
+    "n": 2,
+    "label": "更新の間隔と埋め込みモデル",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     340,
+     20
+    ],
+    "n": 3,
+    "label": "サービスができた",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_02.png",
+  "out": "course/images/ch44/02_describe.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     531,
+     482,
+     394,
+     20
+    ],
+    "n": 1,
+    "label": "索引づくりも検索も ACTIVE",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     927,
+     482,
+     228,
+     20
+    ],
+    "n": 2,
+    "label": "4,000行",
+    "side": "bottom",
+    "dy": 100
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_03.png",
+  "out": "course/images/ch44/03_data_scan.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     246,
+     452,
+     18
+    ],
+    "n": 1,
+    "label": "索引の中身を SQL で読む",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     124
+    ],
+    "n": 2,
+    "label": "サービスに入った行と属性",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_04.png",
+  "out": "course/images/ch44/04_filter.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     246,
+     300,
+     82
+    ],
+    "n": 1,
+    "label": "@and で3つの条件を組み合わせる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     694,
+     124
+    ],
+    "n": 2,
+    "label": "10月以降・星2以下だけ",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_05.png",
+  "out": "course/images/ch44/05_scoring.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     263,
+     560,
+     66
+    ],
+    "n": 1,
+    "label": "星の数と日付で順位を調整",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     705,
+     482,
+     330,
+     124
+    ],
+    "n": 2,
+    "label": "上位はすべて星5",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_06.png",
+  "out": "course/images/ch44/06_refresh.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     213,
+     334,
+     18
+    ],
+    "n": 1,
+    "label": "すぐに索引を更新",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     422,
+     346,
+     610,
+     18
+    ],
+    "n": 2,
+    "label": "大宮駅店・12月以降",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     20
+    ],
+    "n": 3,
+    "label": "追加した口コミが見つかる",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch44_07.png",
+  "out": "course/images/ch44/07_suspend.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     388,
+     18
+    ],
+    "n": 1,
+    "label": "索引の更新を止める",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     631,
+     482,
+     594,
+     20
+    ],
+    "n": 2,
+    "label": "更新は止まり、検索は使える",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
