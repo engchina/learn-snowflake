@@ -94,9 +94,10 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 34 | [UDTF・ベクトル化 UDF・プロシージャを深掘りする](course/04-data-engineering/ch34.md) | SQL/Python UDTF、ベクトル化 UDF、OWNER/CALLER 権限、表を返すプロシージャ、例外 |
 | 35 | [Snowpark を使いこなす：窓関数・キャッシュ・UDF とプロシージャの登録・Snowpark pandas](course/04-data-engineering/ch35.md) | Window、cache_result、@udf / @sproc、save_as_table、Snowpark pandas API |
 | 36 | [ダイナミックテーブルを設計する：DOWNSTREAM・差分更新・リフレッシュの履歴](course/04-data-engineering/ch36.md) | TARGET_LAG = DOWNSTREAM、REFRESH_MODE（INCREMENTAL / FULL / AUTO）、refresh_mode_reason、DYNAMIC_TABLE_REFRESH_HISTORY |
+| 37 | [タスクを使いこなす：タスクグラフ・サーバーレス・トリガー・失敗からの再実行](course/04-data-engineering/ch37.md) | AFTER / FINALIZE、CONFIG と戻り値、サーバーレスタスク、RETRY LAST、トリガータスク、TASK_HISTORY |
 | 39 | [Iceberg テーブル：オープンな形式で、Snowflake の中にデータを置く](course/04-data-engineering/ch39.md) | CREATE ICEBERG TABLE（CATALOG = SNOWFLAKE）、型の決まり、メタデータとスナップショット、タイムトラベル、Dynamic Iceberg Table |
 
-> 第37・38・40章は執筆中です。
+> 第38・40章は執筆中です。
 
 ### 第5部 生成 AI「AI を業務の部品にする」（SnowPro Specialty: Gen AI 対策）
 | 章 | タイトル | 主な機能 |

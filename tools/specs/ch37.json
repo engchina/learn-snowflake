@@ -1,0 +1,232 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_01.png",
+  "out": "course/images/ch37/01_task_graph.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     148,
+     640,
+     32
+    ],
+    "n": 1,
+    "label": "TASK_DEPENDENTS でグラフの形を見る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     100
+    ],
+    "n": 2,
+    "label": "子タスク2つはルートの後。ファイナライザーは別枠",
+    "side": "bottom",
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_02.png",
+  "out": "course/images/ch37/02_graph_run.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     214,
+     760,
+     64
+    ],
+    "n": 1,
+    "label": "直近5分の実行履歴",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     508,
+     1222,
+     100
+    ],
+    "n": 2,
+    "label": "4つとも SUCCEEDED。同じ GRAPH_RUN_GROUP_ID",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     608,
+     584,
+     148,
+     22
+    ],
+    "n": 3,
+    "label": "ルートの戻り値 2026-11-30",
+    "side": "right",
+    "dx": -420,
+    "dy": 90
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_03.png",
+  "out": "course/images/ch37/03_failed.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     148,
+     400,
+     32
+    ],
+    "n": 1,
+    "label": "表の名前を変えてから実行",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     532,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "CLOSING_PRODUCTS だけ FAILED。ほかは動いた",
+    "side": "bottom",
+    "dy": 170
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_04.png",
+  "out": "course/images/ch37/04_closing_log.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     296,
+     330,
+     20
+    ],
+    "n": 1,
+    "label": "ファイナライザーが書いた記録",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     506,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "成功2・失敗1、失敗したタスク名",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_05.png",
+  "out": "course/images/ch37/05_retry_last.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     148,
+     330,
+     32
+    ],
+    "n": 1,
+    "label": "直してから RETRY LAST",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     506,
+     1222,
+     50
+    ],
+    "n": 2,
+    "label": "失敗したタスクだけ2回目（ATTEMPT_NUMBER = 2）",
+    "side": "bottom",
+    "dy": 150
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_06.png",
+  "out": "course/images/ch37/06_triggered_task.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     196,
+     780,
+     48
+    ],
+    "n": 1,
+    "label": "SCHEDULE なし。WHEN の条件で動く",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     506,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "口コミが入ると TRIGGER で実行",
+    "side": "bottom",
+    "dy": 110
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch37_07.png",
+  "out": "course/images/ch37/07_low_ratings.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     328,
+     620,
+     32
+    ],
+    "n": 1,
+    "label": "評価5と評価1の口コミを入れる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "評価1だけが拾われた",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ }
+]
