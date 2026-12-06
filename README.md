@@ -102,8 +102,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 |---|---|---|
 | 41 | [AI_COMPLETE を業務で使う：PROMPT・パラメータ・トークン・構造化出力](course/05-generative-ai/ch41.md) | PROMPT()、temperature / max_tokens、AI_COUNT_TOKENS、show_details、response_format 💳 |
 | 42 | [AI 関数をたくさんの行にかける：重複を除く・複数ラベル分類・抽出・AI で JOIN・まとめて要約](course/05-generative-ai/ch42.md) | AI_CLASSIFY（multi）、AI_EXTRACT、AI_FILTER の JOIN、AI_SUMMARIZE_AGG、コストの工夫 💳 |
+| 43 | [埋め込みとベクトル検索：AI_EMBED・VECTOR 型・意味の近さで探す](course/05-generative-ai/ch43.md) | AI_EMBED、VECTOR 型、VECTOR_COSINE_SIMILARITY、AI_SIMILARITY、多言語の検索 💳 |
 
-> 第43章以降は執筆中です。
+> 第44章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。

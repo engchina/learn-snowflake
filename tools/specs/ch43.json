@@ -1,0 +1,224 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_01.png",
+  "out": "course/images/ch43/01_embed.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     333,
+     482,
+     612,
+     20
+    ],
+    "n": 1,
+    "label": "1024個の数字の並び（VECTOR 型）",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     946,
+     482,
+     608,
+     20
+    ],
+    "n": 2,
+    "label": "最初の5つ",
+    "side": "bottom",
+    "dy": 100
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_02.png",
+  "out": "course/images/ch43/02_review_vectors.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     197,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "ベクトルの列の型",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     422,
+     247,
+     354,
+     18
+    ],
+    "n": 2,
+    "label": "文章をベクトルにする",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     376,
+     280,
+     140,
+     18
+    ],
+    "n": 3,
+    "label": "同じ文章は1回だけ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     20
+    ],
+    "n": 4,
+    "label": "2,015文章（うち英語30）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_03.png",
+  "out": "course/images/ch43/03_keyword.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     272,
+     18
+    ],
+    "n": 1,
+    "label": "キーワードで探す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     812,
+     620,
+     224,
+     20
+    ],
+    "n": 2,
+    "label": "1件も見つからない",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_04.png",
+  "out": "course/images/ch43/04_vector_search.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     280,
+     512,
+     34
+    ],
+    "n": 1,
+    "label": "質問とのコサイン類似度",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     720,
+     72
+    ],
+    "n": 2,
+    "label": "待ち時間の口コミが見つかった",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     560,
+     720,
+     20
+    ],
+    "n": 3,
+    "label": "逆の意味でも、話題が近いと上に来る",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_05.png",
+  "out": "course/images/ch43/05_cross_language.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     329,
+     300,
+     18
+    ],
+    "n": 1,
+    "label": "英語 × 日本語のすべての組み合わせ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     98
+    ],
+    "n": 2,
+    "label": "言語がちがっても、近い口コミが見つかる",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch43_06.png",
+  "out": "course/images/ch43/06_ai_similarity.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     164,
+     454,
+     18
+    ],
+    "n": 1,
+    "label": "2つの文章を直接くらべる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     98
+    ],
+    "n": 2,
+    "label": "英語の言い換えがいちばん近い",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
