@@ -1,0 +1,212 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_01.png",
+  "out": "course/images/ch46/01_create_sv.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     403,
+     230,
+     480,
+     34
+    ],
+    "n": 1,
+    "label": "派生指標：表の名前を付けない",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     403,
+     279,
+     532,
+     82
+    ],
+    "n": 2,
+    "label": "ウィンドウ指標：7日移動平均",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     290,
+     20
+    ],
+    "n": 3,
+    "label": "作成できた",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_02.png",
+  "out": "course/images/ch46/02_derived.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     426,
+     213,
+     436,
+     18
+    ],
+    "n": 1,
+    "label": "派生指標も、ふつうの指標と同じように使う",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     533,
+     1222,
+     22
+    ],
+    "n": 2,
+    "label": "売上の合計は1位、1店あたりは3位",
+    "side": "bottom",
+    "dy": 120
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_03.png",
+  "out": "course/images/ch46/03_window.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     426,
+     197,
+     322,
+     34
+    ],
+    "n": 1,
+    "label": "日付の次元と一緒に使う",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1140,
+     482,
+     410,
+     256
+    ],
+    "n": 2,
+    "label": "直近7日の平均",
+    "side": "left",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_04.png",
+  "out": "course/images/ch46/04_non_additive.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     426,
+     164,
+     296,
+     34
+    ],
+    "n": 1,
+    "label": "AGG() で指標、SUM() で事実を集計",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     700,
+     482,
+     430,
+     150
+    ],
+    "n": 2,
+    "label": "最新の日（11/30）の残量",
+    "side": "bottom",
+    "dy": 30
+   },
+   {
+    "rect": [
+     1132,
+     482,
+     424,
+     150
+    ],
+    "n": 3,
+    "label": "7日分を足してしまう",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_05.png",
+  "out": "course/images/ch46/05_private.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     426,
+     346,
+     196,
+     18
+    ],
+    "n": 1,
+    "label": "PRIVATE の事実",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     684,
+     580,
+     480,
+     22
+    ],
+    "n": 2,
+    "label": "問い合わせには使えない",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch46_06.png",
+  "out": "course/images/ch46/06_yaml.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     895,
+     507,
+     660,
+     48
+    ],
+    "n": 1,
+    "label": "Cortex Analyst への指示",
+    "side": "left",
+    "dx": 20
+   },
+   {
+    "rect": [
+     895,
+     584,
+     660,
+     152
+    ],
+    "n": 2,
+    "label": "検証済みの質問と SQL",
+    "side": "left",
+    "dx": 20
+   }
+  ]
+ }
+]

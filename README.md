@@ -105,8 +105,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 43 | [埋め込みとベクトル検索：AI_EMBED・VECTOR 型・意味の近さで探す](course/05-generative-ai/ch43.md) | AI_EMBED、VECTOR 型、VECTOR_COSINE_SIMILARITY、AI_SIMILARITY、多言語の検索 💳 |
 | 44 | [Cortex Search を本番で使う：属性の絞り込み・並べ替えの調整・更新と監視](course/05-generative-ai/ch44.md) | ATTRIBUTES、@and / @gte フィルター、scoring_config、REFRESH、SUSPEND INDEXING、CORTEX_SEARCH_DATA_SCAN 💳 |
 | 45 | [RAG を設計する：チャンク分割・まとめて検索・根拠つきの回答・評価](course/05-generative-ai/ch45.md) | SPLIT_TEXT_RECURSIVE_CHARACTER、SQL でまとめてベクトル検索、根拠つきの構造化出力、LLM による評価 💳 |
+| 46 | [セマンティックビューを設計する：派生指標・ウィンドウ指標・非加算・非公開・AI への指示](course/05-generative-ai/ch46.md) | 派生指標、PARTITION BY EXCLUDING、NON ADDITIVE BY、PRIVATE、AGG()、AI_SQL_GENERATION、AI_VERIFIED_QUERIES |
 
-> 第46章以降は執筆中です。
+> 第47章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
