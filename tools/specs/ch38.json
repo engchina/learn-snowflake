@@ -1,0 +1,176 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch38_01.png",
+  "out": "course/images/ch38/01_stage_files.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     148,
+     790,
+     82
+    ],
+    "n": 1,
+    "label": "壊れたファイルも1つ置いた",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     100
+    ],
+    "n": 2,
+    "label": "ステージに4つのファイル（DIRECTORY で一覧）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch38_02.png",
+  "out": "course/images/ch38/02_validation.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     212,
+     800,
+     70
+    ],
+    "n": 1,
+    "label": "VALIDATION_MODE：読み込まずに確かめる",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     50
+    ],
+    "n": 2,
+    "label": "壊れたファイルの2行目：日時と金額がエラー",
+    "side": "bottom",
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch38_03.png",
+  "out": "course/images/ch38/03_copy_history.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     262,
+     800,
+     90
+    ],
+    "n": 1,
+    "label": "COPY_HISTORY でファイルごとの結果を見る",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     70
+    ],
+    "n": 2,
+    "label": "3つのファイルは Loaded（パイプ POS_PIPE）",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     334,
+     558,
+     1222,
+     24
+    ],
+    "n": 3,
+    "label": "壊れたファイルは丸ごと飛ばされた（Load failed）",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch38_04.png",
+  "out": "course/images/ch38/04_reload.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     760,
+     132
+    ],
+    "n": 1,
+    "label": "新しい名前で置き直し、壊れたファイルは消す",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     100
+    ],
+    "n": 2,
+    "label": "REFRESH は全部 SENT と返す（読み込み済みはパイプが飛ばす）",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch38_05.png",
+  "out": "course/images/ch38/05_rows_per_file.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     246,
+     640,
+     70
+    ],
+    "n": 1,
+    "label": "ファイルごとの件数（FILE_NAME 列）",
+    "side": "right"
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     70
+    ],
+    "n": 2,
+    "label": "3日分は1回ずつ。2重になっていない",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     334,
+     558,
+     1222,
+     24
+    ],
+    "n": 3,
+    "label": "直したファイルの2行が入った",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ }
+]

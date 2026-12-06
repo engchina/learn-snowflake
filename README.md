@@ -95,9 +95,10 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 35 | [Snowpark を使いこなす：窓関数・キャッシュ・UDF とプロシージャの登録・Snowpark pandas](course/04-data-engineering/ch35.md) | Window、cache_result、@udf / @sproc、save_as_table、Snowpark pandas API |
 | 36 | [ダイナミックテーブルを設計する：DOWNSTREAM・差分更新・リフレッシュの履歴](course/04-data-engineering/ch36.md) | TARGET_LAG = DOWNSTREAM、REFRESH_MODE（INCREMENTAL / FULL / AUTO）、refresh_mode_reason、DYNAMIC_TABLE_REFRESH_HISTORY |
 | 37 | [タスクを使いこなす：タスクグラフ・サーバーレス・トリガー・失敗からの再実行](course/04-data-engineering/ch37.md) | AFTER / FINALIZE、CONFIG と戻り値、サーバーレスタスク、RETRY LAST、トリガータスク、TASK_HISTORY |
+| 38 | [ファイルが届いたら読み込む：Snowpipe・読み込み前の検査・読み込みの監視](course/04-data-engineering/ch38.md) | VALIDATION_MODE、METADATA$FILENAME、CREATE PIPE、ON_ERROR = SKIP_FILE、ALTER PIPE REFRESH、COPY_HISTORY、AUTO_INGEST とストレージ統合 |
 | 39 | [Iceberg テーブル：オープンな形式で、Snowflake の中にデータを置く](course/04-data-engineering/ch39.md) | CREATE ICEBERG TABLE（CATALOG = SNOWFLAKE）、型の決まり、メタデータとスナップショット、タイムトラベル、Dynamic Iceberg Table |
 
-> 第38・40章は執筆中です。
+> 第40章は執筆中です。
 
 ### 第5部 生成 AI「AI を業務の部品にする」（SnowPro Specialty: Gen AI 対策）
 | 章 | タイトル | 主な機能 |
