@@ -8,7 +8,7 @@ USE SCHEMA SAKURA_COFFEE.AI;
 
 -- ① エージェントに渡す「道具（ツール）」その1：マニュアル検索関数
 --    キーワード（スペース区切りで複数可）を含むマニュアルの箇所を返す。
---    ※ 有料アカウントなら、第24章の Cortex Search サービス（MANUAL_SEARCH）をツールにするのがおすすめ
+--    ※ 第24章で Cortex Search サービス（MANUAL_SEARCH）を作ってあれば、そちらをツールにするのがおすすめ
 CREATE OR REPLACE FUNCTION SEARCH_MANUAL(KEYWORDS VARCHAR)
 RETURNS VARCHAR
 COMMENT = '店舗マニュアルから、キーワードを含む箇所を探して返す'

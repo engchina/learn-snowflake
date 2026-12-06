@@ -1,6 +1,6 @@
 -- =========================================================
 -- 第24章 Cortex Search で店舗マニュアルを検索する
--- ⚠️ ③ 以降（Cortex Search / AI_COMPLETE）は有料アカウントが必要
+-- ⚠️ ③ 以降（Cortex Search / AI_COMPLETE）はトライアルアカウントでは使えない。有料アカウントで実行する
 -- =========================================================
 USE ROLE SYSADMIN;
 USE SECONDARY ROLES ALL;
@@ -73,7 +73,7 @@ WITH hits AS (
   SELECT LISTAGG(r.VALUE:CHUNK::STRING, '\n') AS CONTEXT
   FROM TABLE(FLATTEN(PARSE_JSON(SNOWFLAKE.CORTEX.SEARCH_PREVIEW(
          'SAKURA_COFFEE.AI.MANUAL_SEARCH',
-         OBJECT_CONSTRUCT('query', $question, 'columns', ARRAY_CONSTRUCT('CHUNK'), 'limit', 4)::STRING
+         '{"query": "モバイルオーダーの受け取りが20分遅れたお客様への対応", "columns": ["CHUNK"], "limit": 4}'   -- 引数は文字列の定数で書く
        )):results)) r
 )
 SELECT CONTEXT AS "根拠にしたマニュアル",

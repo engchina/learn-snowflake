@@ -187,37 +187,91 @@
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_06.png",
-  "out": "course/images/ch26/06_preview_trial_error.png",
+  "out": "course/images/ch26/06_preview_answer.png",
+  "vw": 1568,
   "marks": [
    {
     "rect": [
-     739,
-     247,
-     477,
-     20
+     1065,
+     225,
+     445,
+     22
     ],
     "n": 1,
     "label": "数字とマニュアルの両方が必要な質問",
     "side": "bottom",
-    "dy": 10
+    "dy": 6
    },
    {
     "rect": [
-     120,
-     357,
-     925,
-     41
+     105,
+     352,
+     190,
+     88
     ],
     "n": 2,
-    "label": "トライアルではエージェントを実行できない",
+    "label": "数字：sales_analyst の結果",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     105,
+     447,
+     1000,
+     66
+    ],
+    "n": 3,
+    "label": "ルール：search_manual の結果（出典つき）",
     "side": "bottom",
-    "dy": 10
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_06b.png",
+  "out": "course/images/ch26/07_trace.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     520,
+     212,
+     512,
+     170
+    ],
+    "n": 1,
+    "label": "ツールの呼び出しが順番に並ぶ",
+    "side": "bottom",
+    "dy": 20
+   },
+   {
+    "rect": [
+     1062,
+     336,
+     468,
+     20
+    ],
+    "n": 2,
+    "label": "エージェントが考えたキーワード",
+    "side": "top"
+   },
+   {
+    "rect": [
+     1075,
+     484,
+     440,
+     138
+    ],
+    "n": 3,
+    "label": "関数が返したマニュアルの記載",
+    "side": "top"
    }
   ]
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch26_07.png",
-  "out": "course/images/ch26/07_show_agents.png",
+  "out": "course/images/ch26/08_show_agents.png",
   "marks": [
    {
     "rect": [

@@ -30,31 +30,182 @@
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_02.png",
-  "out": "course/images/ch23/02_trial_error.png",
+  "out": "course/images/ch23/02_sentiment.png",
+  "vw": 1568,
   "marks": [
    {
     "rect": [
-     457,
-     245,
-     465,
+     370,
+     180,
+     480,
      18
     ],
     "n": 1,
-    "label": "AI 関数を呼ぶと…",
+    "label": "観点（接客・待ち時間・味）を渡す",
+    "side": "right"
+   },
+   {
+    "rect": [
+     1130,
+     543,
+     428,
+     195
+    ],
+    "n": 2,
+    "label": "観点ごとの感情が JSON で返る",
+    "side": "top"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_03.png",
+  "out": "course/images/ch23/03_classify_counts.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     280,
+     620,
+     100
+    ],
+    "n": 1,
+    "label": "ラベルを展開して店舗グループごとに数える",
     "side": "right",
     "dx": 10
    },
    {
     "rect": [
-     612,
-     506,
-     368,
-     32
+     290,
+     482,
+     1265,
+     74
     ],
     "n": 2,
-    "label": "トライアルアカウントでは使えない",
+    "label": "大宮駅店は待ち時間・モバイルオーダー・接客に集中",
+    "side": "bottom",
+    "dy": 100
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_04a.png",
+  "out": "course/images/ch23/04a_filter_loose.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     346,
+     600,
+     18
+    ],
+    "n": 1,
+    "label": "「店員の態度への不満？」と聞くと…",
+    "side": "right"
+   },
+   {
+    "rect": [
+     1010,
+     570,
+     545,
+     22
+    ],
+    "n": 2,
+    "label": "店員のことが書かれていない口コミまで返る",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_04b.png",
+  "out": "course/images/ch23/04b_filter_refined.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     346,
+     935,
+     18
+    ],
+    "n": 1,
+    "label": "含めるもの・含めないものを書く",
     "side": "top",
-    "dy": -30
+    "dx": 200
+   },
+   {
+    "rect": [
+     1010,
+     543,
+     545,
+     130
+    ],
+    "n": 2,
+    "label": "店員の対応への不満を含む口コミだけになった",
+    "side": "left",
+    "dx": -10
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_05.png",
+  "out": "course/images/ch23/05_translate.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     313,
+     420,
+     18
+    ],
+    "n": 1,
+    "label": "英語 → 日本語に翻訳",
+    "side": "right"
+   },
+   {
+    "rect": [
+     290,
+     482,
+     1265,
+     128
+    ],
+    "n": 2,
+    "label": "自然な日本語訳が返る",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch23_06.png",
+  "out": "course/images/ch23/06_agg.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     280,
+     720,
+     48
+    ],
+    "n": 1,
+    "label": "口コミと、答えてほしいことの指示を渡す",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     290,
+     482,
+     1265,
+     22
+    ],
+    "n": 2,
+    "label": "36件を読んだ答えが1行で返る",
+    "side": "bottom",
+    "dy": 30
    }
   ]
  }

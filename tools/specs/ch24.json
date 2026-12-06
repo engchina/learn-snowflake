@@ -102,31 +102,104 @@
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_04.png",
-  "out": "course/images/ch24/04_trial_error.png",
+  "out": "course/images/ch24/04_search_service.png",
+  "vw": 1568,
   "marks": [
    {
     "rect": [
-     411,
-     170,
-     582,
-     147
+     370,
+     147,
+     560,
+     128
     ],
     "n": 1,
-    "label": "Cortex Search サービスを作成すると…",
+    "label": "検索列・絞り込み列・埋め込みモデルを指定",
     "side": "right",
     "dx": 10
    },
    {
     "rect": [
-     606,
-     536,
-     377,
-     30
+     290,
+     482,
+     1265,
+     22
     ],
     "n": 2,
-    "label": "埋め込み（EMBED_TEXT）がトライアルでは使えない",
-    "side": "top",
-    "dy": -60
+    "label": "作成完了",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_05.png",
+  "out": "course/images/ch24/05_search_results.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     180,
+     665,
+     30
+    ],
+    "n": 1,
+    "label": "検索条件を JSON の文字列で渡す",
+    "side": "right"
+   },
+   {
+    "rect": [
+     290,
+     482,
+     1265,
+     74
+    ],
+    "n": 2,
+    "label": "3件とも保守マニュアルの該当箇所",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch24_06.png",
+  "out": "course/images/ch24/06_rag.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     230,
+     860,
+     18
+    ],
+    "n": 1,
+    "label": "検索条件は文字列の定数で書く",
+    "side": "right"
+   },
+   {
+    "rect": [
+     370,
+     280,
+     760,
+     80
+    ],
+    "n": 2,
+    "label": "見つけたチャンクを根拠に AI_COMPLETE",
+    "side": "right",
+    "dx": 10
+   },
+   {
+    "rect": [
+     290,
+     482,
+     1265,
+     22
+    ],
+    "n": 3,
+    "label": "根拠と AI の回答が並ぶ",
+    "side": "bottom",
+    "dy": 30
    }
   ]
  }

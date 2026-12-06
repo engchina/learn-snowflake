@@ -1,6 +1,6 @@
 -- =========================================================
 -- 第23章 Cortex AI 関数で口コミを分析する
--- ⚠️ ③ 以降の AI 関数は有料アカウントが必要（トライアルでは "not available for trial accounts" エラー）
+-- ⚠️ ③ 以降の AI 関数はトライアルアカウントでは使えない（"not available for trial accounts" エラー）。有料アカウントで実行する
 -- =========================================================
 USE ROLE SYSADMIN;
 USE SECONDARY ROLES ALL;
@@ -59,7 +59,8 @@ GROUP BY 1 ORDER BY 2 DESC;
 SELECT REVIEW_DATE, STORE_ID, REVIEW_TEXT
 FROM REVIEWS
 WHERE STORE_ID = 'S012' AND REVIEW_DATE >= '2026-04-01'
-  AND AI_FILTER(PROMPT('この口コミは、店員の態度に対する不満を含んでいますか？ {0}', REVIEW_TEXT))
+  -- 「店員の態度に対する不満を含んでいますか？」だけだと、待ち時間への不満まで拾われた。含めないものも書く
+  AND AI_FILTER(PROMPT('この口コミには、店員の接客態度（冷たい・無愛想など）への不満が書かれていますか？待ち時間や商品への不満は含めません。 {0}', REVIEW_TEXT))
 LIMIT 10;
 
 -- ⑥ AI_TRANSLATE：英語の口コミを日本語に翻訳（訪日客の声も同じ土俵で読める）
