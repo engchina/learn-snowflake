@@ -88,8 +88,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 |---|---|---|
 | 31 | [MERGE と SCD Type 2：会員ランクの履歴を残す](course/04-data-engineering/ch31.md) | COPY の読み込み履歴、MERGE、SCD Type 1/2、トランザクション |
 | 32 | [SQL の表現力を上げる：PIVOT・ROLLUP・MATCH_RECOGNIZE・ASOF JOIN](course/04-data-engineering/ch32.md) | PIVOT/UNPIVOT、ROLLUP/GROUPING SETS、MATCH_RECOGNIZE、ASOF JOIN |
+| 33 | [半構造化データとスキーマの変化：届くデータの形が変わっても止まらない](course/04-data-engineering/ch33.md) | INFER_SCHEMA、USING TEMPLATE、スキーマの自動変更、FLATTEN、構造化型 |
 
-> 第33章以降は執筆中です。
+> 第34章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。

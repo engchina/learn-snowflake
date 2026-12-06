@@ -1,0 +1,336 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_01.png",
+  "out": "course/images/ch33/01_unload.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     208,
+     530,
+     134
+    ],
+    "n": 1,
+    "label": "テーブルの行を Parquet で書き出す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     290,
+     488,
+     340,
+     24
+    ],
+    "n": 2,
+    "label": "Parquet ファイルが1つできた",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_02.png",
+  "out": "course/images/ch33/02_infer_schema.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     605,
+     34
+    ],
+    "n": 1,
+    "label": "ファイルから列と型を推定する",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     646,
+     488,
+     545,
+     150
+    ],
+    "n": 2,
+    "label": "列名・型・NULL 可否がわかった",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_03.png",
+  "out": "course/images/ch33/03_using_template.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     612,
+     104
+    ],
+    "n": 1,
+    "label": "推定した列でテーブルを作る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     370,
+     258,
+     265,
+     66
+    ],
+    "n": 2,
+    "label": "列名で当てはめて読み込む",
+    "side": "right",
+    "dx": 250
+   },
+   {
+    "rect": [
+     456,
+     488,
+     385,
+     24
+    ],
+    "n": 3,
+    "label": "402行を読み込んだ",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_04.png",
+  "out": "course/images/ch33/04_schema_evolution.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     590,
+     128
+    ],
+    "n": 1,
+    "label": "支払い方法の列が増えたファイル",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     370,
+     306,
+     270,
+     66
+    ],
+    "n": 2,
+    "label": "いつもと同じ COPY",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     456,
+     488,
+     385,
+     24
+    ],
+    "n": 3,
+    "label": "11/30 の 543行を読み込めた",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_05.png",
+  "out": "course/images/ch33/05_evolution_record.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     375,
+     66
+    ],
+    "n": 1,
+    "label": "テーブルの列の一覧",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     640,
+     1200,
+     24
+    ],
+    "n": 2,
+    "label": "COPY が PAYMENT_METHOD 列を自動で追加した",
+    "side": "bottom",
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_06.png",
+  "out": "course/images/ch33/06_object_construct.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     193,
+     800,
+     130
+    ],
+    "n": 1,
+    "label": "JSON を組み立てる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     512,
+     1200,
+     24
+    ],
+    "n": 2,
+    "label": "会員でない注文には customer_id のキーがない",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_07.png",
+  "out": "course/images/ch33/07_flatten_recursive.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     420,
+     115
+    ],
+    "n": 1,
+    "label": "入れ子の奥まで展開して数える",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     488,
+     1200,
+     24
+    ],
+    "n": 2,
+    "label": "customer_id は 543件中 326件だけ",
+    "side": "bottom",
+    "dy": 230
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_08.png",
+  "out": "course/images/ch33/08_typed_mismatch.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     535,
+     130
+    ],
+    "n": 1,
+    "label": "VARIANT を構造化型に変換して入れる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     585,
+     595,
+     850,
+     24
+    ],
+    "n": 2,
+    "label": "キーが足りない JSON は型に合わない",
+    "side": "top",
+    "dy": -40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_09.png",
+  "out": "course/images/ch33/09_typeof.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     145,
+     612,
+     148
+    ],
+    "n": 1,
+    "label": "JSON の null のキーを足してから変換",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     328,
+     488,
+     1200,
+     24
+    ],
+    "n": 2,
+    "label": "構造化型なら値が NUMBER のまま取り出せる",
+    "side": "bottom",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch33_10.png",
+  "out": "course/images/ch33/10_type_error.png",
+  "vw": 1539,
+  "marks": [
+   {
+    "rect": [
+     370,
+     160,
+     850,
+     82
+    ],
+    "n": 1,
+    "label": "qty が数値ではない",
+    "side": "bottom",
+    "dy": 60
+   },
+   {
+    "rect": [
+     585,
+     595,
+     850,
+     24
+    ],
+    "n": 2,
+    "label": "型に合わない値は INSERT の時点でエラー",
+    "side": "top",
+    "dy": -40
+   }
+  ]
+ }
+]
