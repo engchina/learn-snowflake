@@ -1,0 +1,257 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_01.png",
+  "out": "course/images/ch48/01_tagged_query.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     147,
+     290,
+     18
+    ],
+    "n": 1,
+    "label": "用途のタグを付ける",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     936,
+     482,
+     620,
+     22
+    ],
+    "n": 2,
+    "label": "12件中10件が待ち時間への不満",
+    "side": "bottom",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_02.png",
+  "out": "course/images/ch48/02_by_function.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     197,
+     460,
+     18
+    ],
+    "n": 1,
+    "label": "AI 関数の使用量の履歴",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     22
+    ],
+    "n": 2,
+    "label": "いちばん高いのは AI_CLASSIFY",
+    "side": "bottom",
+    "dy": 170
+   },
+   {
+    "rect": [
+     664,
+     533,
+     318,
+     22
+    ],
+    "n": 3,
+    "label": "AI_COMPLETE はモデルごとに1行",
+    "side": "right",
+    "dx": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_03.png",
+  "out": "course/images/ch48/03_tokens.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     213,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "METRICS を展開してトークン数を取り出す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     48
+    ],
+    "n": 2,
+    "label": "入力が出力の約7倍",
+    "side": "bottom",
+    "dy": 120
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_04.png",
+  "out": "course/images/ch48/04_top_queries.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     213,
+     480,
+     18
+    ],
+    "n": 1,
+    "label": "クエリの履歴とつなぐ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     22
+    ],
+    "n": 2,
+    "label": "いちばん高かった SQL",
+    "side": "bottom",
+    "dy": 150
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_05.png",
+  "out": "course/images/ch48/05_search_cost.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     164,
+     420,
+     18
+    ],
+    "n": 1,
+    "label": "Cortex Search の日ごとの使用量",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     750,
+     482,
+     442,
+     100
+    ],
+    "n": 2,
+    "label": "埋め込みと、検索の受け付け",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1193,
+     533,
+     365,
+     22
+    ],
+    "n": 3,
+    "label": "文字数の多い口コミの埋め込み",
+    "side": "bottom",
+    "dy": 50,
+    "dx": 0
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_06.png",
+  "out": "course/images/ch48/06_tag_cost.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "①で付けたタグで絞る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     22
+    ],
+    "n": 2,
+    "label": "①のクエリの AI_FILTER の料金",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch48_07.png",
+  "out": "course/images/ch48/07_governance.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     147,
+     330,
+     70
+    ],
+    "n": 1,
+    "label": "AI 用のデータベースロール",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     608,
+     1222,
+     26
+    ],
+    "n": 2,
+    "label": "別のリージョンのモデルも使える",
+    "side": "bottom",
+    "dy": 90
+   },
+   {
+    "rect": [
+     334,
+     660,
+     1222,
+     26
+    ],
+    "n": 3,
+    "label": "使えるモデル：すべて",
+    "side": "bottom",
+    "dy": 40,
+    "dx": 300
+   }
+  ]
+ }
+]

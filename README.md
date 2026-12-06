@@ -107,8 +107,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 45 | [RAG を設計する：チャンク分割・まとめて検索・根拠つきの回答・評価](course/05-generative-ai/ch45.md) | SPLIT_TEXT_RECURSIVE_CHARACTER、SQL でまとめてベクトル検索、根拠つきの構造化出力、LLM による評価 💳 |
 | 46 | [セマンティックビューを設計する：派生指標・ウィンドウ指標・非加算・非公開・AI への指示](course/05-generative-ai/ch46.md) | 派生指標、PARTITION BY EXCLUDING、NON ADDITIVE BY、PRIVATE、AGG()、AI_SQL_GENERATION、AI_VERIFIED_QUERIES |
 | 47 | [Cortex Agents を SQL で作る：仕様（YAML）・ツールの使い分け・SQL から呼び出す](course/05-generative-ai/ch47.md) | CREATE AGENT、instructions / tools / tool_resources、DESCRIBE AGENT、DATA_AGENT_RUN 💳 |
+| 48 | [AI のコストとガバナンス：使用量の見える化・タグ付け・使える人とモデルを決める](course/05-generative-ai/ch48.md) | CORTEX_AI_FUNCTIONS_USAGE_HISTORY、QUERY_TAG、CORTEX_USER、CORTEX_MODELS_ALLOWLIST、CORTEX_ENABLED_CROSS_REGION 💳 |
 
-> 第48章以降は執筆中です。
+> 第49章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
