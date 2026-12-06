@@ -119,8 +119,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 章 | タイトル | 主な機能 |
 |---|---|---|
 | 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
+| 60 | [第4〜6部のまとめ：棚卸し・コストの振り返り・止め忘れを見つけて止める](course/06-architecture/ch60.md) | INFORMATION_SCHEMA（IS_HYBRID / IS_ICEBERG / IS_DYNAMIC）、METERING_DAILY_HISTORY、->> と $1〜$n、SUSPEND |
 
-> 第51〜54章・第56〜60章は執筆中です。
+> 第51〜54章・第56〜59章は執筆中です。
 
 ---
 

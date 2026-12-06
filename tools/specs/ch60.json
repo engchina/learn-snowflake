@@ -1,0 +1,152 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch60_01.png",
+  "out": "course/images/ch60/01_inventory.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     148,
+     420,
+     72
+    ],
+    "n": 1,
+    "label": "INFORMATION_SCHEMA.TABLES の IS_HYBRID・IS_ICEBERG・IS_DYNAMIC で種類を分ける",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     532,
+     1222,
+     124
+    ],
+    "n": 2,
+    "label": "ダイナミック・Iceberg・ハイブリッドテーブルも一覧に",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch60_02.png",
+  "out": "course/images/ch60/02_credits.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     148,
+     470,
+     130
+    ],
+    "n": 1,
+    "label": "METERING_DAILY_HISTORY をサービスの種類ごとに集計",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     24
+    ],
+    "n": 2,
+    "label": "ウェアハウス",
+    "side": "right",
+    "dx": -380,
+    "dy": -50
+   },
+   {
+    "rect": [
+     334,
+     532,
+     1222,
+     48
+    ],
+    "n": 3,
+    "label": "AI 関数・エージェント",
+    "side": "right",
+    "dx": -380,
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch60_03.png",
+  "out": "course/images/ch60/03_leftovers.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     148,
+     700,
+     66
+    ],
+    "n": 1,
+    "label": "4つの SHOW を ->> でつなぐ（$4〜$1）",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     370,
+     230,
+     760,
+     130
+    ],
+    "n": 2,
+    "label": "UNION ALL で1つの表にまとめる",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     48
+    ],
+    "n": 3,
+    "label": "動いたままの Cortex Search と、止める SQL",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch60_04.png",
+  "out": "course/images/ch60/04_all_stopped.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     180,
+     570,
+     48
+    ],
+    "n": 1,
+    "label": "見つかったものを止める",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     700,
+     580,
+     380,
+     26
+    ],
+    "n": 2,
+    "label": "もう一度③を実行すると、何も出てこない",
+    "side": "right",
+    "dx": 40
+   }
+  ]
+ }
+]
