@@ -1,0 +1,187 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch54_01.png",
+  "out": "course/images/ch54/01_query_acceleration.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     131,
+     610,
+     50
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "QAS を有効に（ウェアハウスの4倍まで借りる）"
+   },
+   {
+    "rect": [
+     375,
+     362,
+     560,
+     18
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "直前のクエリで QAS が使えたかを見る"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "status：ineligible（QAS で速くなるほどのスキャンではない）",
+    "dy": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch54_02.png",
+  "out": "course/images/ch54/02_warehouses.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     640,
+     100
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "メモリの多い Snowpark 最適化ウェアハウス"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "マルチクラスター（1〜3）、QAS あり",
+    "dy": 70
+   },
+   {
+    "rect": [
+     334,
+     507,
+     1222,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "SNOWPARK-OPTIMIZED・MEMORY_16X。作っただけなので止まったまま",
+    "dy": 100
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch54_03.png",
+  "out": "course/images/ch54/03_resource_monitor.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     570,
+     117
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "月10クレジット。75%で通知、100%で停止、110%ですぐ停止"
+   },
+   {
+    "rect": [
+     375,
+     296,
+     440,
+     18
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "ウェアハウスに付ける"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     25
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "使った量と残り。モニターは月の初めにリセット",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch54_04.png",
+  "out": "course/images/ch54/04_warehouse_load.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     163,
+     570,
+     117
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "5分ごとの混み具合（INFORMATION_SCHEMA は14日まで）"
+   },
+   {
+    "rect": [
+     612,
+     455,
+     442,
+     282
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "AVG_QUEUED_LOAD が 0 ＝ 待たされていない",
+    "dx": -100,
+    "dy": -60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch54_05.png",
+  "out": "course/images/ch54/05_warehouse_credits.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     375,
+     147,
+     400,
+     133
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "ACCOUNT_USAGE で、1年分までさかのぼれる"
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1222,
+     50
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "ウェアハウスごとの、この30日のクレジット",
+    "dy": 110
+   }
+  ]
+ }
+]
