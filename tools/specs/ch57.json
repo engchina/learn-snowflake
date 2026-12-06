@@ -145,5 +145,79 @@
     "dy": 40
    }
   ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch57_04.png",
+  "out": "course/images/ch57/04_secondary_refresh.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     436,
+     209,
+     620,
+     66
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "プライマリの「組織名.アカウント名」を SHOW の結果から組み立てる",
+    "dx": 20
+   },
+   {
+    "rect": [
+     436,
+     292,
+     660,
+     16
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "すぐに1回写す",
+    "dx": 20
+   },
+   {
+    "rect": [
+     354,
+     676,
+     1204,
+     22
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "プライマリがアップロード → セカンダリがダウンロード → 完了",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch57_05.png",
+  "out": "course/images/ch57/05_secondary_read_only.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     436,
+     358,
+     640,
+     16
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "セカンダリのデータベースを書き換えようとすると…",
+    "dx": 20
+   },
+   {
+    "rect": [
+     760,
+     590,
+     400,
+     22
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "セカンダリは読むだけ（read-only database）",
+    "dy": 40
+   }
+  ]
  }
 ]

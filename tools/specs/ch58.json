@@ -123,5 +123,91 @@
     18
    ]
   ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch58_04.png",
+  "out": "course/images/ch58/04_consumer_query.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     436,
+     209,
+     610,
+     66
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "届いた共有から、データベースを作る",
+    "dx": 20
+   },
+   {
+    "rect": [
+     436,
+     276,
+     500,
+     33
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "データベースロールを、自分のロールに付ける",
+    "dx": 120
+   },
+   {
+    "rect": [
+     436,
+     326,
+     550,
+     16
+    ],
+    "n": 3,
+    "side": "right",
+    "label": "ACCOUNTADMIN の権限を混ぜない",
+    "dx": 20
+   },
+   {
+    "rect": [
+     354,
+     495,
+     1204,
+     77
+    ],
+    "n": 4,
+    "side": "bottom",
+    "label": "SAKURA_DR に割り当てた S010〜S012 だけが見える",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch58_05.png",
+  "out": "course/images/ch58/05_summary_not_granted.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     436,
+     342,
+     690,
+     16
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "全店の月の合計",
+    "dx": 20
+   },
+   {
+    "rect": [
+     560,
+     585,
+     790,
+     30
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "PARTNER_SUMMARY_READER を付けていないので、見えない",
+    "dy": 40
+   }
+  ]
  }
 ]
