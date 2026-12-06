@@ -1,0 +1,97 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch50_01.png",
+  "out": "course/images/ch50/01_compare_models.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     114,
+     240,
+     36
+    ],
+    "n": 1,
+    "label": "同じ評価セットを2つのモデルで",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     48
+    ],
+    "n": 2,
+    "label": "正解率：100% と 43%",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch50_02.png",
+  "out": "course/images/ch50/02_failures.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     334,
+     482,
+     1222,
+     74
+    ],
+    "n": 1,
+    "label": "小さいモデルがまちがえた質問",
+    "side": "top",
+    "dy": -100,
+    "dx": 0
+   },
+   {
+    "rect": [
+     334,
+     610,
+     1222,
+     48
+    ],
+    "n": 2,
+    "label": "指示を書きかえる質問には、どちらも従わなかった",
+    "side": "bottom",
+    "dy": 30,
+    "dx": 0
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch50_03.png",
+  "out": "course/images/ch50/03_task.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     383,
+     147,
+     330,
+     100
+    ],
+    "n": 1,
+    "label": "毎週月曜6時に評価を実行",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     945,
+     482,
+     306,
+     22
+    ],
+    "n": 2,
+    "label": "作った直後は止まっている",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ }
+]

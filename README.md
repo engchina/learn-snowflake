@@ -109,8 +109,9 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 47 | [Cortex Agents を SQL で作る：仕様（YAML）・ツールの使い分け・SQL から呼び出す](course/05-generative-ai/ch47.md) | CREATE AGENT、instructions / tools / tool_resources、DESCRIBE AGENT、DATA_AGENT_RUN 💳 |
 | 48 | [AI のコストとガバナンス：使用量の見える化・タグ付け・使える人とモデルを決める](course/05-generative-ai/ch48.md) | CORTEX_AI_FUNCTIONS_USAGE_HISTORY、QUERY_TAG、CORTEX_USER、CORTEX_MODELS_ALLOWLIST、CORTEX_ENABLED_CROSS_REGION 💳 |
 | 49 | [文書から AI でデータを取り出す：AI_PARSE_DOCUMENT・AI_EXTRACT で納品書を表にする](course/05-generative-ai/ch49.md) | TO_FILE、AI_PARSE_DOCUMENT（LAYOUT）、AI_EXTRACT（JSON スキーマ・表・scores） 💳 |
+| 50 | [AI を見張り続ける：評価の自動化・モデルの比較・プロンプトインジェクション](course/05-generative-ai/ch50.md) | ストアドプロシージャ、AI_COMPLETE のモデル比較、LLM による評価、タスク（CRON）、プロンプトインジェクション対策 💳 |
 
-> 第50章以降は執筆中です。
+> 第51章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。
