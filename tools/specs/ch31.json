@@ -1,0 +1,293 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_01.png",
+  "out": "course/images/ch31/01_copy_changes.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     155,
+     510,
+     34
+    ],
+    "n": 1,
+    "label": "ファイル名と取り込み日時も一緒に保存",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     482,
+     410,
+     72
+    ],
+    "n": 2,
+    "label": "3ファイルとも LOADED",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_02.png",
+  "out": "course/images/ch31/02_copy_again.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     122,
+     510,
+     100
+    ],
+    "n": 1,
+    "label": "同じ COPY をもう一度",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     483,
+     220,
+     20
+    ],
+    "n": 2,
+    "label": "読み込み済みのファイルはスキップ",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_03.png",
+  "out": "course/images/ch31/03_merge_duplicate_error.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     130,
+     620,
+     215
+    ],
+    "n": 1,
+    "label": "重複を除かずに MERGE",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     670,
+     580,
+     510,
+     24
+    ],
+    "n": 2,
+    "label": "行の重複を検出してエラー",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_04.png",
+  "out": "course/images/ch31/04_merge_dedup.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     390,
+     204,
+     580,
+     18
+    ],
+    "n": 1,
+    "label": "会員ごとに最新の1行だけ残す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     482,
+     1215,
+     22
+    ],
+    "n": 2,
+    "label": "入会10・変更45・退会3",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_05.png",
+  "out": "course/images/ch31/05_scd2_merge.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     122,
+     650,
+     25
+    ],
+    "n": 1,
+    "label": "(a) 結合キー＝会員ID",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     376,
+     171,
+     560,
+     58
+    ],
+    "n": 2,
+    "label": "(b) 結合キー＝NULL",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     482,
+     1215,
+     22
+    ],
+    "n": 3,
+    "label": "版を53行足し、46行閉じた",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_06.png",
+  "out": "course/images/ch31/06_history.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     1058,
+     482,
+     365,
+     72
+    ],
+    "n": 1,
+    "label": "有効期間が切れ目なくつながる",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     1427,
+     534,
+     130,
+     20
+    ],
+    "n": 2,
+    "label": "今の版だけ TRUE",
+    "side": "bottom",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_07.png",
+  "out": "course/images/ch31/07_as_of.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     154,
+     900,
+     32
+    ],
+    "n": 1,
+    "label": "その時点に有効だった版を数える",
+    "side": "bottom",
+    "dy": 30
+   },
+   {
+    "rect": [
+     750,
+     482,
+     805,
+     98
+    ],
+    "n": 2,
+    "label": "12/1 0時と 12/3 24時のランク別人数",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_08a.png",
+  "out": "course/images/ch31/08a_transaction.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     188,
+     470,
+     50
+    ],
+    "n": 1,
+    "label": "BEGIN → 削除 → 数える",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     482,
+     205,
+     22
+    ],
+    "n": 2,
+    "label": "トランザクションの中では 6,743行",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch31_08b.png",
+  "out": "course/images/ch31/08b_rollback.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     238,
+     380,
+     32
+    ],
+    "n": 1,
+    "label": "ROLLBACK → 数え直す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     338,
+     482,
+     113,
+     22
+    ],
+    "n": 2,
+    "label": "元の 15,007行に戻った",
+    "side": "right",
+    "dx": 20
+   }
+  ]
+ }
+]

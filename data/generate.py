@@ -313,6 +313,55 @@ for name, body in MANUALS.items():
     with open(f"{OUT}/manuals/{name}", "w", encoding="utf-8") as f:
         f.write(body + "\n")
 
+# ---------------------------------------------------------------- customer_changes（第31章：会員システムから毎日届く変更分）
+# 既存データの乱数列を変えないよう、別の Random を使う
+rc = random.Random(20261201)
+RANKS = ["ブロンズ", "シルバー", "ゴールド", "プラチナ"]
+pref_of = {s["store_id"]: s["prefecture"] for s in stores}
+state = {c["customer_id"]: dict(member_rank=c["member_rank"], home_store_id=c["home_store_id"],
+                                prefecture=c["prefecture"], marketing_opt_in=c["marketing_opt_in"]) for c in customers}
+next_new, deleted = 15001, set()
+
+def chg(cid, kind, d, hour=None):
+    ts = datetime(d.year, d.month, d.day, hour if hour is not None else rc.randint(7, 21), rc.randint(0, 59), rc.randint(0, 59))
+    return dict(customer_id=cid, change_type=kind, **state[cid], changed_at=ts.isoformat(sep=" "))
+
+def pick():
+    while True:
+        cid = rc.choice(list(state))
+        if cid not in deleted and cid != "C000002":
+            return cid
+
+for d, (n_rank, n_move, n_opt, n_new, n_del, n_noop) in {
+        date(2026, 12, 1): (30, 8, 5, 10, 3, 0), date(2026, 12, 2): (20, 6, 4, 8, 2, 3), date(2026, 12, 3): (15, 5, 3, 6, 2, 0)}.items():
+    rows = []
+    for _ in range(n_rank):
+        cid = pick(); r = RANKS.index(state[cid]["member_rank"])
+        state[cid]["member_rank"] = RANKS[min(r + 1, 3) if r < 3 and rc.random() < 0.8 else max(r - 1, 0)]
+        rows.append(chg(cid, "UPDATE", d))
+    for _ in range(n_move):
+        cid = pick(); st = rc.choice(stores)["store_id"]
+        state[cid].update(home_store_id=st, prefecture=pref_of[st]); rows.append(chg(cid, "UPDATE", d))
+    for _ in range(n_opt):
+        cid = pick(); state[cid]["marketing_opt_in"] = not state[cid]["marketing_opt_in"]; rows.append(chg(cid, "UPDATE", d))
+    for _ in range(n_noop):  # アプリで「保存」を押しただけ（値は変わらない）
+        rows.append(chg(pick(), "UPDATE", d))
+    for _ in range(n_new):
+        cid = f"C{next_new:06d}"; next_new += 1; st = rc.choice(stores)["store_id"]
+        state[cid] = dict(member_rank="ブロンズ", home_store_id=st, prefecture=pref_of[st], marketing_opt_in=rc.random() < 0.6)
+        rows.append(chg(cid, "INSERT", d))
+    for _ in range(n_del):
+        cid = pick(); deleted.add(cid); rows.append(chg(cid, "DELETE", d))
+    if d.day == 1:  # ストーリー用：C000002 がプラチナに昇格。同じ日に2回変更された会員も1人入れる
+        state["C000002"]["member_rank"] = "プラチナ"; rows.append(chg("C000002", "UPDATE", d, 10))
+        cid = pick(); state[cid]["member_rank"] = "シルバー"; rows.append(chg(cid, "UPDATE", d, 9))
+        state[cid]["marketing_opt_in"] = not state[cid]["marketing_opt_in"]; rows.append(chg(cid, "UPDATE", d, 18))
+    if d.day == 3:  # C000002 が引っ越して、よく行く店が変わる。12/1 に入会した C015001 はシルバーに昇格
+        state["C000002"].update(home_store_id="S001", prefecture=pref_of["S001"]); rows.append(chg("C000002", "UPDATE", d, 11))
+        state["C015001"]["member_rank"] = "シルバー"; rows.append(chg("C015001", "UPDATE", d, 15))
+    rows.sort(key=lambda r: r["changed_at"])
+    write_csv(f"{OUT}/master/customer_changes/customer_changes_{d:%Y%m%d}.csv", rows)
+
 if __name__ == "__main__":
     n_items = sum(len(v) for v in items_by_month.values())
     assert oid > 100000 and n_items > oid, (oid, n_items)
