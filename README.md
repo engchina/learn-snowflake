@@ -32,6 +32,7 @@
 3. **第3部（上級）**：個人情報を守りながら AI を活用。口コミから **大宮駅店の不調** を見抜き、マシン故障を予兆検知し、
    最後は「データに何でも聞けるエージェント」を全社に展開する。
 4. **第4部（データエンジニアリング）**：データを正しく・壊さず・繰り返し流し続ける。会員ランクの履歴を残すところから始める。
+5. **第5部（生成 AI）**：AI を毎日の業務の部品にする。答えの形・コスト・検索・エージェントを設計する。
 
 ---
 
@@ -94,7 +95,14 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 36 | [ダイナミックテーブルを設計する：DOWNSTREAM・差分更新・リフレッシュの履歴](course/04-data-engineering/ch36.md) | TARGET_LAG = DOWNSTREAM、REFRESH_MODE（INCREMENTAL / FULL / AUTO）、refresh_mode_reason、DYNAMIC_TABLE_REFRESH_HISTORY |
 | 39 | [Iceberg テーブル：オープンな形式で、Snowflake の中にデータを置く](course/04-data-engineering/ch39.md) | CREATE ICEBERG TABLE（CATALOG = SNOWFLAKE）、型の決まり、メタデータとスナップショット、タイムトラベル、Dynamic Iceberg Table |
 
-> 第37・38章と、第40章以降は執筆中です。
+> 第37・38・40章は執筆中です。
+
+### 第5部 生成 AI「AI を業務の部品にする」（SnowPro Specialty: Gen AI 対策）
+| 章 | タイトル | 主な機能 |
+|---|---|---|
+| 41 | [AI_COMPLETE を業務で使う：PROMPT・パラメータ・トークン・構造化出力](course/05-generative-ai/ch41.md) | PROMPT()、temperature / max_tokens、AI_COUNT_TOKENS、show_details、response_format 💳 |
+
+> 第42章以降は執筆中です。
 
 > 💳 トライアルアカウントでは一部の AI 機能（Cortex AI 関数・Cortex Search・エージェントの実行）が使えません（2026年12月時点）。
 > 該当する章は有料アカウントで実行してください。AI 機能の画面は、AI 機能が使える別のアカウントで実際に実行して撮影しています。

@@ -1,0 +1,183 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch41_01.png",
+  "out": "course/images/ch41/01_reply_draft.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     538,
+     197,
+     1000,
+     16
+    ],
+    "n": 1,
+    "label": "口コミの本文を {0} に埋め込む",
+    "side": "bottom",
+    "dy": 70,
+    "pad": 2
+   },
+   {
+    "rect": [
+     434,
+     214,
+     396,
+     16
+    ],
+    "n": 2,
+    "label": "ばらつきと長さを決める",
+    "side": "right",
+    "dx": 20,
+    "pad": 2
+   },
+   {
+    "rect": [
+     1146,
+     482,
+     410,
+     72
+    ],
+    "n": 3,
+    "label": "返信の下書き",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch41_02.png",
+  "out": "course/images/ch41/02_count_tokens.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     422,
+     164,
+     520,
+     18
+    ],
+    "n": 1,
+    "label": "送る前にトークンを数える",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1042,
+     482,
+     514,
+     72
+    ],
+    "n": 2,
+    "label": "口コミ1件で 50〜72 トークン",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch41_03.png",
+  "out": "course/images/ch41/03_show_details.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     448,
+     345,
+     160,
+     18
+    ],
+    "n": 1,
+    "label": "使ったトークン数も返す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     374,
+     263,
+     412,
+     66
+    ],
+    "n": 2,
+    "label": "JSON から取り出す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     626,
+     482,
+     640,
+     20
+    ],
+    "n": 3,
+    "label": "入力 63・出力 275 トークン",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch41_04.png",
+  "out": "course/images/ch41/04_structured_output.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     434,
+     131,
+     948,
+     212
+    ],
+    "n": 1,
+    "label": "返す JSON の形",
+    "side": "right",
+    "dx": 14
+   },
+   {
+    "rect": [
+     691,
+     482,
+     862,
+     258
+    ],
+    "n": 2,
+    "label": "決めた形のとおりに返る",
+    "side": "left",
+    "dx": 20
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch41_05.png",
+  "out": "course/images/ch41/05_topics.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     394,
+     230,
+     250,
+     18
+    ],
+    "n": 1,
+    "label": "配列を行に展開",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     333,
+     482,
+     1222,
+     46
+    ],
+    "n": 2,
+    "label": "接客と待ち時間の不満が多い",
+    "side": "bottom",
+    "dy": 40
+   }
+  ]
+ }
+]
