@@ -1,0 +1,127 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch58_01.png",
+  "out": "course/images/ch58/01_row_per_consumer.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     97,
+     300,
+     25
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "見ている相手のアカウント（CURRENT_ACCOUNT()）で行をしぼる",
+    "dx": 20
+   },
+   {
+    "rect": [
+     370,
+     280,
+     400,
+     25
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "相手 HARU0001 になったつもりで試す",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1224,
+     77
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "HARU0001 に割り当てた S001〜S003 だけが見える",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch58_02.png",
+  "out": "course/images/ch58/02_share_database_roles.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     147,
+     800,
+     33
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "見せる範囲ごとに、データベースロールを作る",
+    "dx": -180,
+    "dy": -40
+   },
+   {
+    "rect": [
+     370,
+     313,
+     600,
+     50
+    ],
+    "n": 2,
+    "side": "right",
+    "label": "共有には、ビューではなくデータベースロールを入れる"
+   },
+   {
+    "rect": [
+     334,
+     507,
+     1224,
+     51
+    ],
+    "n": 3,
+    "side": "bottom",
+    "label": "共有の中身：データベースと、2つのデータベースロール",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch58_03.png",
+  "out": "course/images/ch58/03_add_account.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     370,
+     147,
+     500,
+     50
+    ],
+    "n": 1,
+    "side": "right",
+    "label": "組織名.アカウント名 で、同じ組織のアカウントに届ける",
+    "dx": 20
+   },
+   {
+    "rect": [
+     334,
+     481,
+     1224,
+     25
+    ],
+    "n": 2,
+    "side": "bottom",
+    "label": "OUTBOUND（出ていく共有）、届け先は SAKURA_DR",
+    "dy": 70
+   }
+  ],
+  "masks": [
+   [
+    1076,
+    484,
+    57,
+    18
+   ]
+  ]
+ }
+]

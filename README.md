@@ -125,10 +125,11 @@ Snowflake Japan のハンズオントレーニング「ASCENT – Essentials」�
 | 54 | [ウェアハウスを設計する：マルチクラスター・クエリアクセラレーション・Snowpark 最適化・リソースモニター](course/06-architecture/ch54.md) | MIN/MAX_CLUSTER_COUNT・SCALING_POLICY、ENABLE_QUERY_ACCELERATION、SNOWPARK-OPTIMIZED、RESOURCE MONITOR、WAREHOUSE_LOAD_HISTORY |
 | 55 | [クエリを速くする：プルーニング・クラスタリング・検索最適化・ハイブリッドテーブル](course/06-architecture/ch55.md) | GET_QUERY_OPERATOR_STATS、SYSTEM$CLUSTERING_INFORMATION、CLUSTER BY、SEARCH OPTIMIZATION、HYBRID TABLE |
 | 56 | [コストを管理する：何にいくら使ったか・予算・ストレージ・クエリごとのコスト](course/06-architecture/ch56.md) | METERING_DAILY_HISTORY、SNOWFLAKE.CORE.BUDGET、TABLE_STORAGE_METRICS、QUERY_ATTRIBUTION_HISTORY、USAGE_IN_CURRENCY_DAILY |
+| 58 | [データ共有を設計する：相手ごとの行・データベースロール・共有の届け方](course/06-architecture/ch58.md) | CURRENT_ACCOUNT()、SIMULATED_DATA_SHARING_CONSUMER、DATABASE ROLE の共有、ALTER SHARE ADD ACCOUNTS、リスティング、リーダーアカウント |
 | 59 | [アプリとして配る：Native App Framework と Snowpark Container Services](course/06-architecture/ch59.md) | APPLICATION PACKAGE、manifest.yml、セットアップスクリプト、REGISTER VERSION、CREATE APPLICATION、COMPUTE POOL、IMAGE REPOSITORY |
 | 60 | [第4〜6部のまとめ：棚卸し・コストの振り返り・止め忘れを見つけて止める](course/06-architecture/ch60.md) | INFORMATION_SCHEMA（IS_HYBRID / IS_ICEBERG / IS_DYNAMIC）、METERING_DAILY_HISTORY、->> と $1〜$n、SUSPEND |
 
-> 第57〜58章は執筆中です。
+> 第57章は執筆中です。
 
 ---
 
