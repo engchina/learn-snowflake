@@ -1,0 +1,218 @@
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch45_01.png",
+  "out": "course/images/ch45/01_split_text.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     409,
+     180,
+     690,
+     18
+    ],
+    "n": 1,
+    "label": "見出しで区切り、120文字・重なり20文字",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     685,
+     482,
+     302,
+     98
+    ],
+    "n": 2,
+    "label": "4つのチャンク",
+    "side": "bottom",
+    "dy": 30
+   },
+   {
+    "rect": [
+     995,
+     507,
+     560,
+     48
+    ],
+    "n": 3,
+    "label": "E41 の意味と対処が別のチャンクに",
+    "side": "bottom",
+    "dy": 115
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch45_02.png",
+  "out": "course/images/ch45/02_retrieval_eval.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     376,
+     164,
+     720,
+     50
+    ],
+    "n": 1,
+    "label": "質問のベクトルは1回だけ作る",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     376,
+     279,
+     516,
+     18
+    ],
+    "n": 2,
+    "label": "質問ごとに上位3つ",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1432,
+     482,
+     126,
+     124
+    ],
+    "n": 3,
+    "label": "正解の文書が入っている",
+    "side": "bottom",
+    "dy": 40,
+    "pad": 2
+   },
+   {
+    "rect": [
+     333,
+     610,
+     1222,
+     22
+    ],
+    "n": 4,
+    "label": "答えのない質問でも、何かは見つかる",
+    "side": "bottom",
+    "dy": 50
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch45_03.png",
+  "out": "course/images/ch45/03_prompt.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     536,
+     214,
+     520,
+     66
+    ],
+    "n": 1,
+    "label": "資料だけで答える・ないときは推測しない",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     436,
+     280,
+     258,
+     18
+    ],
+    "n": 2,
+    "label": "毎回同じ答えに",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     758,
+     482,
+     156,
+     150
+    ],
+    "n": 3,
+    "label": "答えられない質問は FALSE",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch45_04.png",
+  "out": "course/images/ch45/04_answers.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     476,
+     131,
+     686,
+     50
+    ],
+    "n": 1,
+    "label": "answer を先頭に、説明を付ける",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     462,
+     296,
+     660,
+     18
+    ],
+    "n": 2,
+    "label": "[ファイル名] を付けて資料を渡す",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1273,
+     482,
+     284,
+     150
+    ],
+    "n": 3,
+    "label": "答えに使った資料",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch45_05.png",
+  "out": "course/images/ch45/05_judge.png",
+  "vw": 1568,
+  "marks": [
+   {
+    "rect": [
+     424,
+     164,
+     512,
+     66
+    ],
+    "n": 1,
+    "label": "答えがない質問は FALSE が正解、ほかは AI が判定",
+    "side": "right",
+    "dx": 20
+   },
+   {
+    "rect": [
+     1432,
+     482,
+     126,
+     150
+    ],
+    "n": 2,
+    "label": "6問とも正解",
+    "side": "bottom",
+    "dy": 30
+   }
+  ]
+ }
+]
