@@ -1,14 +1,14 @@
 [
  {
-  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_01.png",
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_01.png",
   "out": "course/images/ch21/01_classify.png",
   "marks": [
    {
     "rect": [
-     408,
-     233,
-     520,
-     19
+     478,
+     246,
+     625,
+     25
     ],
     "n": 1,
     "label": "SYSTEM$CLASSIFY で自動分類＆タグ付け",
@@ -16,10 +16,10 @@
    },
    {
     "rect": [
-     363,
-     470,
-     905,
-     190
+     372,
+     523,
+     1128,
+     198
     ],
     "n": 2,
     "label": "メール・電話・生年月日を検出（日本語の氏名は未検出）",
@@ -27,18 +27,18 @@
     "dy": -12
    }
   ],
-  "vw": 1280
+  "vw": 1512
  },
  {
-  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_02.png",
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_02.png",
   "out": "course/images/ch21/02_masked_store_manager.png",
   "marks": [
    {
     "rect": [
-     720,
-     64,
-     155,
-     21
+     880,
+     74,
+     334,
+     30
     ],
     "n": 1,
     "label": "店長ロール",
@@ -47,17 +47,18 @@
    },
    {
     "rect": [
-     485,
-     444,
-     780,
-     200
+     593,
+     523,
+     909,
+     168
     ],
     "n": 2,
     "label": "氏名・電話はマスク、メールはドメインのみ、生年月日は年のみ",
     "side": "top",
-    "dy": -10
+    "dy": -12
    }
-  ]
+  ],
+  "vw": 1512
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_03.png",
