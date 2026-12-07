@@ -1,15 +1,154 @@
-[{"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_01.png", "out": "course/images/ch17/01_sql_udf.png", "marks": [
-  {"rect": [409,140,330,42], "n": 1, "label": "関数の中身は1行の SQL 式", "side": "right"},
-  {"rect": [409,245,430,35], "n": 2, "label": "普通の関数のように呼び出す", "side": "right"},
-  {"rect": [780,444,490,200], "n": 3, "label": "店内 418円／持ち帰り 410円", "side": "left", "dy": 60}]},
- {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_02.png", "out": "course/images/ch17/02_python_udf.png", "marks": [
-  {"rect": [409,100,470,36], "n": 1, "label": "Python の関数", "side": "right"},
-  {"rect": [409,224,520,18], "n": 2, "label": "SQL から Python 関数を呼ぶ", "side": "right"},
-  {"rect": [1030,444,240,128], "n": 3, "label": "ランク別ポイント", "side": "left", "dy": 80}]},
- {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_03.png", "out": "course/images/ch17/03_procedure.png", "marks": [
-  {"rect": [409,100,547,172], "n": 1, "label": "変数・IF・RETURN が使える SQL Scripting", "side": "right", "dx": -250, "dy": -55},
-  {"rect": [409,315,230,19], "n": 2, "label": "CALL で実行", "side": "right"},
-  {"rect": [364,525,300,25], "n": 3, "label": "処理結果のメッセージ", "side": "right"}]},
- {"src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_04.png", "out": "course/images/ch17/04_show_functions.png", "marks": [
-  {"rect": [538,444,120,62], "n": 1, "label": "言語", "side": "bottom"},
-  {"rect": [662,444,370,62], "n": 2, "label": "引数と戻り値の型", "side": "bottom"}]}]
+[
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_01.png",
+  "out": "course/images/ch17/01_sql_udf.png",
+  "marks": [
+   {
+    "rect": [
+     409,
+     140,
+     330,
+     42
+    ],
+    "n": 1,
+    "label": "関数の中身は1行の SQL 式",
+    "side": "right"
+   },
+   {
+    "rect": [
+     409,
+     245,
+     430,
+     35
+    ],
+    "n": 2,
+    "label": "普通の関数のように呼び出す",
+    "side": "right"
+   },
+   {
+    "rect": [
+     780,
+     444,
+     490,
+     200
+    ],
+    "n": 3,
+    "label": "店内 418円／持ち帰り 410円",
+    "side": "left",
+    "dy": 60
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_02.png",
+  "out": "course/images/ch17/02_python_udf.png",
+  "marks": [
+   {
+    "rect": [
+     409,
+     100,
+     470,
+     36
+    ],
+    "n": 1,
+    "label": "Python の関数",
+    "side": "right"
+   },
+   {
+    "rect": [
+     409,
+     224,
+     520,
+     18
+    ],
+    "n": 2,
+    "label": "SQL から Python 関数を呼ぶ",
+    "side": "right"
+   },
+   {
+    "rect": [
+     1030,
+     444,
+     240,
+     128
+    ],
+    "n": 3,
+    "label": "ランク別ポイント",
+    "side": "left",
+    "dy": 80
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_03.png",
+  "out": "course/images/ch17/03_procedure.png",
+  "marks": [
+   {
+    "rect": [
+     409,
+     100,
+     547,
+     172
+    ],
+    "n": 1,
+    "label": "変数・IF・RETURN が使える SQL Scripting",
+    "side": "right",
+    "dx": -250,
+    "dy": -55
+   },
+   {
+    "rect": [
+     409,
+     315,
+     230,
+     19
+    ],
+    "n": 2,
+    "label": "CALL で実行",
+    "side": "right"
+   },
+   {
+    "rect": [
+     364,
+     525,
+     300,
+     25
+    ],
+    "n": 3,
+    "label": "処理結果のメッセージ",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch17_04.png",
+  "out": "course/images/ch17/04_show_functions.png",
+  "marks": [
+   {
+    "rect": [
+     597,
+     499,
+     204,
+     52
+    ],
+    "n": 1,
+    "label": "言語",
+    "side": "bottom",
+    "dy": 40
+   },
+   {
+    "rect": [
+     804,
+     499,
+     434,
+     52
+    ],
+    "n": 2,
+    "label": "引数と戻り値の型",
+    "side": "bottom",
+    "dy": 40
+   }
+  ],
+  "vw": 1568
+ }
+]

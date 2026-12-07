@@ -109,25 +109,25 @@
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_04.png",
   "out": "course/images/ch30/04_tasks.png",
-  "vw": 1539,
+  "vw": 1568,
   "marks": [
    {
     "rect": [
-     368,
-     307,
-     330,
+     370,
+     337,
+     340,
      32
     ],
     "n": 1,
     "label": "->> で必要な列だけ選ぶ",
     "side": "right",
-    "dx": 10
+    "dx": 20
    },
    {
     "rect": [
-     285,
-     513,
-     1245,
+     290,
+     651,
+     1268,
      24
     ],
     "n": 2,
@@ -140,31 +140,31 @@
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_05.png",
   "out": "course/images/ch30/05_warehouse.png",
-  "vw": 1539,
+  "vw": 1568,
   "marks": [
    {
     "rect": [
-     368,
-     356,
+     370,
+     337,
      260,
      32
     ],
     "n": 1,
     "label": "止めてから SHOW（メタデータだけ）",
     "side": "right",
-    "dx": 10
+    "dx": 20
    },
    {
     "rect": [
-     456,
-     488,
+     466,
+     497,
      128,
      24
     ],
     "n": 2,
     "label": "SUSPENDED",
     "side": "bottom",
-    "dy": 30
+    "dy": 50
    }
   ]
  }

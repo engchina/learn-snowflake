@@ -112,21 +112,22 @@
   ]
  },
  {
-  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_04.png",
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_04.png",
   "out": "course/images/ch18/04_apps_list.png",
   "marks": [
    {
     "rect": [
-     100,
-     268,
-     1135,
-     40
+     80,
+     228,
+     1428,
+     60
     ],
     "n": 1,
     "label": "デプロイしたアプリ",
     "side": "bottom"
    }
-  ]
+  ],
+  "vw": 1539
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch18_05.png",
