@@ -60,15 +60,15 @@
   ]
  },
  {
-  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_03.png",
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_03.png",
   "out": "course/images/ch21/03_unmasked_analyst.png",
   "marks": [
    {
     "rect": [
-     790,
-     64,
-     150,
-     21
+     935,
+     74,
+     280,
+     30
     ],
     "n": 1,
     "label": "アナリストロール",
@@ -77,46 +77,47 @@
    },
    {
     "rect": [
-     485,
-     444,
-     780,
-     200
+     593,
+     523,
+     909,
+     168
     ],
     "n": 2,
     "label": "同じSQL・同じテーブルでも生データが見える",
     "side": "top",
-    "dy": -10
+    "dy": -12
    }
-  ]
+  ],
+  "vw": 1512
  },
  {
-  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/6dd875d7e6dea204/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_04.png",
+  "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch21_04.png",
   "out": "course/images/ch21/04_policy_references.png",
   "marks": [
    {
     "rect": [
-     315,
-     444,
-     955,
-     62
+     372,
+     523,
+     1128,
+     67
     ],
     "n": 1,
     "label": "列に直接付けたポリシー",
-    "side": "right",
-    "dx": -300,
-    "dy": -90
+    "side": "top",
+    "dy": -55
    },
    {
     "rect": [
-     315,
-     508,
-     955,
-     85
+     372,
+     590,
+     1128,
+     100
     ],
     "n": 2,
     "label": "タグ経由で自動適用（タグベースマスキング）",
     "side": "bottom"
    }
-  ]
+  ],
+  "vw": 1512
  }
 ]

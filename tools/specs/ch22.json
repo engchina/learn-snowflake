@@ -234,71 +234,45 @@
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_07.png",
   "out": "course/images/ch22/07_dq_tab.png",
-  "fills": [
-   [
-    518,
-    0,
-    248,
-    60
-   ]
-  ],
-  "crop": [
-   22,
-   22,
-   1236,
-   666
-  ],
   "marks": [
    {
     "rect": [
-     236,
-     201,
-     70,
-     28
+     272,
+     232,
+     96,
+     40
     ],
     "n": 1,
     "label": "データ品質タブ",
     "side": "right",
-    "dx": 10
+    "dx": 10,
+    "dy": -42
    },
    {
     "rect": [
-     89,
-     465,
-     1147,
-     130
+     104,
+     548,
+     1358,
+     153
     ],
     "n": 2,
     "label": "4つのうち1つが不合格",
     "side": "top",
     "dy": -8
    }
-  ]
+  ],
+  "vw": 1512
  },
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch22_08.png",
   "out": "course/images/ch22/08_dq_custom.png",
-  "fills": [
-   [
-    518,
-    0,
-    248,
-    60
-   ]
-  ],
-  "crop": [
-   22,
-   22,
-   1236,
-   666
-  ],
   "marks": [
    {
     "rect": [
-     89,
-     332,
-     1147,
-     168
+     104,
+     368,
+     1358,
+     201
     ],
     "n": 1,
     "label": "自作 DMF は「カスタム」に表示",
@@ -307,16 +281,17 @@
    },
    {
     "rect": [
-     566,
-     451,
-     128,
-     26
+     664,
+     510,
+     160,
+     30
     ],
     "n": 2,
     "label": "期待値（VALUE = 0）に違反",
     "side": "right",
     "dx": 20
    }
-  ]
+  ],
+  "vw": 1512
  }
 ]
