@@ -109,14 +109,14 @@
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_04.png",
   "out": "course/images/ch30/04_tasks.png",
-  "vw": 1568,
+  "vw": 1539,
   "marks": [
    {
     "rect": [
-     370,
+     366,
      337,
-     340,
-     32
+     330,
+     29
     ],
     "n": 1,
     "label": "->> で必要な列だけ選ぶ",
@@ -125,10 +125,10 @@
    },
    {
     "rect": [
-     290,
-     651,
-     1268,
-     24
+     286,
+     640,
+     1243,
+     25
     ],
     "n": 2,
     "label": "ルートタスクは suspended（子タスクも動かない）",
@@ -140,14 +140,14 @@
  {
   "src": "C:/Users/xczhang/AppData/Local/Temp/claude/581d1e5098ab9d56/970f9614-6a98-4b15-858b-595cd6ec6638/scratchpad/raw/ch30_05.png",
   "out": "course/images/ch30/05_warehouse.png",
-  "vw": 1568,
+  "vw": 1539,
   "marks": [
    {
     "rect": [
-     370,
-     337,
-     260,
-     32
+     366,
+     339,
+     250,
+     29
     ],
     "n": 1,
     "label": "止めてから SHOW（メタデータだけ）",
@@ -156,8 +156,8 @@
    },
    {
     "rect": [
-     466,
-     497,
+     458,
+     489,
      128,
      24
     ],
